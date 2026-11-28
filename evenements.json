@@ -1345,14 +1345,232 @@
       "libelle": "Décembre 2026",
       "evenements": [
         {
+          "nom": "Paradis Tropical",
+          "debut": "2026-12-01T10:00",
+          "fin": "2026-12-07T20:00",
+          "page": "ParadisTropical.html"
+        },
+        {
+          "nom": "Célébration pour Pokémon Champions",
+          "debut": "2026-12-08T10:00",
+          "fin": "2026-12-14T20:00",
+          "page": "CelebrationChampions.html"
+        },
+        {
           "nom": "Pluie de Météno",
           "debut": "2026-12-11T17:00",
           "fin": "2026-12-16T23:59",
           "page": "PluieMeteno.html"
+        },
+        {
+          "nom": "Choisis ton Parcours",
+          "debut": "2026-12-15T10:00",
+          "fin": "2026-12-21T20:00",
+          "page": "ChoisisTonParcours.html"
+        },
+        {
+          "nom": "Fêtes d'Hiver",
+          "debut": "2026-12-22T10:00",
+          "fin": "2026-12-28T20:00"
+        },
+        {
+          "nom": "Nouvel An 2027",
+          "debut": "2026-12-29T10:00",
+          "fin": "2027-01-04T20:00"
         }
       ],
-      "raids": [],
+      "raids": [
+        {
+          "categorie": "legendaire",
+          "debut": "2026-12-02",
+          "fin": "2026-12-08",
+          "pokemon": [
+            {
+              "nom": "Regidrago",
+              "img": "Regidrago.png"
+            }
+          ]
+        },
+        {
+          "categorie": "legendaire",
+          "debut": "2026-12-09",
+          "fin": "2026-12-15",
+          "pokemon": [
+            {
+              "nom": "Latias",
+              "img": "Latias.png"
+            },
+            {
+              "nom": "Latios",
+              "img": "Latios.png"
+            },
+            {
+              "nom": "Heatran",
+              "img": "Heatran.png"
+            },
+            {
+              "nom": "Cobaltium",
+              "img": "Cobaltium.png"
+            },
+            {
+              "nom": "Terrakium",
+              "img": "Terrakium.png"
+            },
+            {
+              "nom": "Viridium",
+              "img": "Viridium.png"
+            },
+            {
+              "nom": "Regieleki",
+              "img": "Regieleki.png"
+            },
+            {
+              "nom": "Regidrago",
+              "img": "Regidrago.png"
+            }
+          ]
+        },
+        {
+          "categorie": "legendaire",
+          "debut": "2026-12-16",
+          "fin": "2026-12-22",
+          "pokemon": [
+            {
+              "nom": "Ho-Oh",
+              "img": "Ho-Oh.png"
+            }
+          ]
+        },
+        {
+          "categorie": "legendaire",
+          "debut": "2026-12-23",
+          "fin": "2026-12-29",
+          "pokemon": [
+            {
+              "nom": "Lugia",
+              "img": "Lugia.png"
+            }
+          ]
+        },
+        {
+          "categorie": "legendaire",
+          "debut": "2026-12-30",
+          "fin": "2027-01-05",
+          "pokemon": [
+            {
+              "nom": "Boréas",
+              "img": "BoreasT.png",
+              "forme": "Forme Totémique"
+            },
+            {
+              "nom": "Fulguris",
+              "img": "FulgurisT.png",
+              "forme": "Forme Totémique"
+            },
+            {
+              "nom": "Démétéros",
+              "img": "DemeterosT.png",
+              "forme": "Forme Totémique"
+            }
+          ]
+        },
+        {
+          "categorie": "mega",
+          "debut": "2026-12-02",
+          "fin": "2026-12-08",
+          "pokemon": [
+            {
+              "nom": "Méga-Flagadoss",
+              "img": "FlagadossM.png"
+            }
+          ]
+        },
+        {
+          "categorie": "mega",
+          "debut": "2026-12-09",
+          "fin": "2026-12-15",
+          "pokemon": [
+            {
+              "nom": "Méga-Ectoplasma",
+              "img": "EctoplasmaM.png"
+            }
+          ]
+        },
+        {
+          "categorie": "mega",
+          "debut": "2026-12-16",
+          "fin": "2026-12-22",
+          "pokemon": [
+            {
+              "nom": "Méga-Airmure",
+              "img": "AirmureM.png"
+            }
+          ]
+        },
+        {
+          "categorie": "mega",
+          "debut": "2026-12-23",
+          "fin": "2026-12-29",
+          "pokemon": [
+            {
+              "nom": "Méga-Oniglali",
+              "img": "OniglaliM.png"
+            }
+          ]
+        },
+        {
+          "categorie": "mega",
+          "debut": "2026-12-30",
+          "fin": "2027-01-05",
+          "pokemon": [
+            {
+              "nom": "Méga-Hexadron",
+              "img": "HexadronM.png"
+            }
+          ]
+        },
+        {
+          "categorie": "obscur",
+          "debut": "2026-12-02",
+          "fin": "2027-01-05",
+          "pokemon": [
+            {
+              "nom": "Dialga",
+              "img": "Dialga.png"
+            }
+          ]
+        }
+      ],
       "quotidiens": [
+        {
+          "debut": "2026-12-02",
+          "categorie": "heure-raid",
+          "court": "Raids Regidrago",
+          "long": "Heure de Raids - Regidrago",
+          "heures": "18h - 19h",
+          "sprites": [
+            "Regidrago.png"
+          ],
+          "lignes": [
+            "Heure Raids",
+            "18h-19h"
+          ]
+        },
+        {
+          "debut": "2026-12-03",
+          "categorie": "heure-vedette",
+          "court": "Heure Sovkipou",
+          "long": "Heure Vedette - Sovkipou",
+          "heures": "18h - 19h",
+          "bonus": "Double Bonbons de Transfert",
+          "sprites": [
+            "Sovkipou.png"
+          ],
+          "lignes": [
+            "Heure Vedette",
+            "18h-19h"
+          ]
+        },
         {
           "debut": "2026-12-05",
           "categorie": "dynamax",
@@ -1369,14 +1587,109 @@
           ]
         },
         {
+          "debut": "2026-12-07",
+          "categorie": "dynamax",
+          "court": "Dynamax Solochi",
+          "long": "Lundi Dynamax - Solochi",
+          "heures": "5h - 21h",
+          "bonus": "Apparait ensuite plus souvent aux Sources d'Énergie durant la semaine",
+          "sprites": [
+            "Solochi.png"
+          ],
+          "lignes": [
+            "Dynamax"
+          ]
+        },
+        {
+          "debut": "2026-12-09",
+          "categorie": "heure-raid",
+          "court": "Raids Légendaires",
+          "long": "Heure de Raids - Latias, Latios, Heatran, Cobaltium, Terrakium, Viridium, Regieleki & Regidrago",
+          "heures": "18h - 19h",
+          "sprites": [
+            "Latias.png",
+            "Latios.png",
+            "Heatran.png",
+            "Cobaltium.png",
+            "Terrakium.png",
+            "Viridium.png",
+            "Regieleki.png",
+            "Regidrago.png"
+          ],
+          "lignes": [
+            "Heure Raids",
+            "18h-19h"
+          ]
+        },
+        {
+          "debut": "2026-12-10",
+          "categorie": "heure-vedette",
+          "court": "Heure Étourmi",
+          "long": "Heure Vedette - Étourmi",
+          "heures": "18h - 19h",
+          "bonus": "Double Poussières Étoiles de Capture",
+          "sprites": [
+            "Etourmi.png"
+          ],
+          "lignes": [
+            "Heure Vedette",
+            "18h-19h"
+          ]
+        },
+        {
           "debut": "2026-12-12",
           "fin": "2026-12-13",
           "categorie": "community-day",
           "court": "Community Day",
-          "long": "Community Day 2026",
+          "long": "Community Day de Décembre",
+          "heures": "14h - 17h",
+          "page": "CDDecembre2026.html",
           "lignes": [
             "Community Day",
-            "2026"
+            "14h-17h"
+          ]
+        },
+        {
+          "debut": "2026-12-14",
+          "categorie": "dynamax",
+          "court": "Dynamax Évoli",
+          "long": "Lundi Dynamax - Évoli",
+          "heures": "5h - 21h",
+          "bonus": "Apparait ensuite plus souvent aux Sources d'Énergie durant la semaine",
+          "sprites": [
+            "Evoli.png"
+          ],
+          "lignes": [
+            "Dynamax"
+          ]
+        },
+        {
+          "debut": "2026-12-16",
+          "categorie": "heure-raid",
+          "court": "Raids Ho-Oh",
+          "long": "Heure de Raids - Ho-Oh",
+          "heures": "18h - 19h",
+          "sprites": [
+            "Ho-Oh.png"
+          ],
+          "lignes": [
+            "Heure Raids",
+            "18h-19h"
+          ]
+        },
+        {
+          "debut": "2026-12-17",
+          "categorie": "heure-vedette",
+          "court": "Heure Grelaçon",
+          "long": "Heure Vedette - Grelaçon",
+          "heures": "18h - 19h",
+          "bonus": "Double PX d'Évolution",
+          "sprites": [
+            "Grelacon.png"
+          ],
+          "lignes": [
+            "Heure Vedette",
+            "18h-19h"
           ]
         },
         {
@@ -1391,6 +1704,49 @@
           ]
         },
         {
+          "debut": "2026-12-21",
+          "categorie": "dynamax",
+          "court": "Dynamax Sabelette d'Alola",
+          "long": "Lundi Dynamax - Sabelette d'Alola",
+          "heures": "5h - 21h",
+          "bonus": "Apparait ensuite plus souvent aux Sources d'Énergie durant la semaine",
+          "sprites": [
+            "SabeletteA.png"
+          ],
+          "lignes": [
+            "Dynamax"
+          ]
+        },
+        {
+          "debut": "2026-12-23",
+          "categorie": "heure-raid",
+          "court": "Raids Lugia",
+          "long": "Heure de Raids - Lugia",
+          "heures": "18h - 19h",
+          "sprites": [
+            "Lugia.png"
+          ],
+          "lignes": [
+            "Heure Raids",
+            "18h-19h"
+          ]
+        },
+        {
+          "debut": "2026-12-24",
+          "categorie": "heure-vedette",
+          "court": "Heure Cadoizo",
+          "long": "Heure Vedette - Cadoizo",
+          "heures": "18h - 19h",
+          "bonus": "Double PX de Capture",
+          "sprites": [
+            "Cadoizo.png"
+          ],
+          "lignes": [
+            "Heure Vedette",
+            "18h-19h"
+          ]
+        },
+        {
           "debut": "2026-12-26",
           "categorie": "eclosion",
           "court": "Éclosion ???",
@@ -1400,13 +1756,73 @@
             "Éclosion",
             "11h-17h"
           ]
+        },
+        {
+          "debut": "2026-12-28",
+          "categorie": "dynamax",
+          "court": "Dynamax Magicarpe",
+          "long": "Lundi Dynamax - Magicarpe",
+          "heures": "5h - 21h",
+          "bonus": "Apparait ensuite plus souvent aux Sources d'Énergie durant la semaine",
+          "sprites": [
+            "Magicarpe.png"
+          ],
+          "lignes": [
+            "Dynamax"
+          ]
+        },
+        {
+          "debut": "2026-12-30",
+          "categorie": "heure-raid",
+          "court": "Raids Boréas, Fulguris & Démétéros",
+          "long": "Heure de Raids - Boréas, Fulguris & Démétéros",
+          "heures": "18h - 19h",
+          "sprites": [
+            "BoreasT.png",
+            "FulgurisT.png",
+            "DemeterosT.png"
+          ],
+          "lignes": [
+            "Heure Raids",
+            "18h-19h"
+          ],
+          "forme": "Formes Totémiques"
+        },
+        {
+          "debut": "2026-12-31",
+          "categorie": "heure-vedette",
+          "court": "Heure Posipi & Négapi",
+          "long": "Heure Vedette - Posipi & Négapi",
+          "heures": "18h - 19h",
+          "bonus": "Double Bonbons de Capture",
+          "sprites": [
+            "Posipi.png",
+            "Negapi.png"
+          ],
+          "lignes": [
+            "Heure Vedette",
+            "18h-19h"
+          ]
         }
       ]
     },
     {
       "cle": "2027-01",
       "libelle": "Janvier 2027",
-      "evenements": [],
+      "evenements": [
+        {
+          "nom": "Choisis ton Parcours",
+          "debut": "2027-01-12T10:00",
+          "fin": "2027-01-18T20:00",
+          "page": "ChoisisTonParcours.html"
+        },
+        {
+          "nom": "Choisis ton Parcours",
+          "debut": "2027-01-26T10:00",
+          "fin": "2027-02-01T20:00",
+          "page": "ChoisisTonParcours.html"
+        }
+      ],
       "raids": [],
       "quotidiens": [
         {
@@ -1469,7 +1885,14 @@
     {
       "cle": "2027-02",
       "libelle": "Février 2027",
-      "evenements": [],
+      "evenements": [
+        {
+          "nom": "Choisis ton Parcours",
+          "debut": "2027-02-16T10:00",
+          "fin": "2027-02-21T20:00",
+          "page": "ChoisisTonParcours.html"
+        }
+      ],
       "raids": [],
       "quotidiens": [
         {

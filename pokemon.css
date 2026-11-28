@@ -646,6 +646,11 @@
 .pk-colossinge .research-reward-name { color: var(--accent-vert-bon); }
 .pk-colossinge .emoji-shiny  { display: inline; }
 
+/* Concombaffe — Normal / Shiny (nouveau shiny le 01/12, Paradis Tropical) */
+/* Décommenter le 01/12 à 10h : d'ici là, la classe nouveau-shiny de la page
+   affiche seule le badge. */
+/* .pk-concombaffe .emoji-shiny { display: inline; } */
+
 /* Coquiperl — Normal / Shiny */
 .pk-coquiperl .emoji-shiny { display: inline; }
 
@@ -2327,6 +2332,9 @@
 .pk-necrozma .research-reward-name { color: var(--accent-vert-bon); }
 .pk-necrozma .emoji-shiny  { display: inline; }
 
+/* Négapi — Normal / Shiny */
+.pk-negapi .emoji-shiny { display: inline; }
+
 /* Neitram — Normal / Shiny */
 .pk-neitram .emoji-shiny { display: inline; }
 
@@ -2577,6 +2585,9 @@
 /* Parasect — Normal / Shiny */
 .pk-parasect .emoji-shiny { display: inline; }
 
+/* Parecool — Normal / Shiny */
+.pk-parecool .emoji-shiny { display: inline; }
+
 /* Passerouge — Normal / Shiny */
 .pk-passerouge .emoji-shiny { display: inline; }
 
@@ -2735,6 +2746,9 @@
 
 /* Porygon-Z — Normal / Shiny */
 .pk-porygon-z .emoji-shiny { display: inline; }
+
+/* Posipi — Normal / Shiny */
+.pk-posipi .emoji-shiny { display: inline; }
 
 /* Poussacha — Bon / Shiny */
 .pk-poussacha .pokemon-name { color: var(--accent-vert-bon); }
