@@ -439,6 +439,16 @@
         "n25": 2389
       }
     },
+    "boreas-totemique": {
+      "types": [
+        "Vol"
+      ],
+      "pc": {
+        "n15": 1378,
+        "n20": 1837,
+        "n25": 2296
+      }
+    },
     "boustiflor": {
       "types": [
         "Plante",
@@ -1135,6 +1145,17 @@
         "n25": 2563
       }
     },
+    "demeteros-totemique": {
+      "types": [
+        "Sol",
+        "Vol"
+      ],
+      "pc": {
+        "n15": 1681,
+        "n20": 2241,
+        "n25": 2801
+      }
+    },
     "demolosse": {
       "types": [
         "Ténèbres",
@@ -1762,6 +1783,17 @@
         "n25": 2389
       }
     },
+    "fulguris-totemique": {
+      "types": [
+        "Électrik",
+        "Vol"
+      ],
+      "pc": {
+        "n15": 1568,
+        "n20": 2091,
+        "n25": 2614
+      }
+    },
     "funecire": {
       "types": [
         "Spectre",
@@ -2261,9 +2293,9 @@
         "Vol"
       ],
       "pc": {
-        "n15": null,
+        "n15": 1655,
         "n20": 2207,
-        "n25": null
+        "n25": 2759
       }
     },
     "hoothoot": {
@@ -2768,9 +2800,9 @@
         "Vol"
       ],
       "pc": {
-        "n15": null,
+        "n15": 1587,
         "n20": 2115,
-        "n25": null
+        "n25": 2645
       }
     },
     "lugulabre": {
