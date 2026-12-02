@@ -647,9 +647,7 @@
 .pk-colossinge .emoji-shiny  { display: inline; }
 
 /* Concombaffe — Normal / Shiny (nouveau shiny le 01/12, Paradis Tropical) */
-/* Décommenter le 01/12 à 10h : d'ici là, la classe nouveau-shiny de la page
-   affiche seule le badge. */
-/* .pk-concombaffe .emoji-shiny { display: inline; } */
+.pk-concombaffe .emoji-shiny { display: inline; }
 
 /* Coquiperl — Normal / Shiny */
 .pk-coquiperl .emoji-shiny { display: inline; }
