@@ -679,6 +679,13 @@ body.dark-mode .shiny-boost-circle::after {
 h2.pokemon-name.nom-neutre { color: var(--text-principal); }
 span.research-reward-name.nom-neutre { color: var(--text-principal); }
 
+/* Sans shiny — masque le badge d'une forme qui n'existe pas en shiny alors
+   que son espèce l'est (clones, Mewtwo en Armure). Spécificité (0,3,0) pour
+   battre .pk-x .emoji-shiny (0,2,0) de pokemon.css ; le badge masqué désactive
+   aussi le clic (script.js §6). Le badge reste dans le HTML. */
+.pokemon-card.sans-shiny .emoji-shiny,
+.research-reward-item.sans-shiny .emoji-shiny { display: none; }
+
 /* Nom */
 .pokemon-name {
   font-size: 11px;

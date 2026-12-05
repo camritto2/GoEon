@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoEon - Fêtes d'Hiver</title>
+  <link rel="canonical" href="https://goeon.fr/FetesHiver">
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="pokemon.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#29b6f6">
+  <link rel="apple-touch-icon" href="Images/icon-192.png">
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="pokemon-app">
+  <h1>Fêtes d'Hiver</h1>
+  <p class="raids-date">
+    Du mardi 22 décembre, 10h au lundi 28 décembre, 20h
+  </p>
+  <p class="astuce-shiny">
+    <span>💡 Astuce : Cliquez sur un Pokémon pour afficher sa version Shiny ! <img src="Images/Shiny.png" alt="Shiny" class="astuce-shiny-icon"></span>
+  </p>
+
+  <nav class="section-nav">
+    <a href="#sauvages">Pokémon Sauvages</a>
+    <a href="#raids">Raids</a>
+    <a href="#taches">Tâches d'Étude</a>
+    <a href="#attaques">Attaques Spéciales</a>
+    <a href="#passe">Passe Go</a>
+    <a href="#reco">Recommandations du chef</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--            POKÉMON SAUVAGES           -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Costumes : image de base, pas d'image propre au costume.
+       Saquedeneu et Axoloto de Paldea : nouveaux costumes, pas nouveaux
+       shinies (le badge suit pokemon.css). -->
+  <h2 class="category-title tier-1" id="sauvages">Pokémon Sauvages</h2>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-cadoizo">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Cadoizo.png" data-shiny="Images/CadoizoS.png" alt="Cadoizo" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Cadoizo</h2>
+        <p class="pokemon-subtitle">Portant un ruban de fêtes</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-sorbebe">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Sorbebe.png" data-shiny="Images/SorbebeS.png" alt="Sorbébé" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Sorbébé</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-hexagel">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Hexagel.png" data-shiny="Images/HexagelS.png" alt="Hexagel" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Hexagel</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-saquedeneu">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Saquedeneu.png" data-shiny="Images/SaquedeneuS.png" alt="Saquedeneu" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Saquedeneu</h2>
+        <p class="pokemon-subtitle">Portant une tenue des fêtes<br>Nouveau costume - Rare</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-axoloto-p">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/AxolotoP.png" data-shiny="Images/AxolotoPS.png" alt="Axoloto de Paldea" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Axoloto de Paldea</h2>
+        <p class="pokemon-subtitle">Portant une tenue des fêtes<br>Nouveau costume - Rare</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--                 RAIDS                 -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Pas de détail ici (types, PC, difficulté) : il est sur raids.html,
+       seule source, pour ne rien écrire deux fois (décision du 25/11).
+       Charbi : nouveau shiny le 22/12. La classe nouveau-shiny affiche le
+       badge tant que la ligne emoji-shiny de pokemon.css est commentée,
+       puis le fait scintiller : elle reste sur la carte jusqu'à la fin de
+       l'évènement (règle du 04/09). -->
+  <h2 class="category-title tier-1" id="raids">Raids</h2>
+  <p class="research-helper">Les détails sont sur la <a href="raids.html">page Raids</a> <em>(une fois l'évènement débuté)</em></p>
+  <p class="section-sous-titre"><em>Niveau 1</em></p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-dedenne" data-pk="dedenne">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Dedenne.png" data-shiny="Images/DedenneS.png" alt="Dedenne" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Dedenne</h2>
+        <p class="pokemon-subtitle">Portant une tenue des fêtes</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-moumouton" data-pk="moumouton">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Moumouton.png" data-shiny="Images/MoumoutonS.png" alt="Moumouton" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Moumouton</h2>
+        <p class="pokemon-subtitle">Portant une tenue des fêtes</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-charbi" data-pk="charbi">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Nouveau Shiny" title="Nouveau Shiny" class="emoji-shiny nouveau-shiny"></div>
+        <img src="Images/Charbi.png" data-shiny="Images/CharbiS.png" alt="Charbi" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Charbi</h2>
+        <p class="pokemon-subtitle">Nouveau Shiny !</p>
+      </div>
+    </div>
+
+  </div>
+  <p class="section-sous-titre"><em>Niveau 3</em></p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-simularbre" data-pk="simularbre">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Simularbre.png" data-shiny="Images/SimularbreS.png" alt="Simularbre" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Simularbre</h2>
+        <p class="pokemon-subtitle">Portant une tenue des fêtes</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-bouldeneu" data-pk="bouldeneu">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Bouldeneu.png" data-shiny="Images/BouldeneuS.png" alt="Bouldeneu" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Bouldeneu</h2>
+        <p class="pokemon-subtitle">Portant une tenue des fêtes<br>Nouveau costume</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-chrysapile" data-pk="chrysapile">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Chrysapile.png" data-shiny="Images/ChrysapileS.png" alt="Chrysapile" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Chrysapile</h2>
+        <p class="pokemon-subtitle">Portant une tenue des fêtes</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-terraiste" data-pk="terraiste">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Terraiste.png" data-shiny="Images/TerraisteS.png" alt="Terraiste" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Terraiste</h2>
+        <p class="pokemon-subtitle">Portant une tenue des fêtes<br>Nouveau costume</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--             TÂCHES D'ÉTUDE            -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Tâches non détaillées par l'article : récompenses seules, sous « ??? ».
+       Une carte par tâche quand Cam les aura relevées en jeu. -->
+  <h2 class="category-title tier-1" id="taches">Tâches d'Étude</h2>
+  <p class="research-helper">💡 Les valeurs indiquées correspondent aux PC du 100%.</p>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">???</span>
+        <div class="research-rewards">
+          <div class="research-reward-item pk-marcacrin" data-pk="marcacrin">
+            <div class="research-image-container">
+              <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+              <img src="Images/Marcacrin.png" data-shiny="Images/MarcacrinS.png" alt="Marcacrin" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Marcacrin</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-cadoizo" data-pk="cadoizo">
+            <div class="research-image-container">
+              <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+              <img src="Images/Cadoizo.png" data-shiny="Images/CadoizoS.png" alt="Cadoizo" class="pokemon-img">
+            </div>
+            <div class="research-reward-head">
+              <span class="research-reward-name">Cadoizo</span>
+              <span class="research-reward-form">Portant un ruban de fêtes</span>
+            </div>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-pietace" data-pk="pietace">
+            <div class="research-image-container">
+              <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+              <img src="Images/Pietace.png" data-shiny="Images/PietaceS.png" alt="Piétacé" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Piétacé</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/MegaEnergie.webp" alt="Méga-Énergie Oniglali" class="pokemon-img objet-img">
+              <img src="Images/Oniglali.png" alt="" class="objet-pastille">
+            </div>
+            <span class="research-reward-name">Méga-Énergie</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--           ATTAQUES SPÉCIALES          -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="attaques">Attaques Spéciales</h2>
+  <div class="intro-rules">
+    <p>Méga-Oniglali peut atteindre le <strong>Super Niveau Max</strong> pour la première fois !</p>
+    <p class="attaque-vedette">Méga-Oniglali : <strong>Laser Glace+</strong> <img src="Images/Glace.webp" alt="Glace" class="attaque-vedette-icon"></p>
+    <div class="intro-item"><span class="bullet">• </span>Attaque Chargée Bonus</div>
+    <div class="intro-item"><span class="bullet">• </span>Puissance en PvP : 80</div>
+    <div class="intro-item"><span class="bullet">• </span>Puissance en Raids : 170</div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--                PASSE GO               -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="passe">Passe Go</h2>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>Des rencontres avec des Pokémon de l'Évènement</div>
+    <div class="intro-item"><span class="bullet">• </span>Un Passe Premium</div>
+    <div class="intro-item"><span class="bullet">• </span>Des Baies Framby Dorées</div>
+    <div class="intro-item"><span class="bullet">• </span>De la Méga-Énergie Oniglali</div>
+    <div class="intro-item intro-item-fin"><span class="bullet">• </span>Et bien d'autres !</div>
+  </div>
+
+  <p class="section-sous-titre">Passe Go Deluxe</p>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>Davantage de rencontres</div>
+    <div class="intro-item"><span class="bullet">• </span>Un Objet d'Avatar</div>
+    <div class="intro-item"><span class="bullet">• </span>De la Méga-Énergie Oniglali</div>
+    <div class="intro-item"><span class="bullet">• </span>Des Passes Premium</div>
+    <div class="intro-item intro-item-fin"><span class="bullet">• </span>Et bien d'autres !</div>
+  </div>
+
+  <!-- Barème des points non annoncé : seule la levée de la limite est donnée. -->
+  <div class="pg-entete">
+    <div class="pg-entete-ligne">
+      <span class="pg-entete-titre">Points <em>(pas de limite du samedi 26, 0h au lundi 28, 20h)</em></span>
+    </div>
+  </div>
+
+  <div class="pg-table">
+    <div class="pg-tete pg-tete-basique">Passe Go</div>
+    <span></span>
+    <div class="pg-tete pg-tete-deluxe">Passe Go Deluxe</div>
+    <div class="pg-rang">
+      <div class="pg-cell pg-cell-basique"><p class="pg-palier">Distance d'Éclosion divisée par 2</p></div>
+      <span class="pg-num"><small>Rang</small><b>1</b></span>
+      <div class="pg-cell pg-cell-deluxe"><p class="pg-palier">Double Poussières Étoiles dans les Cadeaux</p></div>
+    </div>
+    <div class="pg-rang">
+      <div class="pg-cell pg-cell-basique"><p class="pg-palier">PX ×1,5 par Raid</p></div>
+      <span class="pg-num"><small>Rang</small><b>20</b></span>
+      <div class="pg-cell pg-cell-deluxe"><p class="pg-palier">Un Passe de Raid supplémentaire par jour</p></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--        RECOMMANDATIONS DU CHEF        -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="reco">Recommandations du chef</h2>
+  <div class="intro-rules">
+    <p>Si vous aimez les Pokémon costumés, cet Évènement est encore pour vous ! Il y a de bons Pokémon au rendez-vous en plus ! Et l'arrivée de Charbi en shiny fait que cet Évènement est plutôt intéressant ! De quoi passer de bonnes fêtes !</p>
+  </div>
+
+  <p class="lien-source">
+    Source : <a href="https://pokemongo.com/fr/news/winter-holiday-2026" target="_blank" rel="noopener">Blog Officiel Pokémon Go</a>
+  </p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

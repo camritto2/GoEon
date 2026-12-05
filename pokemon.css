@@ -330,6 +330,11 @@
 .pk-boskara .research-reward-name { color: var(--accent-vert-bon); }
 .pk-boskara .emoji-shiny  { display: inline; }
 
+/* Bouldeneu — Bon / Shiny */
+.pk-bouldeneu .pokemon-name { color: var(--accent-vert-bon); }
+.pk-bouldeneu .research-reward-name { color: var(--accent-vert-bon); }
+.pk-bouldeneu .emoji-shiny  { display: inline; }
+
 /* Boumata — Normal / Shiny */
 .pk-boumata .emoji-shiny { display: inline; }
 
@@ -520,6 +525,9 @@
 .pk-charbambin .pokemon-name { color: var(--accent-vert-bon); }
 .pk-charbambin .research-reward-name { color: var(--accent-vert-bon); }
 .pk-charbambin .emoji-shiny  { display: inline; }
+
+/* Charbi — Normal / Shiny le 22/12, Fêtes d'Hiver : décommenter ce jour-là */
+/* .pk-charbi .emoji-shiny { display: inline; } */
 
 /* Charkos — Bon / Shiny */
 .pk-charkos .pokemon-name { color: var(--accent-vert-bon); }
