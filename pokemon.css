@@ -1246,8 +1246,7 @@
 .pk-florizarre .research-reward-name { color: var(--accent-vert-bon); }
 .pk-florizarre .emoji-shiny  { display: inline; }
 
-/* Flotillon — Normal / Shiny */
-.pk-flotillon .emoji-shiny { display: inline; }
+/* Flotillon — Normal / Pas de shiny */
 
 /* Fluvetin — Normal / Shiny */
 .pk-fluvetin .emoji-shiny { display: inline; }
@@ -3628,6 +3627,8 @@
 
 /* Voltorbe de Hisui — Normal / Shiny */
 .pk-voltorbe-h .emoji-shiny  { display: inline; }
+
+/* Voltoutou — Normal / Pas de shiny */
 
 /* Vorastérie — Normal / Shiny */
 .pk-vorasterie .emoji-shiny { display: inline; }
