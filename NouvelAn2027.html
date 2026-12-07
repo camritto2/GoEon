@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoEon - Nouvel An 2027</title>
+  <link rel="canonical" href="https://goeon.fr/NouvelAn2027">
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="pokemon.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#29b6f6">
+  <link rel="apple-touch-icon" href="Images/icon-192.png">
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="pokemon-app">
+  <h1>Nouvel An 2027</h1>
+  <p class="raids-date">
+    Du mardi 29 décembre, 10h au lundi 4 janvier, 20h
+  </p>
+  <p class="astuce-shiny">
+    <span>💡 Astuce : Cliquez sur un Pokémon pour afficher sa version Shiny ! <img src="Images/Shiny.png" alt="Shiny" class="astuce-shiny-icon"></span>
+  </p>
+
+  <nav class="section-nav">
+    <a href="#etude">Étude Ponctuelle</a>
+    <a href="#bonus">Bonus</a>
+    <a href="#raids">Raids</a>
+    <a href="#oeufs">Œufs</a>
+    <a href="#taches">Tâches d'Étude</a>
+    <a href="#reco">Recommandations du chef</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--            ÉTUDE PONCTUELLE           -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Placée en tête, dans l'ordre donné par Cam : pas de Pokémon Sauvages,
+       l'Étude Ponctuelle est le cœur de l'évènement.
+       Une research-card par parcours : l'id « etude » ne finit pas par
+       « taches », la §24 de script.js ne la recopie donc pas sur
+       TachesEtude.html.
+       Shiny boosté (Abra, Capumain, Otaquin) : signalé par l'icône seule,
+       pas de ligne dans les Bonus (demande de Cam).
+       Images MMimeG.png / MMimeGS.png absentes de Images/ : à déposer. -->
+  <h2 class="category-title tier-1" id="etude">Étude Ponctuelle</h2>
+  <div class="intro-rules">
+    <p>3 parcours au choix ! Chacun permet de rencontrer des Pokémon, dont :</p>
+  </div>
+  <p class="research-helper">💡 Les valeurs indiquées correspondent aux PC du 100%.</p>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">Lancers à effet</span>
+        <div class="research-rewards">
+          <div class="research-reward-item pk-abra" data-pk="abra">
+            <div class="research-image-container">
+              <div class="badges"><span class="shiny-boost-circle"><img src="Images/Shiny.png" alt="Shiny boosté" title="Shiny boosté" class="emoji-shiny"></span></div>
+              <img src="Images/Abra.png" data-shiny="Images/AbraS.png" alt="Abra" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Abra</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-mmime-g" data-pk="mmime-g">
+            <div class="research-image-container">
+              <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+              <img src="Images/MMimeG.png" data-shiny="Images/MMimeGS.png" alt="M. Mime de Galar" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">M. Mime de Galar</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Pokéstop &amp; Arènes</span>
+        <div class="research-rewards">
+          <div class="research-reward-item pk-capumain" data-pk="capumain">
+            <div class="research-image-container">
+              <div class="badges"><span class="shiny-boost-circle"><img src="Images/Shiny.png" alt="Shiny boosté" title="Shiny boosté" class="emoji-shiny"></span></div>
+              <img src="Images/Capumain.png" data-shiny="Images/CapumainS.png" alt="Capumain" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Capumain</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-gardevoir" data-pk="gardevoir">
+            <div class="research-image-container">
+              <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+              <img src="Images/Gardevoir.png" data-shiny="Images/GardevoirS.png" alt="Gardevoir" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Gardevoir</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Attraper avec des Baies</span>
+        <div class="research-rewards">
+          <div class="research-reward-item pk-mammochon" data-pk="mammochon">
+            <div class="research-image-container">
+              <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+              <img src="Images/Mammochon.png" data-shiny="Images/MammochonS.png" alt="Mammochon" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Mammochon</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-otaquin" data-pk="otaquin">
+            <div class="research-image-container">
+              <div class="badges"><span class="shiny-boost-circle"><img src="Images/Shiny.png" alt="Shiny boosté" title="Shiny boosté" class="emoji-shiny"></span></div>
+              <img src="Images/Otaquin.png" data-shiny="Images/OtaquinS.png" alt="Otaquin" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Otaquin</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  <div class="intro-rules">
+    <p class="etude-plus" aria-hidden="true">+</p>
+    <div class="intro-item"><span class="bullet">• </span>D'autres Pokémon</div>
+    <div class="intro-item"><span class="bullet">• </span>Des PX</div>
+    <div class="intro-item"><span class="bullet">• </span>Des Poussières Étoiles</div>
+    <div class="intro-item"><span class="bullet">• </span>Un Super Bonbon</div>
+    <div class="intro-item intro-item-fin"><span class="bullet">• </span>Un Super Bonbon L</div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--                 BONUS                 -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="bonus">Bonus</h2>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>Feux d'Artifice dans le ciel du jeu</div>
+    <div class="intro-item"><span class="bullet">• </span>Les Échanges Chanceux garantis passent de 45 à 55 et incluent les Pokémon de 2021 à partir de cet Évènement <em>(voir Recommandations du chef)</em></div>
+    <div class="intro-item intro-item-fin"><span class="bullet">• </span>Nouvel Objet d'Avatar</div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--                 RAIDS                 -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Pas de détail ici (types, PC, difficulté) : il est sur raids.html,
+       seule source (décision du 25/11).
+       Costumes : image de base, pas d'image propre au costume. -->
+  <h2 class="category-title tier-1" id="raids">Raids</h2>
+  <p class="research-helper">Les détails sont sur la <a href="raids.html">page Raids</a> <em>(une fois l'évènement débuté)</em></p>
+  <p class="section-sous-titre"><em>Niveau 1</em></p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-pikachu" data-pk="pikachu">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Pikachu.png" data-shiny="Images/PikachuS.png" alt="Pikachu" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Pikachu</h2>
+        <p class="pokemon-subtitle">Coiffé d'un chapeau haut-de-forme de fête</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-rondoudou" data-pk="rondoudou">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Rondoudou.png" data-shiny="Images/RondoudouS.png" alt="Rondoudou" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Rondoudou</h2>
+        <p class="pokemon-subtitle">Portant un ruban</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-hoothoot" data-pk="hoothoot">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Hoothoot.png" data-shiny="Images/HoothootS.png" alt="Hoothoot" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Hoothoot</h2>
+        <p class="pokemon-subtitle">Portant une tenue du Nouvel An</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--                  ŒUFS                 -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Noms seuls, sans types ni PC (pas de types sur les cartes des pages
+       d'évènement, 28/11). Section recopiée sur oeufs.html pendant
+       l'évènement par script.js §24, qui ajoute le PC (n20) grâce au data-pk.
+       data-km="2" : ces Œufs remplacent les 2 km de la saison, masqués
+       là-bas le temps de l'évènement.
+       Images Manzai.png / ManzaiS.png et Toudoudou.png / ToudoudouS.png
+       absentes de Images/ : à déposer. -->
+  <h2 class="category-title tier-1" id="oeufs">Œufs</h2>
+  <p class="section-sous-titre" data-km="2"><em>Œufs 2 km</em></p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-pichu" data-pk="pichu">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Pichu.png" data-shiny="Images/PichuS.png" alt="Pichu" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Pichu</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-melo" data-pk="melo">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Melo.png" data-shiny="Images/MeloS.png" alt="Mélo" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Mélo</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-toudoudou" data-pk="toudoudou">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Toudoudou.png" data-shiny="Images/ToudoudouS.png" alt="Toudoudou" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Toudoudou</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-togepi" data-pk="togepi">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Togepi.png" data-shiny="Images/TogepiS.png" alt="Togepi" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Togepi</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-debugant" data-pk="debugant">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Debugant.png" data-shiny="Images/DebugantS.png" alt="Debugant" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Debugant</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-lippouti" data-pk="lippouti">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Lippouti.png" data-shiny="Images/LippoutiS.png" alt="Lippouti" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Lippouti</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-elekid" data-pk="elekid">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Elekid.png" data-shiny="Images/ElekidS.png" alt="Élekid" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Élekid</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-magby" data-pk="magby">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Magby.png" data-shiny="Images/MagbyS.png" alt="Magby" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Magby</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-azurill" data-pk="azurill">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Azurill.png" data-shiny="Images/AzurillS.png" alt="Azurill" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Azurill</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-okeoke" data-pk="okeoke">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Okeoke.png" data-shiny="Images/OkeokeS.png" alt="Okéoké" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Okéoké</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-rozbouton" data-pk="rozbouton">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Rozbouton.png" data-shiny="Images/RozboutonS.png" alt="Rozbouton" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Rozbouton</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-korillon" data-pk="korillon">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Korillon.png" data-shiny="Images/KorillonS.png" alt="Korillon" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Korillon</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-manzai" data-pk="manzai">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Manzai.png" data-shiny="Images/ManzaiS.png" alt="Manzaï" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Manzaï</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-ptiravi" data-pk="ptiravi">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Ptiravi.png" data-shiny="Images/PtiraviS.png" alt="Ptiravi" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Ptiravi</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-goinfrex" data-pk="goinfrex">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Goinfrex.png" data-shiny="Images/GoinfrexS.png" alt="Goinfrex" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Goinfrex</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-riolu" data-pk="riolu">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Riolu.png" data-shiny="Images/RioluS.png" alt="Riolu" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Riolu</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-babimanta" data-pk="babimanta">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Babimanta.png" data-shiny="Images/BabimantaS.png" alt="Babimanta" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Babimanta</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-toxizap" data-pk="toxizap">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Toxizap.png" data-shiny="Images/ToxizapS.png" alt="Toxizap" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Toxizap</h2>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--             TÂCHES D'ÉTUDE            -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Tâches non détaillées : récompenses seules, sous « ??? ».
+       Une carte par tâche quand Cam les aura relevées en jeu. -->
+  <h2 class="category-title tier-1" id="taches">Tâches d'Étude</h2>
+  <p class="research-helper">💡 Les valeurs indiquées correspondent aux PC du 100%.</p>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">???</span>
+        <div class="research-rewards">
+          <div class="research-reward-item pk-abra" data-pk="abra">
+            <div class="research-image-container">
+              <div class="badges"><span class="shiny-boost-circle"><img src="Images/Shiny.png" alt="Shiny boosté" title="Shiny boosté" class="emoji-shiny"></span></div>
+              <img src="Images/Abra.png" data-shiny="Images/AbraS.png" alt="Abra" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Abra</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-capumain" data-pk="capumain">
+            <div class="research-image-container">
+              <div class="badges"><span class="shiny-boost-circle"><img src="Images/Shiny.png" alt="Shiny boosté" title="Shiny boosté" class="emoji-shiny"></span></div>
+              <img src="Images/Capumain.png" data-shiny="Images/CapumainS.png" alt="Capumain" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Capumain</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-otaquin" data-pk="otaquin">
+            <div class="research-image-container">
+              <div class="badges"><span class="shiny-boost-circle"><img src="Images/Shiny.png" alt="Shiny boosté" title="Shiny boosté" class="emoji-shiny"></span></div>
+              <img src="Images/Otaquin.png" data-shiny="Images/OtaquinS.png" alt="Otaquin" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Otaquin</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">2&nbsp;027 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--        RECOMMANDATIONS DU CHEF        -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="reco">Recommandations du chef</h2>
+  <div class="intro-rules">
+    <p>Pas de Pokémon Sauvages pour cet Évènement, mais la possibilité de viser les Pokémon qui vous intéressent en Étude Ponctuelle ! Tous possèdent au moins un bon Pokémon, ce qui est intéressant.</p>
+    <p>Mais le principal est l'arrivée de 10 Pokémon chanceux garantis supplémentaires ! Si vous avez gardé vos Pokémon de 2021, c'est l'occasion ! Pour ceux qui l'ignorent, en échangeant des Pokémon de 2020 ou avant, l'Échange sera automatiquement chanceux, dans la limite de 45 Échanges ! À partir de cet Évènement, ce sera 55 Échanges, et en ajoutant les Pokémon de 2021 ! Ça vaut le coup !</p>
+  </div>
+
+  <p class="lien-source">
+    Source : <a href="https://pokemongo.com/fr/news/new-years-2027" target="_blank" rel="noopener">Blog Officiel Pokémon Go</a>
+  </p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

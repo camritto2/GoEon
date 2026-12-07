@@ -336,6 +336,16 @@ h1 {
    distinguer des tâches de saison restées en bleu (09/11). */
 #taches-evenements .research-task { background-color: var(--cal-evt-bg); }
 
+/* Œufs des évènements en cours sur oeufs.html (§24 de script.js) : même
+   jaune, en bandeau sous le titre, pour dire qu'ils viennent de l'évènement
+   et non de la saison (07/12). */
+#oeufs-evenements .category-title {
+  background-color: var(--cal-evt-bg);
+  color: var(--cal-evt-txt);
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
 .research-rangee-sep {
   width: 100%;
   border: none;
@@ -437,6 +447,19 @@ h1 {
    desktop dans le bloc min-width: 769px. Le texte est enveloppé dans un
    <span>, car le flex de .research-reward-name ignore les <br>. */
 .br-mobile { display: inline; }
+
+/* « + » en tête d'un encadré intro-rules, pour dire que sa liste s'ajoute
+   aux cartes du dessus (Étude Ponctuelle à parcours de NouvelAn2027.html :
+   cartes des Pokémon, puis « Et d'autres Pokémon, des PX… »). Gros et en
+   bleu GoEon pour être bien visible, DANS l'encadré (demandes de Cam, 07/12). */
+.etude-plus {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--accent-bleu);
+  margin: 0 0 6px;
+}
 
 .research-reward-name.reward-good {
   color: var(--accent-vert-bon);

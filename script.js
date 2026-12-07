@@ -1744,25 +1744,48 @@ if (document.querySelector('.raids-date[data-debut]')) {
 })();
 
 
-// 24. TÂCHES DES ÉVÈNEMENTS EN COURS (TachesEtude.html)
-// En haut de la page Tâches d'Étude, les tâches des évènements en cours,
-// recopiées depuis leur propre page : la page d'évènement reste la SEULE
-// source, rien n'est écrit deux fois (décision de Cam, 09/11).
+// 24. SECTIONS DES ÉVÈNEMENTS EN COURS (TachesEtude.html, oeufs.html)
+// En haut de la page Tâches d'Étude, les tâches des évènements en cours ; en
+// haut de la page Œufs, leurs Œufs. Tout est recopié depuis la page de
+// l'évènement : elle reste la SEULE source, rien n'est écrit deux fois
+// (décision de Cam, 09/11 pour les tâches, 07/12 pour les Œufs).
 //  - evenements.json dit ce qui est en cours : un évènement long entre ses
 //    debut / fin, un quotidien (Community Day, Go Fest…) du début de son
 //    premier jour à la fin du dernier. Seules les entrées avec "page" comptent ;
 //    une même page n'est prise qu'une fois (Heure de Raid + évènement long).
 //  - Dans la page, on prend la section dont le h2 a un id finissant par
-//    « taches » (taches, p1-taches…), jusqu'au h2 suivant. Page à onglets
-//    (§21) : la section du panneau dont les dates couvrent maintenant.
-//  - Le research-helper est sauté (la page en a déjà un), et un évènement
-//    sans aucune research-card (« Détails à venir ») n'est pas montré.
+//    « taches » (taches, p1-taches…) ou par « oeufs », jusqu'au h2 suivant.
+//    Page à onglets (§21) : la section du panneau dont les dates couvrent
+//    maintenant.
+//  - Le research-helper est sauté (la page d'arrivée a le sien), et un
+//    évènement sans aucune carte (« Détails à venir ») n'est pas montré.
 //  - Plusieurs évènements à la fois : un titre chacun, dans l'ordre du JSON.
+//  - Œufs : les cartes de la page d'évènement n'ont que le nom (pas de détail
+//    sur les pages d'évènement) ; le PC du 100 % (n20) leur est ajouté ici.
+//    Un sous-titre portant data-km="2" REMPLACE les Œufs 2 km de la saison :
+//    la section #km2 de oeufs.html et son lien de section-nav sont masqués
+//    (choix de Cam du 07/12).
 // Les cartes ajoutées repassent ensuite par la §20 (PC), la §6 (shiny) et la
 // §17 (séparateurs de rangée).
 (function () {
-  const bloc = document.getElementById('taches-evenements');
-  if (!bloc) return;
+  const RECOPIES = [
+    {
+      bloc: 'taches-evenements',
+      fin: 'taches',
+      carte: '.research-card',
+      titre: nom => nom
+    },
+    {
+      bloc: 'oeufs-evenements',
+      fin: 'oeufs',
+      carte: '.pokemon-card',
+      titre: nom => "Œufs de l'évènement " + nom,
+      preparer: preparerOeufs
+    }
+  ];
+  const recopie = RECOPIES.find(r => document.getElementById(r.bloc));
+  if (!recopie) return;
+  const bloc = document.getElementById(recopie.bloc);
 
   const maintenant = Date.now();
   const heure = d => d.getHours() + 'h' + (d.getMinutes() ? String(d.getMinutes()).padStart(2, '0') : '');
@@ -1773,22 +1796,44 @@ if (document.querySelector('.raids-date[data-debut]')) {
     return !isNaN(d) && !isNaN(f) && d <= maintenant && maintenant <= f;
   }
 
-  // Section Tâches d'Étude d'une page d'évènement, déjà analysée.
-  function sectionTaches(doc) {
+  // Section voulue d'une page d'évènement, déjà analysée.
+  function sectionEvenement(doc) {
+    const selTitre = 'h2[id$="' + recopie.fin + '"]';
     let portee = doc;
     const panneaux = [...doc.querySelectorAll('[data-debut][data-fin]')]
-      .filter(p => p.querySelector('h2[id$="taches"]'));
+      .filter(p => p.querySelector(selTitre));
     if (panneaux.length) {
       portee = panneaux.find(p => enCours(p.dataset.debut, p.dataset.fin));
       if (!portee) return null;
     }
-    const titre = portee.querySelector('h2[id$="taches"]');
+    const titre = portee.querySelector(selTitre);
     if (!titre) return null;
     const morceaux = [];
     for (let el = titre.nextElementSibling; el && !el.matches('h2.category-title'); el = el.nextElementSibling) {
       if (!el.matches('.research-helper')) morceaux.push(el);
     }
-    return morceaux.some(el => el.matches('.research-card') || el.querySelector('.research-card')) ? morceaux : null;
+    return morceaux.some(el => el.matches(recopie.carte) || el.querySelector(recopie.carte)) ? morceaux : null;
+  }
+
+  // Œufs : ajoute le PC du 100 % aux cartes, et masque les Œufs de saison
+  // que l'évènement remplace (data-km sur le sous-titre).
+  function preparerOeufs(racine) {
+    racine.querySelectorAll('.pokemon-card[data-pk] .card-content').forEach(c => {
+      if (c.querySelector('.pokemon-stats')) return;
+      c.insertAdjacentHTML('beforeend',
+        '<hr class="separator"><div class="pokemon-stats"><p>PC du 100% : <span class="boost-value" data-pc="n20"></span></p></div>');
+    });
+    racine.querySelectorAll('[data-km]').forEach(st => {
+      const km = st.dataset.km;
+      const titre = document.getElementById('km' + km);
+      if (!titre) return;
+      titre.style.display = 'none';
+      for (let el = titre.nextElementSibling; el && !el.matches('h2.category-title'); el = el.nextElementSibling) {
+        if (!bloc.contains(el)) el.style.display = 'none';
+      }
+      const lien = document.querySelector('.section-nav a[href="#km' + km + '"]');
+      if (lien) lien.style.display = 'none';
+    });
   }
 
   fetch('evenements.json')
@@ -1821,7 +1866,7 @@ if (document.querySelector('.raids-date[data-debut]')) {
           .then(html => {
             if (!html) return null;
             const doc = new DOMParser().parseFromString(html, 'text/html');
-            const morceaux = sectionTaches(doc);
+            const morceaux = sectionEvenement(doc);
             if (!morceaux) return null;
             const h1 = doc.querySelector('h1');
             return { ...a, nom: h1 ? h1.textContent.trim() : a.page, morceaux };
@@ -1831,7 +1876,7 @@ if (document.querySelector('.raids-date[data-debut]')) {
         sections.filter(Boolean).forEach(sec => {
           const h2 = document.createElement('h2');
           h2.className = 'category-title tier-1';
-          h2.textContent = sec.nom;
+          h2.textContent = recopie.titre(sec.nom);
           const lien = document.createElement('p');
           lien.className = 'category-link';
           const quand = sec.fin.toDateString() === new Date().toDateString()
@@ -1842,13 +1887,14 @@ if (document.querySelector('.raids-date[data-debut]')) {
           sec.morceaux.forEach(el => bloc.appendChild(document.importNode(el, true)));
         });
         if (!bloc.children.length) return;
+        if (recopie.preparer) recopie.preparer(bloc);
         bloc.hidden = false;
         remplirBasePokemon(bloc);
         initShinyToggle();
         insererSeparateurRangee();
       });
     })
-    .catch(error => console.error('Tâches des évènements en cours :', error));
+    .catch(error => console.error('Sections des évènements en cours :', error));
 })();
 
 // 25. NOTIFICATIONS PUSH (Notifications.html)
