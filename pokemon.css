@@ -406,6 +406,9 @@
 /* Cacnea — Normal / Shiny */
 .pk-cacnea .emoji-shiny { display: inline; }
 
+/* Cacturne — Normal / Shiny */
+.pk-cacturne .emoji-shiny { display: inline; }
+
 /* Cadoizo — Normal / Shiny */
 .pk-cadoizo .emoji-shiny { display: inline; }
 
@@ -565,6 +568,9 @@
 .pk-chimpenfeu .research-reward-name { color: var(--accent-vert-bon); }
 .pk-chimpenfeu .emoji-shiny  { display: inline; }
 
+/* Chinchidou — Normal / Shiny */
+.pk-chinchidou .emoji-shiny { display: inline; }
+
 /* Chlorobule — Normal / Shiny */
 .pk-chlorobule .emoji-shiny { display: inline; }
 
@@ -699,6 +705,9 @@
 .pk-couverdure .pokemon-name { color: var(--accent-vert-bon); }
 .pk-couverdure .research-reward-name { color: var(--accent-vert-bon); }
 .pk-couverdure .emoji-shiny  { display: inline; }
+
+/* Coxyclaque — Normal / Shiny */
+.pk-coxyclaque .emoji-shiny { display: inline; }
 
 /* Crabaraque — Bon / Shiny */
 .pk-crabaraque .pokemon-name { color: var(--accent-vert-bon); }
@@ -1265,6 +1274,9 @@
 .pk-forgerette .pokemon-name { color: var(--accent-vert-bon); }
 .pk-forgerette .research-reward-name { color: var(--accent-vert-bon); }
 .pk-forgerette .emoji-shiny  { display: inline; }
+
+/* Fouinette — Normal / Shiny */
+.pk-fouinette .emoji-shiny { display: inline; }
 
 /* Fourbelin — Bon / Shiny */
 .pk-fourbelin .pokemon-name { color: var(--accent-vert-bon); }
@@ -2054,6 +2066,9 @@
 .pk-mammochon .research-reward-name { color: var(--accent-vert-bon); }
 .pk-mammochon .emoji-shiny  { display: inline; }
 
+/* Manglouton — Normal / Shiny */
+.pk-manglouton .emoji-shiny { display: inline; }
+
 /* Manternel — Bon / Shiny */
 .pk-manternel .pokemon-name { color: var(--accent-vert-bon); }
 .pk-manternel .research-reward-name { color: var(--accent-vert-bon); }
@@ -2205,6 +2220,9 @@
 
 /* Miasmax — Normal / Shiny */
 .pk-miasmax .emoji-shiny { display: inline; }
+
+/* Migalos — Normal / Shiny */
+.pk-migalos .emoji-shiny { display: inline; }
 
 /* Milobellus — Bon / Shiny */
 .pk-milobellus .pokemon-name { color: var(--accent-vert-bon); }

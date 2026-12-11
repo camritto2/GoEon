@@ -18,14 +18,82 @@
 
 <div class="pokemon-app">
   <h1>Tâches d'Étude</h1>
-  <p class="research-saison-titre">Toutes les Tâches d'Étude de la saison <u>Sentiers Crépusculaires</u></p>
+  <p class="research-saison-titre">Toutes les Tâches d'Étude de la saison <u>Destinations de Rêve</u></p>
+
+  <!-- Barre collante : sections + recherche (script.js §26). -->
+  <div class="barre-sections">
+    <nav class="section-nav">
+      <a href="#sept-jours">7 Jours</a>
+      <a href="#capture">Capture</a>
+      <a href="#lancers">Lancers</a>
+      <a href="#exploration">Exploration</a>
+      <a href="#combat">Combat</a>
+      <a href="#autres">Autres</a>
+    </nav>
+    <div class="recherche" role="search">
+      <input type="search" class="recherche-champ" placeholder="Rechercher un Pokémon ou une tâche" aria-label="Rechercher un Pokémon ou une tâche" autocomplete="off" enterkeyhint="search">
+      <span class="recherche-compteur" aria-live="polite"></span>
+      <button type="button" class="recherche-btn" data-sens="-1" aria-label="Résultat précédent" hidden>▲</button>
+      <button type="button" class="recherche-btn" data-sens="1" aria-label="Résultat suivant" hidden>▼</button>
+    </div>
+  </div>
+
   <p class="research-helper">💡 Les valeurs indiquées correspondent aux PC du 100%.</p>
 
   <!-- Tâches des évènements en cours : remplies par script.js §24 depuis la
        page de chaque évènement (seule source), vide et masqué sinon. -->
   <div id="taches-evenements" hidden></div>
 
-  <h2 class="category-title tier-1">Tâches de Capture</h2>
+  <h2 class="category-title tier-1" id="sept-jours">Récompense des 7 Jours</h2>
+  <div class="research-list">
+    <div class="research-card">
+      <span class="research-task">Récompense des 7 jours</span>
+      <div class="research-rewards">
+        <div class="research-reward-item pk-draco" data-pk="draco">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Draco.png" data-shiny="Images/DracoS.png" alt="Draco" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Draco</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-tyranocif" data-pk="tyranocif">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Tyranocif.png" data-shiny="Images/TyranocifS.png" alt="Tyranocif" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Tyranocif</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-etouraptor" data-pk="etouraptor">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Etouraptor.png" data-shiny="Images/EtouraptorS.png" alt="Étouraptor" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Étouraptor</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-monorpale" data-pk="monorpale">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Monorpale.png" data-shiny="Images/MonorpaleS.png" alt="Monorpale" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Monorpale</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-draieul" data-pk="draieul">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Draieul.png" data-shiny="Images/DraieulS.png" alt="Draïeul" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Draïeul</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="category-title tier-1" id="capture">Tâches de Capture</h2>
   <div class="research-list">
     <div class="research-card">
       <span class="research-task">Attrape 7 Pokémon</span>
@@ -52,6 +120,35 @@
             <img src="Images/Sovkipou.png" data-shiny="Images/SovkipouS.png" alt="Sovkipou" class="pokemon-img">
           </div>
           <span class="research-reward-name">Sovkipou</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+      </div>
+    </div>
+    <div class="research-card">
+      <span class="research-task">Attrape un Pokémon de type Dragon</span>
+      <div class="research-rewards">
+        <div class="research-reward-item pk-minidraco" data-pk="minidraco">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Minidraco.png" data-shiny="Images/MinidracoS.png" alt="Minidraco" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Minidraco</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-draby" data-pk="draby">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Draby.png" data-shiny="Images/DrabyS.png" alt="Draby" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Draby</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-coupenotte" data-pk="coupenotte">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Coupenotte.png" data-shiny="Images/CoupenotteS.png" alt="Coupenotte" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Coupenotte</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
       </div>
@@ -158,6 +255,67 @@
       </div>
     </div>
     <div class="research-card">
+      <span class="research-task">Attrape 10 Pokémon de type Normal</span>
+      <div class="research-rewards">
+        <div class="research-reward-item pk-miaouss" data-pk="miaouss">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Miaouss.png" data-shiny="Images/MiaoussS.png" alt="Miaouss" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Miaouss</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-fouinette" data-pk="fouinette">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Fouinette.png" data-shiny="Images/FouinetteS.png" alt="Fouinette" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Fouinette</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-teddiursa" data-pk="teddiursa">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Teddiursa.png" data-shiny="Images/TeddiursaS.png" alt="Teddiursa" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Teddiursa</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-cerfrousse" data-pk="cerfrousse">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Cerfrousse.png" data-shiny="Images/CerfrousseS.png" alt="Cerfrousse" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Cerfrousse</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-ponchiot" data-pk="ponchiot">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Ponchiot.png" data-shiny="Images/PonchiotS.png" alt="Ponchiot" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Ponchiot</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-chinchidou" data-pk="chinchidou">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Chinchidou.png" data-shiny="Images/ChinchidouS.png" alt="Chinchidou" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Chinchidou</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-moumouton" data-pk="moumouton">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Moumouton.png" data-shiny="Images/MoumoutonS.png" alt="Moumouton" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Moumouton</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+      </div>
+    </div>
+    <div class="research-card">
       <span class="research-task">Attrape 5 Pokémon boostés par la météo</span>
       <div class="research-rewards">
         <div class="research-reward-item pk-goupix" data-pk="goupix">
@@ -219,213 +377,131 @@
       </div>
     </div>
     <div class="research-card">
-      <span class="research-task">Attrape 10 Pokémon de type Plante</span>
+      <span class="research-task">Attrape 10 Pokémon de type Vol</span>
       <div class="research-rewards">
-        <div class="research-reward-item pk-tournegrin" data-pk="tournegrin">
+        <div class="research-reward-item pk-roucool" data-pk="roucool">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Tournegrin.png" data-shiny="Images/TournegrinS.png" alt="Tournegrin" class="pokemon-img">
+            <img src="Images/Roucool.png" data-shiny="Images/RoucoolS.png" alt="Roucool" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Tournegrin</span>
+          <span class="research-reward-name">Roucool</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-grainipiot" data-pk="grainipiot">
+        <div class="research-reward-item pk-doduo" data-pk="doduo">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Grainipiot.png" data-shiny="Images/GrainipiotS.png" alt="Grainipiot" class="pokemon-img">
+            <img src="Images/Doduo.png" data-shiny="Images/DoduoS.png" alt="Doduo" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Grainipiot</span>
+          <span class="research-reward-name">Doduo</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-balignon" data-pk="balignon">
+        <div class="research-reward-item pk-yanma" data-pk="yanma">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Balignon.png" data-shiny="Images/BalignonS.png" alt="Balignon" class="pokemon-img">
+            <img src="Images/Yanma.png" data-shiny="Images/YanmaS.png" alt="Yanma" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Balignon</span>
+          <span class="research-reward-name">Yanma</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-chlorobule" data-pk="chlorobule">
+        <div class="research-reward-item pk-goelise" data-pk="goelise">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Chlorobule.png" data-shiny="Images/ChlorobuleS.png" alt="Chlorobule" class="pokemon-img">
+            <img src="Images/Goelise.png" data-shiny="Images/GoeliseS.png" alt="Goélise" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Chlorobule</span>
+          <span class="research-reward-name">Goélise</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-cabriolaine" data-pk="cabriolaine">
+        <div class="research-reward-item pk-poichigeon" data-pk="poichigeon">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Cabriolaine.png" data-shiny="Images/CabriolaineS.png" alt="Cabriolaine" class="pokemon-img">
+            <img src="Images/Poichigeon.png" data-shiny="Images/PoichigeonS.png" alt="Poichigeon" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Cabriolaine</span>
+          <span class="research-reward-name">Poichigeon</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-olivini" data-pk="olivini">
+        <div class="research-reward-item pk-chovsourir" data-pk="chovsourir">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Olivini.png" data-shiny="Images/OliviniS.png" alt="Olivini" class="pokemon-img">
+            <img src="Images/Chovsourir.png" data-shiny="Images/ChovsourirS.png" alt="Chovsourir" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Olivini</span>
+          <span class="research-reward-name">Chovsourir</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-picassaut" data-pk="picassaut">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Picassaut.png" data-shiny="Images/PicassautS.png" alt="Picassaut" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Picassaut</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
       </div>
     </div>
     <div class="research-card">
-      <span class="research-task">Attrape 10 Pokémon de type Spectre</span>
+      <span class="research-task">Attrape 10 Pokémon de type Glace</span>
       <div class="research-rewards">
-        <div class="research-reward-item pk-fantominus" data-pk="fantominus">
+        <div class="research-reward-item pk-marcacrin" data-pk="marcacrin">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Fantominus.png" data-shiny="Images/FantominusS.png" alt="Fantominus" class="pokemon-img">
+            <img src="Images/Marcacrin.png" data-shiny="Images/MarcacrinS.png" alt="Marcacrin" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Fantominus</span>
+          <span class="research-reward-name">Marcacrin</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-polichombr" data-pk="polichombr">
+        <div class="research-reward-item pk-stalgamin" data-pk="stalgamin">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Polichombr.png" data-shiny="Images/PolichombrS.png" alt="Polichombr" class="pokemon-img">
+            <img src="Images/Stalgamin.png" data-shiny="Images/StalgaminS.png" alt="Stalgamin" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Polichombr</span>
+          <span class="research-reward-name">Stalgamin</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-skelenox" data-pk="skelenox">
+        <div class="research-reward-item pk-obalie" data-pk="obalie">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Skelenox.png" data-shiny="Images/SkelenoxS.png" alt="Skelénox" class="pokemon-img">
+            <img src="Images/Obalie.png" data-shiny="Images/ObalieS.png" alt="Obalie" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Skelénox</span>
+          <span class="research-reward-name">Obalie</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-baudrive" data-pk="baudrive">
+        <div class="research-reward-item pk-blizzi" data-pk="blizzi">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Baudrive.png" data-shiny="Images/BaudriveS.png" alt="Baudrive" class="pokemon-img">
+            <img src="Images/Blizzi.png" data-shiny="Images/BlizziS.png" alt="Blizzi" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Baudrive</span>
+          <span class="research-reward-name">Blizzi</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-tutafeh" data-pk="tutafeh">
+        <div class="research-reward-item pk-sorbebe" data-pk="sorbebe">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Tutafeh.png" data-shiny="Images/TutafehS.png" alt="Tutafeh" class="pokemon-img">
+            <img src="Images/Sorbebe.png" data-shiny="Images/SorbebeS.png" alt="Sorbébé" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Tutafeh</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-gringolem" data-pk="gringolem">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Gringolem.png" data-shiny="Images/GringolemS.png" alt="Gringolem" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Gringolem</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-      </div>
-    </div>
-    <div class="research-card">
-      <span class="research-task">Attrape 10 Pokémon de type Ténèbres</span>
-      <div class="research-rewards">
-        <div class="research-reward-item pk-cornebre" data-pk="cornebre">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Cornebre.png" data-shiny="Images/CornebreS.png" alt="Cornèbre" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Cornèbre</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-farfuret" data-pk="farfuret">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Farfuret.png" data-shiny="Images/FarfuretS.png" alt="Farfuret" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Farfuret</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-medhyena" data-pk="medhyena">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Medhyena.png" data-shiny="Images/MedhyenaS.png" alt="Medhyèna" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Medhyèna</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-chacripan" data-pk="chacripan">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Chacripan.png" data-shiny="Images/ChacripanS.png" alt="Chacripan" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Chacripan</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-sovkipou" data-pk="sovkipou">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Sovkipou.png" data-shiny="Images/SovkipouS.png" alt="Sovkipou" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Sovkipou</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-goupilou" data-pk="goupilou">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Goupilou.png" data-shiny="Images/GoupilouS.png" alt="Goupilou" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Goupilou</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-      </div>
-    </div>
-    <div class="research-card">
-      <span class="research-task">Attrape un Pokémon de type Dragon</span>
-      <div class="research-rewards">
-        <div class="research-reward-item pk-minidraco" data-pk="minidraco">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Minidraco.png" data-shiny="Images/MinidracoS.png" alt="Minidraco" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Minidraco</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-draby" data-pk="draby">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Draby.png" data-shiny="Images/DrabyS.png" alt="Draby" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Draby</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-coupenotte" data-pk="coupenotte">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Coupenotte.png" data-shiny="Images/CoupenotteS.png" alt="Coupenotte" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Coupenotte</span>
+          <span class="research-reward-name">Sorbébé</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
       </div>
     </div>
   </div>
-  <h2 class="category-title tier-1">Tâches de Lancers</h2>
+  <h2 class="category-title tier-1" id="lancers">Tâches de Lancers</h2>
   <div class="research-list">
     <div class="research-card">
       <span class="research-task">Fais 10 Lancers à effet</span>
       <div class="research-rewards">
-        <div class="research-reward-item pk-racaillou-a" data-pk="racaillou-a">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/RacaillouA.png" data-shiny="Images/RacaillouAS.png" alt="Racaillou d'Alola" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Racaillou<br>d'Alola</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
         <div class="research-reward-item pk-elektek" data-pk="elektek">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
             <img src="Images/Elektek.png" data-shiny="Images/ElektekS.png" alt="Élektek" class="pokemon-img">
           </div>
           <span class="research-reward-name">Élektek</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-magmar" data-pk="magmar">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Magmar.png" data-shiny="Images/MagmarS.png" alt="Magmar" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Magmar</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-makuhita" data-pk="makuhita">
@@ -452,12 +528,12 @@
           <span class="research-reward-name">Balbuto</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-teraclope" data-pk="teraclope">
+        <div class="research-reward-item pk-polichombr" data-pk="polichombr">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Teraclope.png" data-shiny="Images/TeraclopeS.png" alt="Téraclope" class="pokemon-img">
+            <img src="Images/Polichombr.png" data-shiny="Images/PolichombrS.png" alt="Polichombr" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Téraclope</span>
+          <span class="research-reward-name">Polichombr</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-etourvol" data-pk="etourvol">
@@ -526,12 +602,12 @@
     <div class="research-card">
       <span class="research-task">Fais 10 Jolis Lancers</span>
       <div class="research-rewards">
-        <div class="research-reward-item pk-magmar" data-pk="magmar">
+        <div class="research-reward-item pk-piafabec" data-pk="piafabec">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Magmar.png" data-shiny="Images/MagmarS.png" alt="Magmar" class="pokemon-img">
+            <img src="Images/Piafabec.png" data-shiny="Images/PiafabecS.png" alt="Piafabec" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Magmar</span>
+          <span class="research-reward-name">Piafabec</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-magicarpe" data-pk="magicarpe">
@@ -542,68 +618,68 @@
           <span class="research-reward-name">Magicarpe</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-tournegrin" data-pk="tournegrin">
+        <div class="research-reward-item pk-nirondelle" data-pk="nirondelle">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Tournegrin.png" data-shiny="Images/TournegrinS.png" alt="Tournegrin" class="pokemon-img">
+            <img src="Images/Nirondelle.png" data-shiny="Images/NirondelleS.png" alt="Nirondelle" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Tournegrin</span>
+          <span class="research-reward-name">Nirondelle</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-pifeuil" data-pk="pifeuil">
+        <div class="research-reward-item pk-wailmer" data-pk="wailmer">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Pifeuil.png" data-shiny="Images/PifeuilS.png" alt="Pifeuil" class="pokemon-img">
+            <img src="Images/Wailmer.png" data-shiny="Images/WailmerS.png" alt="Wailmer" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Pifeuil</span>
+          <span class="research-reward-name">Wailmer</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-nodulithe" data-pk="nodulithe">
+        <div class="research-reward-item pk-tylton" data-pk="tylton">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Nodulithe.png" data-shiny="Images/NodulitheS.png" alt="Nodulithe" class="pokemon-img">
+            <img src="Images/Tylton.png" data-shiny="Images/TyltonS.png" alt="Tylton" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Nodulithe</span>
+          <span class="research-reward-name">Tylton</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-limonde-g" data-pk="limonde-g">
+        <div class="research-reward-item pk-keunotor" data-pk="keunotor">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/LimondeG.png" data-shiny="Images/LimondeGS.png" alt="Limonde de Galar" class="pokemon-img">
+            <img src="Images/Keunotor.png" data-shiny="Images/KeunotorS.png" alt="Keunotor" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Limonde<br>de Galar</span>
+          <span class="research-reward-name">Keunotor</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-limonde" data-pk="limonde">
+        <div class="research-reward-item pk-passerouge" data-pk="passerouge">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Limonde.png" data-shiny="Images/LimondeS.png" alt="Limonde" class="pokemon-img">
+            <img src="Images/Passerouge.png" data-shiny="Images/PasserougeS.png" alt="Passerouge" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Limonde</span>
+          <span class="research-reward-name">Passerouge</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-piclairon" data-pk="piclairon">
+        <div class="research-reward-item pk-manglouton" data-pk="manglouton">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Piclairon.png" data-shiny="Images/PiclaironS.png" alt="Piclairon" class="pokemon-img">
+            <img src="Images/Manglouton.png" data-shiny="Images/MangloutonS.png" alt="Manglouton" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Piclairon</span>
+          <span class="research-reward-name">Manglouton</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-vorasterie" data-pk="vorasterie">
+        <div class="research-reward-item pk-nounourson" data-pk="nounourson">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Vorasterie.png" data-shiny="Images/VorasterieS.png" alt="Vorastérie" class="pokemon-img">
+            <img src="Images/Nounourson.png" data-shiny="Images/NounoursonS.png" alt="Nounourson" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Vorastérie</span>
+          <span class="research-reward-name">Nounourson</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-lilliterelle" data-pk="lilliterelle">
+        <div class="research-reward-item pk-sovkipou" data-pk="sovkipou">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Lilliterelle.png" data-shiny="Images/LilliterelleS.png" alt="Lilliterelle" class="pokemon-img">
+            <img src="Images/Sovkipou.png" data-shiny="Images/SovkipouS.png" alt="Sovkipou" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Lilliterelle</span>
+          <span class="research-reward-name">Sovkipou</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
       </div>
@@ -682,7 +758,7 @@
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
             <img src="Images/Spinda.png" data-shiny="Images/SpindaS.png" alt="Spinda" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Spinda<br>4 et 5</span>
+          <span class="research-reward-name">Spinda</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
       </div>
@@ -690,12 +766,12 @@
     <div class="research-card">
       <span class="research-task">Fais 2 Excellents Lancers</span>
       <div class="research-rewards">
-        <div class="research-reward-item pk-minidraco" data-pk="minidraco">
+        <div class="research-reward-item pk-terhal" data-pk="terhal">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Minidraco.png" data-shiny="Images/MinidracoS.png" alt="Minidraco" class="pokemon-img">
+            <img src="Images/Terhal.png" data-shiny="Images/TerhalS.png" alt="Terhal" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Minidraco</span>
+          <span class="research-reward-name">Terhal</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
       </div>
@@ -730,7 +806,7 @@
       </div>
     </div>
   </div>
-  <h2 class="category-title tier-1">Tâches d'Exploration</h2>
+  <h2 class="category-title tier-1" id="exploration">Tâches d'Exploration</h2>
   <div class="research-list">
     <div class="research-card">
       <span class="research-task">Explore 2 km</span>
@@ -743,44 +819,52 @@
           <span class="research-reward-name">Caninos</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-ponyta" data-pk="ponyta">
+        <div class="research-reward-item pk-ptitard" data-pk="ptitard">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Ponyta.png" data-shiny="Images/PonytaS.png" alt="Ponyta" class="pokemon-img">
+            <img src="Images/Ptitard.png" data-shiny="Images/PtitardS.png" alt="Ptitard" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Ponyta</span>
+          <span class="research-reward-name">Ptitard</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-ponyta-g" data-pk="ponyta-g">
+        <div class="research-reward-item pk-soporifik" data-pk="soporifik">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/PonytaG.png" data-shiny="Images/PonytaGS.png" alt="Ponyta de Galar" class="pokemon-img">
+            <img src="Images/Soporifik.png" data-shiny="Images/SoporifikS.png" alt="Soporifik" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Ponyta<br>de Galar</span>
+          <span class="research-reward-name">Soporifik</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-ramoloss" data-pk="ramoloss">
+        <div class="research-reward-item pk-voltorbe" data-pk="voltorbe">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Ramoloss.png" data-shiny="Images/RamolossS.png" alt="Ramoloss" class="pokemon-img">
+            <img src="Images/Voltorbe.png" data-shiny="Images/VoltorbeS.png" alt="Voltorbe" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Ramoloss</span>
+          <span class="research-reward-name">Voltorbe</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-ramoloss-g" data-pk="ramoloss-g">
+        <div class="research-reward-item pk-voltorbe-h" data-pk="voltorbe-h">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/RamolossG.png" data-shiny="Images/RamolossGS.png" alt="Ramoloss de Galar" class="pokemon-img">
+            <img src="Images/VoltorbeH.png" data-shiny="Images/VoltorbeHS.png" alt="Voltorbe de Hisui" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Ramoloss<br>de Galar</span>
+          <span class="research-reward-name">Voltorbe<br>de Hisui</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-lokhlass" data-pk="lokhlass">
+        <div class="research-reward-item pk-excelangue" data-pk="excelangue">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Lokhlass.png" data-shiny="Images/LokhlassS.png" alt="Lokhlass" class="pokemon-img">
+            <img src="Images/Excelangue.png" data-shiny="Images/ExcelangueS.png" alt="Excelangue" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Lokhlass</span>
+          <span class="research-reward-name">Excelangue</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-natu" data-pk="natu">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Natu.png" data-shiny="Images/NatuS.png" alt="Natu" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Natu</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-malosse" data-pk="malosse">
@@ -791,20 +875,12 @@
           <span class="research-reward-name">Malosse</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-dynavolt" data-pk="dynavolt">
+        <div class="research-reward-item pk-barloche" data-pk="barloche">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Dynavolt.png" data-shiny="Images/DynavoltS.png" alt="Dynavolt" class="pokemon-img">
+            <img src="Images/Barloche.png" data-shiny="Images/BarlocheS.png" alt="Barloche" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Dynavolt</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-wailmer" data-pk="wailmer">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Wailmer.png" data-shiny="Images/WailmerS.png" alt="Wailmer" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Wailmer</span>
+          <span class="research-reward-name">Barloche</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-ponchien" data-pk="ponchien">
@@ -820,12 +896,12 @@
     <div class="research-card">
       <span class="research-task">Fais Éclore 1 Œuf</span>
       <div class="research-rewards">
-        <div class="research-reward-item pk-ossatueur-a" data-pk="ossatueur-a">
+        <div class="research-reward-item pk-noadkoko-a" data-pk="noadkoko-a">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/OssatueurA.png" data-shiny="Images/OssatueurAS.png" alt="Ossatueur d'Alola" class="pokemon-img">
+            <img src="Images/NoadkokoA.png" data-shiny="Images/NoadkokoAS.png" alt="Noadkoko d'Alola" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Ossatueur<br>d'Alola</span>
+          <span class="research-reward-name">Noadkoko<br>d'Alola</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-insecateur" data-pk="insecateur">
@@ -836,12 +912,20 @@
           <span class="research-reward-name">Insécateur</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-noarfang" data-pk="noarfang">
+        <div class="research-reward-item pk-coxyclaque" data-pk="coxyclaque">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Noarfang.png" data-shiny="Images/NoarfangS.png" alt="Noarfang" class="pokemon-img">
+            <img src="Images/Coxyclaque.png" data-shiny="Images/CoxyclaqueS.png" alt="Coxyclaque" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Noarfang</span>
+          <span class="research-reward-name">Coxyclaque</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-migalos" data-pk="migalos">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Migalos.png" data-shiny="Images/MigalosS.png" alt="Migalos" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Migalos</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-simularbre" data-pk="simularbre">
@@ -860,20 +944,20 @@
           <span class="research-reward-name">Ningale</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-lilia" data-pk="lilia">
+        <div class="research-reward-item pk-kranidos" data-pk="kranidos">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Lilia.png" data-shiny="Images/LiliaS.png" alt="Lilia" class="pokemon-img">
+            <img src="Images/Kranidos.png" data-shiny="Images/KranidosS.png" alt="Kranidos" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Lilia</span>
+          <span class="research-reward-name">Kranidos</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-anorith" data-pk="anorith">
+        <div class="research-reward-item pk-dinoclier" data-pk="dinoclier">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Anorith.png" data-shiny="Images/AnorithS.png" alt="Anorith" class="pokemon-img">
+            <img src="Images/Dinoclier.png" data-shiny="Images/DinoclierS.png" alt="Dinoclier" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Anorith</span>
+          <span class="research-reward-name">Dinoclier</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-apitrini" data-pk="apitrini">
@@ -900,28 +984,12 @@
           <span class="research-reward-name">Miamiasme</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-polarhume" data-pk="polarhume">
+        <div class="research-reward-item pk-psystigri" data-pk="psystigri">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Polarhume.png" data-shiny="Images/PolarhumeS.png" alt="Polarhume" class="pokemon-img">
+            <img src="Images/Psystigri.png" data-shiny="Images/PsystigriS.png" alt="Psystigri" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Polarhume</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-nounourson" data-pk="nounourson">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Nounourson.png" data-shiny="Images/NounoursonS.png" alt="Nounourson" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Nounourson</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-sovkipou" data-pk="sovkipou">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Sovkipou.png" data-shiny="Images/SovkipouS.png" alt="Sovkipou" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Sovkipou</span>
+          <span class="research-reward-name">Psystigri</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-patachiot" data-pk="patachiot">
@@ -1003,6 +1071,14 @@
     <div class="research-card">
       <span class="research-task">Fais tourner 5 Pokéstop ou Arènes</span>
       <div class="research-rewards">
+        <div class="research-reward-item pk-sabelette" data-pk="sabelette">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Sabelette.png" data-shiny="Images/SabeletteS.png" alt="Sabelette" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Sabelette</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
         <div class="research-reward-item pk-caninos" data-pk="caninos">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
@@ -1035,27 +1111,6 @@
           <span class="research-reward-name">Ramoloss<br>de Galar</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-      </div>
-    </div>
-    <div class="research-card">
-      <span class="research-task">Fais tourner 5 Pokéstop</span>
-      <div class="research-rewards">
-        <div class="research-reward-item pk-sabelette" data-pk="sabelette">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Sabelette.png" data-shiny="Images/SabeletteS.png" alt="Sabelette" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Sabelette</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-sabelette-a" data-pk="sabelette-a">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/SabeletteA.png" data-shiny="Images/SabeletteAS.png" alt="Sabelette d'Alola" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Sabelette<br>d'Alola</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
         <div class="research-reward-item pk-insolourdo" data-pk="insolourdo">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
@@ -1070,14 +1125,6 @@
             <img src="Images/Farfuret.png" data-shiny="Images/FarfuretS.png" alt="Farfuret" class="pokemon-img">
           </div>
           <span class="research-reward-name">Farfuret</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-zigzaton" data-pk="zigzaton">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Zigzaton.png" data-shiny="Images/ZigzatonS.png" alt="Zigzaton" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Zigzaton</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-zigzaton-g" data-pk="zigzaton-g">
@@ -1152,12 +1199,12 @@
           <span class="research-reward-name">Larvadar</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-embrochet" data-pk="embrochet">
+        <div class="research-reward-item pk-voltoutou" data-pk="voltoutou">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Embrochet.png" data-shiny="Images/EmbrochetS.png" alt="Embrochet" class="pokemon-img">
+            <img src="Images/Voltoutou.png" data-shiny="Images/VoltoutouS.png" alt="Voltoutou" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Embrochet</span>
+          <span class="research-reward-name">Voltoutou</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-tissenboule" data-pk="tissenboule">
@@ -1282,11 +1329,19 @@
       </div>
     </div>
   </div>
-  <h2 class="category-title tier-1">Tâches de Combat</h2>
+  <h2 class="category-title tier-1" id="combat">Tâches de Combat</h2>
   <div class="research-list">
     <div class="research-card">
       <span class="research-task">Gagne un Raid</span>
       <div class="research-rewards">
+        <div class="research-reward-item pk-magneton" data-pk="magneton">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Magneton.png" data-shiny="Images/MagnetonS.png" alt="Magnéton" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Magnéton</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
         <div class="research-reward-item pk-lokhlass" data-pk="lokhlass">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
@@ -1335,6 +1390,14 @@
           <span class="research-reward-name">Cochignon</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
+        <div class="research-reward-item pk-vibraninf" data-pk="vibraninf">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Vibraninf.png" data-shiny="Images/VibraninfS.png" alt="Vibraninf" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Vibraninf</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
         <div class="research-reward-item pk-phogleur" data-pk="phogleur">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
@@ -1351,14 +1414,6 @@
           <span class="research-reward-name">Métang</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-luxio" data-pk="luxio">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Luxio.png" data-shiny="Images/LuxioS.png" alt="Luxio" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Luxio</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
         <div class="research-reward-item pk-carmache" data-pk="carmache">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
@@ -1367,20 +1422,12 @@
           <span class="research-reward-name">Carmache</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-melancolux" data-pk="melancolux">
+        <div class="research-reward-item pk-colombeau" data-pk="colombeau">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Melancolux.png" data-shiny="Images/MelancoluxS.png" alt="Mélancolux" class="pokemon-img">
+            <img src="Images/Colombeau.png" data-shiny="Images/ColombeauS.png" alt="Colombeau" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Mélancolux</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-braisillon" data-pk="braisillon">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Braisillon.png" data-shiny="Images/BraisillonS.png" alt="Braisillon" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Braisillon</span>
+          <span class="research-reward-name">Colombeau</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
       </div>
@@ -1438,14 +1485,6 @@
     <div class="research-card">
       <span class="research-task">Bats un Sbire de la Team Go Rocket</span>
       <div class="research-rewards">
-        <div class="research-reward-item pk-arbok" data-pk="arbok">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Arbok.png" data-shiny="Images/ArbokS.png" alt="Arbok" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Arbok</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
         <div class="research-reward-item pk-miaouss" data-pk="miaouss">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
@@ -1454,30 +1493,30 @@
           <span class="research-reward-name">Miaouss</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-smogogo" data-pk="smogogo">
+        <div class="research-reward-item pk-viskuse" data-pk="viskuse-m">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Smogogo.png" data-shiny="Images/SmogogoS.png" alt="Smogogo" class="pokemon-img">
+            <img src="Images/ViskuseM.png" data-shiny="Images/ViskuseMS.png" alt="Viskuse" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Smogogo</span>
+          <span class="research-reward-name">Viskuse</span>
+          <span class="research-cp" data-pc="n15"></span>
+        </div>
+        <div class="research-reward-item pk-sovkipou" data-pk="sovkipou">
+          <div class="research-image-container">
+            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+            <img src="Images/Sovkipou.png" data-shiny="Images/SovkipouS.png" alt="Sovkipou" class="pokemon-img">
+          </div>
+          <span class="research-reward-name">Sovkipou</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
       </div>
     </div>
   </div>
-  <h2 class="category-title tier-1">Autres Tâches</h2>
+  <h2 class="category-title tier-1" id="autres">Autres Tâches</h2>
   <div class="research-list">
     <div class="research-card">
       <span class="research-task">Fais Évoluer un Pokémon</span>
       <div class="research-rewards">
-        <div class="research-reward-item pk-hypocean" data-pk="hypocean">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Hypocean.png" data-shiny="Images/HypoceanS.png" alt="Hypocéan" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Hypocéan</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
         <div class="research-reward-item pk-evoli" data-pk="evoli">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
@@ -1486,20 +1525,20 @@
           <span class="research-reward-name">Évoli</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-ursaring" data-pk="ursaring">
+        <div class="research-reward-item pk-galopa" data-pk="galopa">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Ursaring.png" data-shiny="Images/UrsaringS.png" alt="Ursaring" class="pokemon-img">
+            <img src="Images/Galopa.png" data-shiny="Images/GalopaS.png" alt="Galopa" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Ursaring</span>
+          <span class="research-reward-name">Galopa</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-volcaropod" data-pk="volcaropod">
+        <div class="research-reward-item pk-octillery" data-pk="octillery">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Volcaropod.png" data-shiny="Images/VolcaropodS.png" alt="Volcaropod" class="pokemon-img">
+            <img src="Images/Octillery.png" data-shiny="Images/OctilleryS.png" alt="Octillery" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Volcaropod</span>
+          <span class="research-reward-name">Octillery</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-groret" data-pk="groret">
@@ -1510,20 +1549,20 @@
           <span class="research-reward-name">Groret</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-scobolide" data-pk="scobolide">
+        <div class="research-reward-item pk-cacturne" data-pk="cacturne">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Scobolide.png" data-shiny="Images/ScobolideS.png" alt="Scobolide" class="pokemon-img">
+            <img src="Images/Cacturne.png" data-shiny="Images/CacturneS.png" alt="Cacturne" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Scobolide</span>
+          <span class="research-reward-name">Cacturne</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-lamperoie" data-pk="lamperoie">
+        <div class="research-reward-item pk-zeblitz" data-pk="zeblitz">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Lamperoie.png" data-shiny="Images/LamperoieS.png" alt="Lampéroie" class="pokemon-img">
+            <img src="Images/Zeblitz.png" data-shiny="Images/ZeblitzS.png" alt="Zéblitz" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Lampéroie</span>
+          <span class="research-reward-name">Zéblitz</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
         <div class="research-reward-item pk-excavarenne" data-pk="excavarenne">
@@ -1537,7 +1576,7 @@
       </div>
     </div>
     <div class="research-card">
-      <span class="research-task">Recharge 3 fois un Pokémon</span>
+      <span class="research-task">Recharge un Pokémon 3 fois</span>
       <div class="research-rewards">
         <div class="research-reward-item pk-bulbizarre" data-pk="bulbizarre">
           <div class="research-image-container">
@@ -1566,7 +1605,7 @@
       </div>
     </div>
     <div class="research-card">
-      <span class="research-task">Recharge 5 fois un Pokémon</span>
+      <span class="research-task">Recharge un Pokémon 5 fois</span>
       <div class="research-rewards">
         <div class="research-reward-item pk-vipelierre" data-pk="vipelierre">
           <div class="research-image-container">
@@ -1595,7 +1634,7 @@
       </div>
     </div>
     <div class="research-card">
-      <span class="research-task">Recharge 7 fois un Pokémon</span>
+      <span class="research-task">Recharge un Pokémon 7 fois</span>
       <div class="research-rewards">
         <div class="research-reward-item pk-brindibou" data-pk="brindibou">
           <div class="research-image-container">
@@ -1626,36 +1665,36 @@
     <div class="research-card">
       <span class="research-task">Échange un Pokémon</span>
       <div class="research-rewards">
-        <div class="research-reward-item pk-tetarte" data-pk="tetarte">
+        <div class="research-reward-item pk-lombre" data-pk="lombre">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Tetarte.png" data-shiny="Images/TetarteS.png" alt="Têtarte" class="pokemon-img">
+            <img src="Images/Lombre.png" data-shiny="Images/LombreS.png" alt="Lombre" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Têtarte</span>
+          <span class="research-reward-name">Lombre</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-kadabra" data-pk="kadabra">
+        <div class="research-reward-item pk-pifeuil" data-pk="pifeuil">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Kadabra.png" data-shiny="Images/KadabraS.png" alt="Kadabra" class="pokemon-img">
+            <img src="Images/Pifeuil.png" data-shiny="Images/PifeuilS.png" alt="Pifeuil" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Kadabra</span>
+          <span class="research-reward-name">Pifeuil</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-machopeur" data-pk="machopeur">
+        <div class="research-reward-item pk-luxio" data-pk="luxio">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Machopeur.png" data-shiny="Images/MachopeurS.png" alt="Machopeur" class="pokemon-img">
+            <img src="Images/Luxio.png" data-shiny="Images/LuxioS.png" alt="Luxio" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Machopeur</span>
+          <span class="research-reward-name">Luxio</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
-        <div class="research-reward-item pk-spectrum" data-pk="spectrum">
+        <div class="research-reward-item pk-lamperoie" data-pk="lamperoie">
           <div class="research-image-container">
             <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Spectrum.png" data-shiny="Images/SpectrumS.png" alt="Spectrum" class="pokemon-img">
+            <img src="Images/Lamperoie.png" data-shiny="Images/LamperoieS.png" alt="Lampéroie" class="pokemon-img">
           </div>
-          <span class="research-reward-name">Spectrum</span>
+          <span class="research-reward-name">Lampéroie</span>
           <span class="research-cp" data-pc="n15"></span>
         </div>
       </div>
@@ -1697,557 +1736,6 @@
         </div>
       </div>
     </div>
-  </div>
-  <h2 class="category-title tier-1">
-    <button class="category-toggle" aria-expanded="false" aria-controls="sept-jours-content" onclick="toggleBanner(this, 'sept-jours-content', 'sept-jours-arrow')">
-      Récompense des 7 Jours
-      <span class="intro-arrow" id="sept-jours-arrow">▾</span>
-    </button>
-  </h2>
-  <div class="intro-content" id="sept-jours-content">
-  <div class="research-list">
-    <div class="research-card">
-      <span class="research-task">Récompense des 7 jours</span>
-      <div class="research-rewards">
-        <div class="research-reward-item pk-florizarre" data-pk="florizarre">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/FlorizarreM.png" data-shiny="Images/FlorizarreMS.png" alt="Florizarre" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Florizarre</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-dracaufeu" data-pk="dracaufeu">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Dracaufeu.png" data-shiny="Images/DracaufeuS.png" alt="Dracaufeu" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Dracaufeu</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-tortank" data-pk="tortank">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Tortank.png" data-shiny="Images/TortankS.png" alt="Tortank" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Tortank</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-aeromite" data-pk="aeromite">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Aeromite.png" data-shiny="Images/AeromiteS.png" alt="Aéromite" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Aéromite</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-persian" data-pk="persian">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Persian.png" data-shiny="Images/PersianS.png" alt="Persian" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Persian</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-akwakwak" data-pk="akwakwak">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Akwakwak.png" data-shiny="Images/AkwakwakS.png" alt="Akwakwak" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Akwakwak</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-arcanin" data-pk="arcanin">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Arcanin.png" data-shiny="Images/ArcaninS.png" alt="Arcanin" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Arcanin</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-lamantine" data-pk="lamantine">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Lamantine.png" data-shiny="Images/LamantineS.png" alt="Lamantine" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Lamantine</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-hypnomade" data-pk="hypnomade">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Hypnomade.png" data-shiny="Images/HypnomadeS.png" alt="Hypnomade" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Hypnomade</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-electrode" data-pk="electrode">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Electrode.png" data-shiny="Images/ElectrodeS.png" alt="Électrode" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Électrode</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-ossatueur" data-pk="ossatueur">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Ossatueur.png" data-shiny="Images/OssatueurS.png" alt="Ossatueur" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Ossatueur</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-smogogo" data-pk="smogogo">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Smogogo.png" data-shiny="Images/SmogogoS.png" alt="Smogogo" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Smogogo</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-poissoroy" data-pk="poissoroy">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Poissoroy.png" data-shiny="Images/PoissoroyS.png" alt="Poissoroy" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Poissoroy</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-staross" data-pk="staross">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Staross.png" data-shiny="Images/StarossS.png" alt="Staross" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Staross</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-amonistar" data-pk="amonistar">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Amonistar.png" data-shiny="Images/AmonistarS.png" alt="Amonistar" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Amonistar</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-kabutops" data-pk="kabutops">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Kabutops.png" data-shiny="Images/KabutopsS.png" alt="Kabutops" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Kabutops</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-minidraco" data-pk="minidraco">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Minidraco.png" data-shiny="Images/MinidracoS.png" alt="Minidraco" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Minidraco</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-dracolosse" data-pk="dracolosse">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Dracolosse.png" data-shiny="Images/DracolosseS.png" alt="Dracolosse" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Dracolosse</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-meganium" data-pk="meganium">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Meganium.png" data-shiny="Images/MeganiumS.png" alt="Méganium" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Méganium</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-typhlosion" data-pk="typhlosion">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Typhlosion.png" data-shiny="Images/TyphlosionS.png" alt="Typhlosion" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Typhlosion</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-aligatueur" data-pk="aligatueur">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Aligatueur.png" data-shiny="Images/AligatueurS.png" alt="Aligatueur" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Aligatueur</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-xatu" data-pk="xatu">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Xatu.png" data-shiny="Images/XatuS.png" alt="Xatu" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Xatu</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-azumarill" data-pk="azumarill">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Azumarill.png" data-shiny="Images/AzumarillS.png" alt="Azumarill" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Azumarill</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-ursaring" data-pk="ursaring">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Ursaring.png" data-shiny="Images/UrsaringS.png" alt="Ursaring" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Ursaring</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-donphan" data-pk="donphan">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Donphan.png" data-shiny="Images/DonphanS.png" alt="Donphan" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Donphan</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-leuphorie" data-pk="leuphorie">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Leuphorie.png" data-shiny="Images/LeuphorieS.png" alt="Leuphorie" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Leuphorie</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-embrylex" data-pk="embrylex">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Embrylex.png" data-shiny="Images/EmbrylexS.png" alt="Embrylex" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Embrylex</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-jungko" data-pk="jungko">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Jungko.png" data-shiny="Images/JungkoS.png" alt="Jungko" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Jungko</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-brasegali" data-pk="brasegali">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Brasegali.png" data-shiny="Images/BrasegaliS.png" alt="Braségali" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Braségali</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-laggron" data-pk="laggron">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Laggron.png" data-shiny="Images/LaggronS.png" alt="Laggron" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Laggron</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-charmina" data-pk="charmina">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Charmina.png" data-shiny="Images/CharminaS.png" alt="Charmina" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Charmina</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-barbicha" data-pk="barbicha">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Barbicha.png" data-shiny="Images/BarbichaS.png" alt="Barbicha" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Barbicha</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-colhomard" data-pk="colhomard">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Colhomard.png" data-shiny="Images/ColhomardS.png" alt="Colhomard" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Colhomard</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-kaorine" data-pk="kaorine">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Kaorine.png" data-shiny="Images/KaorineS.png" alt="Kaorine" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Kaorine</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-draby" data-pk="draby">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Draby.png" data-shiny="Images/DrabyS.png" alt="Draby" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Draby</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-terhal" data-pk="terhal">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Terhal.png" data-shiny="Images/TerhalS.png" alt="Terhal" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Terhal</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-torterra" data-pk="torterra">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Torterra.png" data-shiny="Images/TorterraS.png" alt="Torterra" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Torterra</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-simiabraz" data-pk="simiabraz">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Simiabraz.png" data-shiny="Images/SimiabrazS.png" alt="Simiabraz" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Simiabraz</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-pingoleon" data-pk="pingoleon">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Pingoleon.png" data-shiny="Images/PingoleonS.png" alt="Pingoléon" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Pingoléon</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-coatox" data-pk="coatox">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Coatox.png" data-shiny="Images/CoatoxS.png" alt="Coatox" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Coatox</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-majaspic" data-pk="majaspic">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Majaspic.png" data-shiny="Images/MajaspicS.png" alt="Majaspic" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Majaspic</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-roitiflam" data-pk="roitiflam">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Roitiflam.png" data-shiny="Images/RoitiflamS.png" alt="Roitiflam" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Roitiflam</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-clamiral" data-pk="clamiral">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Clamiral.png" data-shiny="Images/ClamiralS.png" alt="Clamiral" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Clamiral</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-minotaupe" data-pk="minotaupe">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Minotaupe.png" data-shiny="Images/MinotaupeS.png" alt="Minotaupe" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Minotaupe</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-manternel" data-pk="manternel">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Manternel.png" data-shiny="Images/ManternelS.png" alt="Manternel" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Manternel</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-coupenotte" data-pk="coupenotte">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Coupenotte.png" data-shiny="Images/CoupenotteS.png" alt="Coupenotte" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Coupenotte</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-polagriffe" data-pk="polagriffe">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Polagriffe.png" data-shiny="Images/PolagriffeS.png" alt="Polagriffe" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Polagriffe</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-solochi" data-pk="solochi">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Solochi.png" data-shiny="Images/SolochiS.png" alt="Solochi" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Solochi</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-blindepique" data-pk="blindepique">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Blindepique.png" data-shiny="Images/BlindepiqueS.png" alt="Blindépique" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Blindépique</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-goupelin" data-pk="goupelin">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Goupelin.png" data-shiny="Images/GoupelinS.png" alt="Goupelin" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Goupelin</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-amphinobi" data-pk="amphinobi">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Amphinobi.png" data-shiny="Images/AmphinobiS.png" alt="Amphinobi" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Amphinobi</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-monorpale" data-pk="monorpale">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Monorpale.png" data-shiny="Images/MonorpaleS.png" alt="Monorpale" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Monorpale</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-mucuscule" data-pk="mucuscule">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Mucuscule.png" data-shiny="Images/MucusculeS.png" alt="Mucuscule" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Mucuscule</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-archeduc" data-pk="archeduc">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Archeduc.png" data-shiny="Images/ArcheducS.png" alt="Archéduc" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Archéduc</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-felinferno" data-pk="felinferno">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Felinferno.png" data-shiny="Images/FelinfernoS.png" alt="Félinferno" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Félinferno</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-oratoria" data-pk="oratoria">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Oratoria.png" data-shiny="Images/OratoriaS.png" alt="Oratoria" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Oratoria</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-bebecaille" data-pk="bebecaille">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Bebecaille.png" data-shiny="Images/BebecailleS.png" alt="Bébécaille" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Bébécaille</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-gorythmic" data-pk="gorythmic">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Gorythmic.png" data-shiny="Images/GorythmicS.png" alt="Gorythmic" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Gorythmic</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-pyrobut" data-pk="pyrobut">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Pyrobut.png" data-shiny="Images/PyrobutS.png" alt="Pyrobut" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Pyrobut</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-lezargus" data-pk="lezargus">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Lezargus.png" data-shiny="Images/LezargusS.png" alt="Lézargus" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Lézargus</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-larvadar" data-pk="larvadar">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Larvadar.png" data-shiny="Images/LarvadarS.png" alt="Larvadar" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Larvadar</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-fantyrm" data-pk="fantyrm">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Fantyrm.png" data-shiny="Images/FantyrmS.png" alt="Fantyrm" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Fantyrm</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-miascarade" data-pk="miascarade">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Miascarade.png" data-shiny="Images/MiascaradeS.png" alt="Miascarade" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Miascarade</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-flamigator" data-pk="flamigator">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Flamigator.png" data-shiny="Images/FlamigatorS.png" alt="Flâmigator" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Flâmigator</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-palmaval" data-pk="palmaval">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Palmaval.png" data-shiny="Images/PalmavalS.png" alt="Palmaval" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Palmaval</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-craparoi" data-pk="craparoi">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Craparoi.png" data-shiny="Images/CraparoiS.png" alt="Craparoi" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Craparoi</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-        <div class="research-reward-item pk-frigodo" data-pk="frigodo">
-          <div class="research-image-container">
-            <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-            <img src="Images/Frigodo.png" data-shiny="Images/FrigodoS.png" alt="Frigodo" class="pokemon-img">
-          </div>
-          <span class="research-reward-name">Frigodo</span>
-          <span class="research-cp" data-pc="n15"></span>
-        </div>
-      </div>
-    </div>
-  </div>
   </div>
 </div>
 <script src="script.js"></script>

@@ -258,7 +258,9 @@
       "pc": {
         "n15": null,
         "n20": null,
-        "n25": null
+        "n25": null,
+        "n8": 102,
+        "n13": 169
       }
     },
     "azumarill": {
@@ -572,7 +574,9 @@
       "pc": {
         "n15": 469,
         "n20": 625,
-        "n25": 781
+        "n25": 781,
+        "n8": 246,
+        "n13": 406
       }
     },
     "camerupt": {
@@ -844,7 +848,7 @@
         "Vol"
       ],
       "pc": {
-        "n15": null,
+        "n15": 435,
         "n20": 580,
         "n25": null
       }
@@ -1306,7 +1310,7 @@
         "Dragon"
       ],
       "pc": {
-        "n15": null,
+        "n15": 763,
         "n20": null,
         "n25": null
       }
@@ -1339,7 +1343,7 @@
         "Dragon"
       ],
       "pc": {
-        "n15": null,
+        "n15": 1249,
         "n20": 1665,
         "n25": null
       }
@@ -3367,7 +3371,9 @@
       "pc": {
         "n15": null,
         "n20": null,
-        "n25": null
+        "n25": null,
+        "n8": 226,
+        "n13": 373
       }
     },
     "minidraco": {
@@ -3578,7 +3584,7 @@
         "Vol"
       ],
       "pc": {
-        "n15": null,
+        "n15": 328,
         "n20": null,
         "n25": null
       }
@@ -3661,9 +3667,11 @@
         "Eau"
       ],
       "pc": {
-        "n15": null,
+        "n15": 412,
         "n20": 550,
-        "n25": null
+        "n25": null,
+        "n8": 217,
+        "n13": 357
       }
     },
     "okeoke": {
@@ -3772,7 +3780,9 @@
       "pc": {
         "n15": null,
         "n20": null,
-        "n25": null
+        "n25": null,
+        "n8": 219,
+        "n13": 360
       }
     },
     "ouistempo": {
@@ -4024,7 +4034,7 @@
         "Vol"
       ],
       "pc": {
-        "n15": null,
+        "n15": 363,
         "n20": 484,
         "n25": null
       }
@@ -4851,7 +4861,7 @@
         "Psy"
       ],
       "pc": {
-        "n15": null,
+        "n15": 446,
         "n20": null,
         "n25": null
       }
@@ -4872,7 +4882,9 @@
       "pc": {
         "n15": 215,
         "n20": null,
-        "n25": null
+        "n25": null,
+        "n8": 113,
+        "n13": 186
       }
     },
     "spectrum": {
@@ -5443,7 +5455,7 @@
         "Dragon"
       ],
       "pc": {
-        "n15": null,
+        "n15": 525,
         "n20": null,
         "n25": null
       }
@@ -5534,7 +5546,7 @@
         "Électrik"
       ],
       "pc": {
-        "n15": null,
+        "n15": 432,
         "n20": null,
         "n25": null,
         "n8": 227,
@@ -5847,6 +5859,181 @@
         "n15": 1234,
         "n20": 1645,
         "n25": 2056
+      }
+    },
+    "fouinette": {
+      "types": [
+        "Normal"
+      ],
+      "pc": {
+        "n15": 264,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "ponchiot": {
+      "types": [
+        "Normal"
+      ],
+      "pc": {
+        "n15": 392,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "chinchidou": {
+      "types": [
+        "Normal"
+      ],
+      "pc": {
+        "n15": 374,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "roucool": {
+      "types": [
+        "Normal",
+        "Vol"
+      ],
+      "pc": {
+        "n15": 291,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "yanma": {
+      "types": [
+        "Insecte",
+        "Vol"
+      ],
+      "pc": {
+        "n15": 630,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "picassaut": {
+      "types": [
+        "Normal",
+        "Vol"
+      ],
+      "pc": {
+        "n15": 390,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "piafabec": {
+      "types": null,
+      "pc": {
+        "n15": 342,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "passerouge": {
+      "types": null,
+      "pc": {
+        "n15": 343,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "manglouton": {
+      "types": null,
+      "pc": {
+        "n15": 377,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "natu": {
+      "types": null,
+      "pc": {
+        "n15": 472,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "barloche": {
+      "types": null,
+      "pc": {
+        "n15": 351,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "coxyclaque": {
+      "types": null,
+      "pc": {
+        "n15": 577,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "migalos": {
+      "types": null,
+      "pc": {
+        "n15": 759,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "magneton": {
+      "types": null,
+      "pc": {
+        "n15": 1065,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "colombeau": {
+      "types": null,
+      "pc": {
+        "n15": 618,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "galopa": {
+      "types": null,
+      "pc": {
+        "n15": 1054,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "octillery": {
+      "types": null,
+      "pc": {
+        "n15": 992,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "cacturne": {
+      "types": null,
+      "pc": {
+        "n15": 985,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "zeblitz": {
+      "types": null,
+      "pc": {
+        "n15": 1040,
+        "n20": null,
+        "n25": null
+      }
+    },
+    "etouraptor": {
+      "types": null,
+      "pc": {
+        "n15": 1211,
+        "n20": null,
+        "n25": null
       }
     }
   }

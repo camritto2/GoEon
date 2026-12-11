@@ -1435,6 +1435,119 @@ body:has(.section-nav) .category-title {
   scroll-margin-top: 95px;
 }
 
+/* ==========================================
+   RECHERCHE DANS LA PAGE (TachesEtude.html, script.js §26)
+   La barre de sections et le champ de recherche partagent un seul
+   conteneur collant : la barre de sections y perd son propre sticky.
+   Champ en 16px : en dessous, iOS zoome la page au focus.
+   ========================================== */
+
+.barre-sections {
+  position: sticky;
+  top: 60px;
+  z-index: 9998;
+  background-color: var(--bg-site);
+  border-bottom: 1px solid var(--border-carte);
+}
+
+.barre-sections .section-nav {
+  position: static;
+  border-bottom: none;
+}
+
+.recherche {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 8px 6px;
+  position: relative;
+}
+
+/* Noms complets proposés dès 3 lettres, sous le champ. */
+.recherche-suggestions {
+  position: absolute;
+  top: 100%;
+  left: 8px;
+  right: 8px;
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  background: var(--bg-carte);
+  border: 1px solid var(--border-carte);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.recherche-suggestions li {
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  color: var(--text-principal);
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.recherche-suggestions li:hover { background-color: var(--accent-navbar); color: var(--accent-text-navbar); }
+
+.recherche-champ {
+  flex: 1;
+  min-width: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  padding: 3px 12px;
+  border-radius: 20px;
+  border: 1px solid var(--border-carte);
+  background: var(--bg-carte);
+  color: var(--text-principal);
+}
+
+.recherche-champ:focus {
+  outline: none;
+  border-color: var(--accent-navbar);
+}
+
+.recherche-compteur {
+  flex-shrink: 0;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  color: var(--text-secondaire);
+  white-space: nowrap;
+}
+
+.recherche-btn {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  font-size: 11px;
+  line-height: 1;
+  color: var(--text-secondaire);
+  background: var(--bg-carte);
+  border: 1px solid var(--border-carte);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.recherche-btn:hover {
+  background-color: var(--accent-navbar);
+  color: var(--accent-text-navbar);
+}
+
+/* Résultats : tous entourés, celui en cours en plus marqué. */
+.recherche-trouve {
+  outline: 2px solid var(--accent-navbar);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+.recherche-actuel {
+  outline-width: 4px;
+  background-color: rgba(246, 173, 85, 0.25);
+}
+
+body:has(.recherche) .category-title { scroll-margin-top: 130px; }
+
+/* Astuce sous la barre collante : un peu d'air (sa marge haute est négative). */
+.barre-sections + .research-helper { margin-top: 12px; }
+
 /* Onglets Raids / Raids Obscurs.
    Deux liens vers deux pages, pas de JavaScript et pas d'état à gérer :
    l'onglet actif est celui qui porte aria-current, posé dans le HTML de
@@ -1704,5 +1817,11 @@ body.dark-mode .proba-icon {
   .raids-onglets { gap: 8px; margin-bottom: 16px; }
   .raids-onglets a { font-size: 15px; padding: 8px 20px; }
   body:has(.section-nav) .category-title { scroll-margin-top: 115px; }
+  body:has(.recherche) .category-title { scroll-margin-top: 160px; }
+  .recherche { justify-content: center; padding: 0 10px 8px; }
+  .recherche-champ { flex: 0 1 420px; }
+  .recherche-suggestions { left: 50%; right: auto; width: 420px; transform: translateX(-50%); }
+  .recherche-compteur { font-size: 13px; }
+  .barre-sections + .research-helper { margin-top: 18px; }
 
 }

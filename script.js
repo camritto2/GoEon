@@ -2079,3 +2079,116 @@ if (document.querySelector('.raids-date[data-debut]')) {
     })
     .catch(() => etatNonAbonne());
 })();
+
+
+// 26. RECHERCHE DANS LA PAGE (TachesEtude.html)
+// ------------------------------------------
+// Idée de Johann : taper un nom de Pokémon (ou son début) mène à sa carte,
+// comme Ctrl+F. On cherche aussi dans les tâches.
+//  - Pokémon : le nom ou l'un de ses mots COMMENCE par la saisie
+//    (« ram » trouve Ramoloss, « galar » trouve Ramoloss de Galar).
+//  - Tâches : la saisie peut être n'importe où (« lancer », « raid »).
+//  - Sans accent ni majuscule : « eto » trouve Étourmi.
+//  - 2 caractères minimum. Entrée (ou ▼) : résultat suivant,
+//    Maj+Entrée (ou ▲) : précédent, Échap : on efface.
+//  - Dès 3 caractères, les noms complets des Pokémon trouvés sont proposés
+//    sous le champ (idée de Cam du 11/12) ; un clic y mène directement.
+//  - Les éléments masqués sont sautés ; la recherche se refait à chaque
+//    frappe, donc les tâches d'évènement ajoutées par la §24 sont prises.
+//  - Les noms se lisent avec innerText : « Caninos<br>de Hisui » donne
+//    « Caninos de Hisui » (textContent collerait les deux mots).
+(function () {
+  const zone = document.querySelector('.recherche');
+  if (!zone) return;
+  const champ = zone.querySelector('.recherche-champ');
+  const compteur = zone.querySelector('.recherche-compteur');
+  const boutons = [...zone.querySelectorAll('.recherche-btn')];
+  const liste = document.createElement('ul');
+  liste.className = 'recherche-suggestions';
+  liste.hidden = true;
+  zone.appendChild(liste);
+
+  const lire = el => (el.innerText || el.textContent).replace(/\s+/g, ' ').trim();
+  const normaliser = t => t.normalize('NFD').replace(/[̀-ͯ­]/g, '')
+    .toLowerCase().replace(/\s+/g, ' ').trim();
+  const commencePar = (texte, q) => texte.startsWith(q) || texte.includes(' ' + q);
+
+  let resultats = [];
+  let actuel = -1;
+
+  function effacerMarques() {
+    resultats.forEach(el => el.classList.remove('recherche-trouve', 'recherche-actuel'));
+  }
+
+  function proposer(q, noms) {
+    liste.innerHTML = '';
+    const uniques = [...new Set(noms)];
+    if (q.length < 3 || !uniques.length || (uniques.length === 1 && normaliser(uniques[0]) === q)) {
+      liste.hidden = true;
+      return;
+    }
+    uniques.slice(0, 8).forEach(nom => {
+      const li = document.createElement('li');
+      li.textContent = nom;
+      // mousedown plutôt que click : passe avant la perte de focus du champ
+      li.addEventListener('mousedown', e => {
+        e.preventDefault();
+        champ.value = nom;
+        chercher();
+        liste.hidden = true;
+        champ.blur();
+      });
+      liste.appendChild(li);
+    });
+    liste.hidden = false;
+  }
+
+  function chercher() {
+    effacerMarques();
+    resultats = [];
+    actuel = -1;
+    const q = normaliser(champ.value);
+    const noms = [];
+    if (q.length < 2) {
+      compteur.textContent = '';
+      boutons.forEach(b => { b.hidden = true; });
+      liste.hidden = true;
+      return;
+    }
+    document.querySelectorAll('.research-task, .research-reward-name').forEach(el => {
+      if (!el.offsetParent) return;
+      const brut = lire(el);
+      const texte = normaliser(brut);
+      if (el.classList.contains('research-task')) {
+        if (texte.includes(q)) resultats.push(el);
+      } else if (commencePar(texte, q)) {
+        const carte = el.closest('.research-reward-item') || el;
+        if (!resultats.includes(carte)) resultats.push(carte);
+        if (carte.querySelector('.research-image-container .pokemon-img')) noms.push(brut);
+      }
+    });
+    resultats.forEach(el => el.classList.add('recherche-trouve'));
+    boutons.forEach(b => { b.hidden = resultats.length < 2; });
+    proposer(q, noms);
+    if (!resultats.length) { compteur.textContent = 'Aucun résultat'; return; }
+    aller(0);
+  }
+
+  function aller(i) {
+    if (!resultats.length) return;
+    if (actuel >= 0) resultats[actuel].classList.remove('recherche-actuel');
+    actuel = (i + resultats.length) % resultats.length;
+    const el = resultats[actuel];
+    el.classList.add('recherche-actuel');
+    compteur.textContent = (actuel + 1) + '/' + resultats.length;
+    el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  champ.addEventListener('input', chercher);
+  champ.addEventListener('keydown', e => {
+    if (e.key === 'Enter') { e.preventDefault(); liste.hidden = true; aller(actuel + (e.shiftKey ? -1 : 1)); }
+    if (e.key === 'Escape') { champ.value = ''; chercher(); }
+  });
+  champ.addEventListener('blur', () => { liste.hidden = true; });
+  boutons.forEach(b => b.addEventListener('click', () => aller(actuel + Number(b.dataset.sens))));
+})();
