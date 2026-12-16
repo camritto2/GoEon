@@ -1273,6 +1273,12 @@ body.dark-mode .intro-rules a.texte-dore {
   height: 27px; /* toujours la hauteur de 2 lignes : cartes alignées, Méga ou pas */
   margin: 2px 0;
 }
+/* Pokémon sans place dans les Tops : un tiret discret garde la ligne
+   occupée, à la même hauteur que les étiquettes des cartes voisines. */
+.top-places-vide {
+  font-size: 11px;
+  color: var(--text-muet);
+}
 .top-place {
   display: inline-flex;
   align-items: center;

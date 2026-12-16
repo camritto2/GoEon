@@ -221,6 +221,17 @@
         "n25": 2069
       }
     },
+    "archeomire": {
+      "types": [
+        "Acier",
+        "Psy"
+      ],
+      "pc": {
+        "n15": 258,
+        "n20": 344,
+        "n25": 430
+      }
+    },
     "arcko": {
       "types": [
         "Plante"
@@ -639,7 +650,7 @@
       "pc": {
         "n15": 566,
         "n20": 755,
-        "n25": null
+        "n25": 944
       }
     },
     "capumain": {
@@ -1165,11 +1176,14 @@
       }
     },
     "dedenne": {
-      "types": null,
+      "types": [
+        "Électrik",
+        "Fée"
+      ],
       "pc": {
         "n15": 789,
-        "n20": null,
-        "n25": null
+        "n20": 1051,
+        "n25": 1315
       }
     },
     "demanta": {
@@ -1925,9 +1939,9 @@
         "Normal"
       ],
       "pc": {
-        "n15": null,
-        "n20": null,
-        "n25": null,
+        "n15": 399,
+        "n20": 533,
+        "n25": 666,
         "n8": 210,
         "n13": 346
       }
@@ -2225,6 +2239,17 @@
         "n15": null,
         "n20": null,
         "n25": null
+      }
+    },
+    "grolem-a": {
+      "types": [
+        "Roche",
+        "Électrik"
+      ],
+      "pc": {
+        "n15": 1264,
+        "n20": 1685,
+        "n25": 2106
       }
     },
     "grondogue": {
@@ -5981,11 +6006,14 @@
       }
     },
     "magneton": {
-      "types": null,
+      "types": [
+        "Électrik",
+        "Acier"
+      ],
       "pc": {
         "n15": 1065,
-        "n20": null,
-        "n25": null
+        "n20": 1420,
+        "n25": 1775
       }
     },
     "colombeau": {

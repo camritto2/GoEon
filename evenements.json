@@ -1836,10 +1836,20 @@
       "libelle": "Janvier 2027",
       "evenements": [
         {
+          "nom": "Marathon Hivernal : On s'échauffe",
+          "debut": "2027-01-05T10:00",
+          "fin": "2027-01-11T20:00"
+        },
+        {
           "nom": "Choisis ton Parcours",
           "debut": "2027-01-12T10:00",
           "fin": "2027-01-18T20:00",
           "page": "ChoisisTonParcours.html"
+        },
+        {
+          "nom": "À la pêche",
+          "debut": "2027-01-19T10:00",
+          "fin": "2027-01-25T20:00"
         },
         {
           "nom": "Choisis ton Parcours",
@@ -1848,17 +1858,149 @@
           "page": "ChoisisTonParcours.html"
         }
       ],
-      "raids": [],
+      "raids": [
+        {
+          "categorie": "legendaire",
+          "debut": "2027-01-20",
+          "fin": "2027-01-26",
+          "pokemon": [
+            {
+              "nom": "Raikou",
+              "img": "Raikou.png"
+            },
+            {
+              "nom": "Entei",
+              "img": "Entei.png"
+            },
+            {
+              "nom": "Suicune",
+              "img": "Suicune.png"
+            }
+          ]
+        },
+        {
+          "categorie": "legendaire",
+          "debut": "2027-01-27",
+          "fin": "2027-02-02",
+          "pokemon": [
+            {
+              "nom": "Reshiram",
+              "img": "Reshiram.png"
+            }
+          ]
+        },
+        {
+          "categorie": "mega",
+          "debut": "2027-01-06",
+          "fin": "2027-01-12",
+          "pokemon": [
+            {
+              "nom": "Méga-Latios",
+              "img": "LatiosM.png"
+            }
+          ]
+        },
+        {
+          "categorie": "mega",
+          "debut": "2027-01-13",
+          "fin": "2027-01-19",
+          "pokemon": [
+            {
+              "nom": "Méga-Latias",
+              "img": "LatiasM.png"
+            }
+          ]
+        },
+        {
+          "categorie": "mega",
+          "debut": "2027-01-20",
+          "fin": "2027-01-26",
+          "pokemon": [
+            {
+              "nom": "Méga-Mysdibule",
+              "img": "MysdibuleM.png"
+            }
+          ]
+        },
+        {
+          "categorie": "mega",
+          "debut": "2027-01-27",
+          "fin": "2027-02-02",
+          "pokemon": [
+            {
+              "nom": "Méga-Steelix",
+              "img": "SteelixM.png"
+            }
+          ]
+        },
+        {
+          "categorie": "obscur",
+          "debut": "2027-01-06",
+          "fin": "2027-02-02",
+          "pokemon": [
+            {
+              "nom": "Palkia",
+              "img": "Palkia.png"
+            }
+          ]
+        }
+      ],
       "quotidiens": [
         {
           "debut": "2027-01-02",
           "categorie": "community-day",
-          "court": "CDC ???",
-          "long": "Community Day Classique - ???",
+          "court": "CDC Arcko",
+          "long": "Community Day Classique - Arcko",
           "heures": "14h - 17h",
+          "sprites": [
+            "Arcko.png"
+          ],
           "lignes": [
             "Community Day",
             "14h-17h"
+          ]
+        },
+        {
+          "debut": "2027-01-04",
+          "categorie": "dynamax",
+          "court": "Dynamax Nodulithe",
+          "long": "Lundi Dynamax - Nodulithe",
+          "heures": "6h - 21h",
+          "bonus": "Apparait ensuite plus souvent aux Sources d'Énergie durant la semaine",
+          "sprites": [
+            "Nodulithe.png"
+          ],
+          "lignes": [
+            "Dynamax"
+          ]
+        },
+        {
+          "debut": "2027-01-06",
+          "categorie": "heure-raid",
+          "court": "Raids Méga-Latios",
+          "long": "Heure de Raids - Méga-Latios",
+          "heures": "18h - 19h",
+          "sprites": [
+            "LatiosM.png"
+          ],
+          "lignes": [
+            "Heure Raids",
+            "18h-19h"
+          ]
+        },
+        {
+          "debut": "2027-01-07",
+          "categorie": "heure-vedette",
+          "court": "Heure Machoc",
+          "long": "Heure Vedette - Machoc",
+          "heures": "18h - 19h",
+          "bonus": "Double Bonbons de Transfert",
+          "sprites": [
+            "Machoc.png"
+          ],
+          "lignes": [
+            "Heure Vedette",
+            "18h-19h"
           ]
         },
         {
@@ -1873,14 +2015,107 @@
           ]
         },
         {
+          "debut": "2027-01-11",
+          "categorie": "dynamax",
+          "court": "Dynamax Ramoloss",
+          "long": "Lundi Dynamax - Ramoloss",
+          "heures": "6h - 21h",
+          "bonus": "Apparait ensuite plus souvent aux Sources d'Énergie durant la semaine",
+          "sprites": [
+            "Ramoloss.png"
+          ],
+          "lignes": [
+            "Dynamax"
+          ]
+        },
+        {
+          "debut": "2027-01-13",
+          "categorie": "heure-raid",
+          "court": "Raids Méga-Latias",
+          "long": "Heure de Raids - Méga-Latias",
+          "heures": "18h - 19h",
+          "sprites": [
+            "LatiasM.png"
+          ],
+          "lignes": [
+            "Heure Raids",
+            "18h-19h"
+          ]
+        },
+        {
+          "debut": "2027-01-14",
+          "categorie": "heure-vedette",
+          "court": "Heure Balignon",
+          "long": "Heure Vedette - Balignon",
+          "heures": "18h - 19h",
+          "bonus": "Double Poussières Étoiles de Capture",
+          "sprites": [
+            "Balignon.png"
+          ],
+          "lignes": [
+            "Heure Vedette",
+            "18h-19h"
+          ]
+        },
+        {
           "debut": "2027-01-16",
           "categorie": "community-day",
-          "court": "CD ???",
-          "long": "Community Day - ???",
+          "court": "CD Charbambin",
+          "long": "Community Day - Charbambin",
           "heures": "14h - 17h",
+          "sprites": [
+            "Charbambin.png"
+          ],
           "lignes": [
             "Community Day",
             "14h-17h"
+          ]
+        },
+        {
+          "debut": "2027-01-18",
+          "categorie": "dynamax",
+          "court": "Dynamax Vorastérie",
+          "long": "Lundi Dynamax - Vorastérie",
+          "heures": "6h - 21h",
+          "bonus": "Apparait ensuite plus souvent aux Sources d'Énergie durant la semaine",
+          "sprites": [
+            "Vorasterie.png"
+          ],
+          "lignes": [
+            "Dynamax"
+          ]
+        },
+        {
+          "debut": "2027-01-20",
+          "categorie": "heure-raid",
+          "court": "Raids Raikou, Entei & Suicune",
+          "long": "Heure de Raids - Raikou, Entei & Suicune",
+          "heures": "18h - 19h",
+          "sprites": [
+            "Raikou.png",
+            "Entei.png",
+            "Suicune.png"
+          ],
+          "lignes": [
+            "Heure Raids",
+            "18h-19h"
+          ]
+        },
+        {
+          "debut": "2027-01-21",
+          "categorie": "heure-vedette",
+          "court": "Heure Poissirène, Rémoraid & Écayon",
+          "long": "Heure Vedette - Poissirène, Rémoraid & Écayon",
+          "heures": "18h - 19h",
+          "bonus": "Double PX d'Évolution",
+          "sprites": [
+            "Poissirene.png",
+            "Remoraid.png",
+            "Ecayon.png"
+          ],
+          "lignes": [
+            "Heure Vedette",
+            "18h-19h"
           ]
         },
         {
@@ -1892,6 +2127,49 @@
           "lignes": [
             "Dynamax",
             "14h-17h"
+          ]
+        },
+        {
+          "debut": "2027-01-25",
+          "categorie": "dynamax",
+          "court": "Dynamax Kraknoix",
+          "long": "Lundi Dynamax - Kraknoix",
+          "heures": "6h - 21h",
+          "bonus": "Apparait ensuite plus souvent aux Sources d'Énergie durant la semaine",
+          "sprites": [
+            "Kraknoix.png"
+          ],
+          "lignes": [
+            "Dynamax"
+          ]
+        },
+        {
+          "debut": "2027-01-27",
+          "categorie": "heure-raid",
+          "court": "Raids Reshiram",
+          "long": "Heure de Raids - Reshiram",
+          "heures": "18h - 19h",
+          "sprites": [
+            "Reshiram.png"
+          ],
+          "lignes": [
+            "Heure Raids",
+            "18h-19h"
+          ]
+        },
+        {
+          "debut": "2027-01-28",
+          "categorie": "heure-vedette",
+          "court": "Heure Moufouette",
+          "long": "Heure Vedette - Moufouette",
+          "heures": "18h - 19h",
+          "bonus": "Double PX de Capture",
+          "sprites": [
+            "Moufouette.png"
+          ],
+          "lignes": [
+            "Heure Vedette",
+            "18h-19h"
           ]
         },
         {
