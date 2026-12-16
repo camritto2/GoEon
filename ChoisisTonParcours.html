@@ -19,18 +19,521 @@
 <div class="pokemon-app">
   <h1>Choisis ton Parcours</h1>
 
-  <!-- Étude Ponctuelle récurrente de la saison, sur les semaines sans
-       évènement. Page créée le 28/11 avant les détails : le contenu
-       (3 onglets Exploration / Capture / Combat) viendra quand Cam l'aura
-       vue en jeu, à partir du 15/12. -->
-  <h2 class="category-title tier-1" id="dates">Dates</h2>
+  <!-- Mini-Évènement récurrent de la saison : une seule page, un onglet par
+       édition (choix de Cam du 16/12, sur le modèle de PluieMeteno.html).
+       script.js §21 ouvre l'édition en cours, sinon la prochaine, d'après
+       les data-debut / data-fin des panneaux. Les tâches peuvent changer
+       d'une édition à l'autre : tout vit dans les panneaux.
+       Images CTImmediate.webp / CTChargee.webp : à déposer si absentes. -->
   <div class="intro-rules">
-    <div class="intro-item"><span class="bullet">• </span>Du mardi 15 décembre, 10h au lundi 21 décembre, 20h</div>
-    <div class="intro-item"><span class="bullet">• </span>Du mardi 12 janvier, 10h au lundi 18 janvier, 20h</div>
-    <div class="intro-item"><span class="bullet">• </span>Du mardi 26 janvier, 10h au lundi 1er février, 20h</div>
-    <div class="intro-item intro-item-fin"><span class="bullet">• </span>Du mardi 16 février, 10h au dimanche 21 février, 20h</div>
-    <p>Durant ces Mini-Évènements, vous aurez le choix entre un Parcours Exploration, Capture ou Combat.</p>
-    <p>Plus d'informations prochainement !</p>
+    <p>Durant ces Mini-Évènements, vous aurez le choix entre un Parcours Exploration, Capture ou Combat. Chaque parcours a son bonus, et le jeu vous attribue au hasard une étude pour la semaine ou une étude par jour.</p>
+  </div>
+
+  <div class="onglets-editions" role="tablist" aria-label="Éditions de Choisis ton Parcours">
+    <button type="button" role="tab" id="tab-decembre" aria-controls="edition-decembre" aria-selected="true">15 décembre</button>
+    <button type="button" role="tab" id="tab-janvier-1" aria-controls="edition-janvier-1" aria-selected="false">12 janvier</button>
+    <button type="button" role="tab" id="tab-janvier-2" aria-controls="edition-janvier-2" aria-selected="false">26 janvier</button>
+    <button type="button" role="tab" id="tab-fevrier" aria-controls="edition-fevrier" aria-selected="false">16 février</button>
+  </div>
+
+  <div class="edition-panel" role="tabpanel" id="edition-decembre" aria-labelledby="tab-decembre"
+       data-debut="2026-12-15T10:00" data-fin="2026-12-21T20:00">
+    <p class="raids-date">Du mardi 15 décembre, 10h au lundi 21 décembre, 20h</p>
+
+    <nav class="section-nav">
+      <a href="#dec-taches">Tâches d'Étude</a>
+      <a href="#dec-exploration">Exploration</a>
+      <a href="#dec-capture">Capture</a>
+      <a href="#dec-combat">Combat</a>
+    </nav>
+
+    <!-- id finissant par « taches » : recopiée en haut de TachesEtude.html
+         par la §24 de script.js pendant l'édition. Les 3 tâches donnent la
+         même récompense : une seule carte (règle du 11/12). -->
+    <h2 class="category-title tier-1" id="dec-taches">Tâches d'Étude</h2>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">Fais 5 Jolis Lancers<br>Explore 1 km<br>Bats un Sbire de la Team Go Rocket</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/SuperBonbon.webp" alt="Super Bonbon" class="objet-img">
+            </div>
+            <span class="research-reward-name">1 Super Bonbon</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Études Ponctuelles : ids en « dec-exploration »… qui ne finissent
+         pas par « taches », la §24 ne les recopie donc pas. -->
+    <h2 class="category-title tier-1" id="dec-exploration">Parcours Exploration</h2>
+    <div class="intro-rules">
+      <div class="intro-item intro-item-fin"><span class="bullet">• </span>Bonus : Distance d'Éclosion divisée par 2</div>
+    </div>
+
+    <p class="section-sous-titre"><em>Une étude pour la semaine</em></p>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">Fais Éclore 4 Œufs</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/NananaArgentee.webp" alt="Baie Nanana Argentée" class="objet-img">
+            </div>
+            <span class="research-reward-name">4 Baies Nanana Argentées</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Fais tourner 30 Pokéstop ou Arènes</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">5&nbsp;000 PX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Réalise 5 Tâches d'Étude</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/FrambyDoree.webp" alt="Baie Framby Dorée" class="objet-img">
+            </div>
+            <span class="research-reward-name">4 Baies Framby Dorées</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Explore 5 km</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">5&nbsp;000 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Récompense finale</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/SuperBonbon.webp" alt="Super Bonbon" class="objet-img">
+            </div>
+            <span class="research-reward-name">5 Super Bonbons</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">5&nbsp;000 PX</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">5&nbsp;000 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="section-sous-titre"><em>Une étude par jour</em></p>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">Fais Éclore 1 Œuf</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/FrambyDoree.webp" alt="Baie Framby Dorée" class="objet-img">
+            </div>
+            <span class="research-reward-name">2 Baies Framby Dorées</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Fais tourner 10 Pokéstop ou Arènes</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">2&nbsp;500 PX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Explore 1 km</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">2&nbsp;500 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Récompense finale</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/SuperBonbon.webp" alt="Super Bonbon" class="objet-img">
+            </div>
+            <span class="research-reward-name">2 Super Bonbons</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">2&nbsp;500 PX</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">2&nbsp;500 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 class="category-title tier-1" id="dec-capture">Parcours Capture</h2>
+    <div class="intro-rules">
+      <div class="intro-item intro-item-fin"><span class="bullet">• </span>Bonus : Bonbons supplémentaires par Capture avec un Joli, Super ou Excellent Lancer</div>
+    </div>
+
+    <p class="section-sous-titre"><em>Une étude pour la semaine</em></p>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">Attrape 50 Pokémon</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/HyperBall.webp" alt="Hyper Ball" class="objet-img">
+            </div>
+            <span class="research-reward-name">30 Hyper Balls</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Utilise 25 Baies pour t'aider à attraper des Pokémon</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">5&nbsp;000 PX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Fais 15 Super Lancers</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/SuperBall.webp" alt="Super Ball" class="objet-img">
+            </div>
+            <span class="research-reward-name">15 Super Balls</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Fais tourner un nouveau Pokéstop</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">5&nbsp;000 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Récompense finale</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/SuperBonbon.webp" alt="Super Bonbon" class="objet-img">
+            </div>
+            <span class="research-reward-name">5 Super Bonbons</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">5&nbsp;000 PX</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">5&nbsp;000 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="section-sous-titre"><em>Une étude par jour</em></p>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">Attrape 20 Pokémon</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/HyperBall.webp" alt="Hyper Ball" class="objet-img">
+            </div>
+            <span class="research-reward-name">20 Hyper Balls</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Utilise 10 Baies pour t'aider à attraper des Pokémon</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">2&nbsp;500 PX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Fais tourner 5 Pokéstop ou Arènes</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">2&nbsp;500 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Récompense finale</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/SuperBonbon.webp" alt="Super Bonbon" class="objet-img">
+            </div>
+            <span class="research-reward-name">2 Super Bonbons</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">2&nbsp;500 PX</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">2&nbsp;500 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 class="category-title tier-1" id="dec-combat">Parcours Combat</h2>
+    <div class="intro-rules">
+      <div class="intro-item intro-item-fin"><span class="bullet">• </span>Bonus : Un Composant Mystérieux supplémentaire par Combat contre un Sbire Rocket</div>
+    </div>
+
+    <p class="section-sous-titre"><em>Une étude pour la semaine</em></p>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">Bats 3 Sbires de la Team Go Rocket</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/CTImmediate.webp" alt="CT Attaque Immédiate" class="objet-img">
+            </div>
+            <span class="research-reward-name">4 CT Attaque Immédiate</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Bats un Chef de la Team Go Rocket</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">5&nbsp;000 PX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Recharge un Pokémon 25 fois</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/CTChargee.webp" alt="CT Attaque Chargée" class="objet-img">
+            </div>
+            <span class="research-reward-name">4 CT Attaque Chargée</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Gagne un Raid de niveau 5 ou plus</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">5&nbsp;000 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Récompense finale</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/SuperBonbon.webp" alt="Super Bonbon" class="objet-img">
+            </div>
+            <span class="research-reward-name">5 Super Bonbons</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">5&nbsp;000 PX</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">5&nbsp;000 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="section-sous-titre"><em>Une étude par jour</em></p>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">Bats un Sbire de la Team Go Rocket</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/CTChargee.webp" alt="CT Attaque Chargée" class="objet-img">
+            </div>
+            <span class="research-reward-name">1 CT Attaque Chargée</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Recharge un Pokémon 7 fois</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">2&nbsp;500 PX</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Gagne 1 Raid</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">2&nbsp;500 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="research-card">
+        <span class="research-task">Récompense finale</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/SuperBonbon.webp" alt="Super Bonbon" class="objet-img">
+            </div>
+            <span class="research-reward-name">2 Super Bonbons</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <span class="objet-texte">PX</span>
+            </div>
+            <span class="research-reward-name">2&nbsp;500 PX</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/Poussieres.webp" alt="Poussières Étoiles" class="objet-img">
+            </div>
+            <span class="research-reward-name">2&nbsp;500 Poussières Étoiles</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="edition-panel" role="tabpanel" id="edition-janvier-1" aria-labelledby="tab-janvier-1"
+       data-debut="2027-01-12T10:00" data-fin="2027-01-18T20:00" hidden>
+    <p class="raids-date">Du mardi 12 janvier, 10h au lundi 18 janvier, 20h</p>
+    <div class="intro-rules">
+      <p>Plus d'informations prochainement !</p>
+    </div>
+  </div>
+
+  <div class="edition-panel" role="tabpanel" id="edition-janvier-2" aria-labelledby="tab-janvier-2"
+       data-debut="2027-01-26T10:00" data-fin="2027-02-01T20:00" hidden>
+    <p class="raids-date">Du mardi 26 janvier, 10h au lundi 1er février, 20h</p>
+    <div class="intro-rules">
+      <p>Plus d'informations prochainement !</p>
+    </div>
+  </div>
+
+  <div class="edition-panel" role="tabpanel" id="edition-fevrier" aria-labelledby="tab-fevrier"
+       data-debut="2027-02-16T10:00" data-fin="2027-02-21T20:00" hidden>
+    <p class="raids-date">Du mardi 16 février, 10h au dimanche 21 février, 20h</p>
+    <div class="intro-rules">
+      <p>Plus d'informations prochainement !</p>
+    </div>
   </div>
 
   <p class="lien-source">
