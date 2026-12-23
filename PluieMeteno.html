@@ -120,11 +120,11 @@
       <div class="pokemon-card pk-meteno" data-pk="meteno">
         <div class="image-container">
           <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-          <img src="Images/Meteno.png" data-shiny="Images/MetenoFS.png" alt="Météno" class="pokemon-img">
+          <img src="Images/Meteno.png" data-shiny="Images/MetenoFS.png" alt="Météno Forme Météore" class="pokemon-img">
         </div>
         <div class="card-content">
           <h2 class="pokemon-name">Météno</h2>
-          <p class="pokemon-subtitle">Hémisphère Nord</p>
+          <p class="pokemon-subtitle">Forme Météore</p>
           <hr class="separator">
           <div class="pokemon-types-container"></div>
         </div>
@@ -132,11 +132,35 @@
       <div class="pokemon-card pk-meteno" data-pk="meteno">
         <div class="image-container">
           <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
-          <img src="Images/Meteno.png" data-shiny="Images/MetenoFS.png" alt="Météno" class="pokemon-img">
+          <img src="Images/MetenoR.png" data-shiny="Images/MetenoOS.png" alt="Météno Noyau Rouge" class="pokemon-img">
         </div>
         <div class="card-content">
           <h2 class="pokemon-name">Météno</h2>
-          <p class="pokemon-subtitle">Hémisphère Sud</p>
+          <p class="pokemon-subtitle">Noyau Rouge<br>Hémisphère Nord</p>
+          <hr class="separator">
+          <div class="pokemon-types-container"></div>
+        </div>
+      </div>
+      <div class="pokemon-card pk-meteno" data-pk="meteno">
+        <div class="image-container">
+          <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+          <img src="Images/MetenoB.png" data-shiny="Images/MetenoOS.png" alt="Météno Noyau Bleu" class="pokemon-img">
+        </div>
+        <div class="card-content">
+          <h2 class="pokemon-name">Météno</h2>
+          <p class="pokemon-subtitle">Noyau Bleu<br>Hémisphère Sud</p>
+          <hr class="separator">
+          <div class="pokemon-types-container"></div>
+        </div>
+      </div>
+      <div class="pokemon-card pk-meteno" data-pk="meteno">
+        <div class="image-container">
+          <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+          <img src="Images/MetenoJ.png" data-shiny="Images/MetenoOS.png" alt="Météno Noyau Jaune" class="pokemon-img">
+        </div>
+        <div class="card-content">
+          <h2 class="pokemon-name">Météno</h2>
+          <p class="pokemon-subtitle">Noyau Jaune</p>
           <hr class="separator">
           <div class="pokemon-types-container"></div>
         </div>
@@ -208,6 +232,7 @@
          les Orionides qui s'affichent, d'où le hidden sur la phrase générique. -->
     <p data-edition="edition-orionides">Pour les Orionides, c'est le Noyau Vert qui est disponible !</p>
     <p data-edition="edition-leonides" hidden>Pour les Léonides, c'est le Noyau Jaune qui arrive, et le Noyau Vert est toujours disponible !</p>
+    <p data-edition="edition-geminides" hidden>Pour les Géminides, c'est le Noyau Rouge qui arrive dans l'hémisphère Nord et le Noyau Bleu dans l'hémisphère Sud. Le Noyau Jaune est toujours disponible !</p>
     <p data-edition-defaut hidden>On ne sait pas à l'avance quelle variante sera disponible à quel Évènement !</p>
     <p>Lors de ces Évènements, entre 17h et 21h, le ciel sera illuminé d'étoiles filantes. Les Météno seront alors plus fréquents en Sauvage.</p>
     <p>Météno rapporte 1 000 Poussières Étoiles par Capture !</p>
@@ -217,11 +242,11 @@
   <!--            NOUVEAU POKÉMON              -->
   <!-- ═══════════════════════════════════════ -->
 
-  <!-- Masquée dans les onglets Orionides et Léonides, où les variantes sont
+  <!-- Masquée dans les onglets Orionides, Léonides et Géminides, où les variantes sont
        déjà montrées en haut (script.js §21, data-edition-sauf, liste d'id
        séparés par des espaces). Hidden d'origine : sans JS, ce sont les
        Orionides qui s'affichent. -->
-  <div data-edition-sauf="edition-orionides edition-leonides" hidden>
+  <div data-edition-sauf="edition-orionides edition-leonides edition-geminides" hidden>
   <h2 class="category-title tier-1">Nouveau Pokémon</h2>
 
   <!-- Les variantes encore inconnues partagent la classe pk-meteno. Leurs types ne sont

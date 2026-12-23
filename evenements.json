@@ -1350,8 +1350,7 @@
         {
           "nom": "Célébration pour Pokémon Champions",
           "debut": "2026-12-08T10:00",
-          "fin": "2026-12-14T20:00",
-          "page": "CelebrationChampions.html"
+          "fin": "2026-12-14T20:00"
         },
         {
           "nom": "Pluie de Météno",
@@ -1641,7 +1640,6 @@
           "court": "Community Day",
           "long": "Community Day de Décembre",
           "heures": "14h - 17h",
-          "page": "CDDecembre2026.html",
           "lignes": [
             "Community Day",
             "14h-17h"
@@ -1717,7 +1715,6 @@
           "sprites": [
             "MewtwoA.png"
           ],
-          "page": "RaidsClones.html",
           "lignes": [
             "Journée Raids",
             "6h-21h"
@@ -1955,6 +1952,7 @@
           "sprites": [
             "Arcko.png"
           ],
+          "page": "CDCArcko.html",
           "lignes": [
             "Community Day",
             "14h-17h"
@@ -2066,6 +2064,7 @@
           "sprites": [
             "Charbambin.png"
           ],
+          "page": "CDCharbambin.html",
           "lignes": [
             "Community Day",
             "14h-17h"

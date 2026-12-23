@@ -479,7 +479,9 @@
 .pk-carmache .research-reward-name { color: var(--accent-vert-bon); }
 .pk-carmache .emoji-shiny  { display: inline; }
 
-/* Carmadura — Shiny */
+/* Carmadura — Bon / Shiny */
+.pk-carmadura .pokemon-name { color: var(--accent-vert-bon); }
+.pk-carmadura .research-reward-name { color: var(--accent-vert-bon); }
 .pk-carmadura .emoji-shiny  { display: inline; }
 
 /* Carvanha — Normal / Shiny */
@@ -529,8 +531,8 @@
 .pk-charbambin .research-reward-name { color: var(--accent-vert-bon); }
 .pk-charbambin .emoji-shiny  { display: inline; }
 
-/* Charbi — Normal / Shiny le 22/12, Fêtes d'Hiver : décommenter ce jour-là */
-/* .pk-charbi .emoji-shiny { display: inline; } */
+/* Charbi — Normal / Shiny */
+.pk-charbi .emoji-shiny { display: inline; }
 
 /* Charkos — Bon / Shiny */
 .pk-charkos .pokemon-name { color: var(--accent-vert-bon); }

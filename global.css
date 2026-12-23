@@ -734,6 +734,12 @@ span.research-reward-name.nom-neutre { color: var(--text-principal); }
   margin: -3px 0 2px 0;
   text-align: center;
 }
+/* Grilles aux sous-titres inégaux (pages de raids) : chaque carte réserve la
+   hauteur du plus long, pour que types, PC et bulles restent alignés. Le chiffre
+   est le nombre de lignes une fois le texte replié. Une carte sans sous-titre
+   garde un <p class="pokemon-subtitle"></p> vide. */
+.sous-titres-2 .pokemon-subtitle { min-height: 2lh; }
+.sous-titres-3 .pokemon-subtitle { min-height: 3lh; }
 
 /* Séparateur */
 .separator {
@@ -1029,6 +1035,29 @@ span.research-reward-name.nom-neutre { color: var(--text-principal); }
   border: 1px solid #f2c230;
   box-shadow: 0 0 8px rgba(242, 194, 48, 0.45);
 }
+
+/* Défi du concours saisonnier du Discord 28-Nord, après les Pokémon Sauvages.
+   Même doré que .carte-clin-doeil, à poser aussi sur la carte du Pokémon-cible. */
+.defi-communaute {
+  max-width: 800px;
+  margin: 0 auto 12px auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: var(--bg-carte);
+  border: 1px solid #f2c230;
+  border-radius: 12px;
+  box-shadow: 0 0 8px rgba(242, 194, 48, 0.45);
+  padding: 8px 12px;
+  box-sizing: border-box;
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--text-principal);
+}
+.defi-communaute p { margin: 0; }
+.defi-communaute a { color: var(--accent-violet); font-weight: 600; text-decoration: none; }
+.defi-communaute a:hover { text-decoration: underline; }
+.defi-communaute-icone { width: 26px; height: 26px; object-fit: contain; flex-shrink: 0; clip-path: circle(43%); }
 
 .texte-dore {
   color: #e0a90a;
@@ -1705,9 +1734,11 @@ body.dark-mode .proba-icon {
     margin-bottom: 24px;
   }
 
+  /* 6 colonnes en pleine largeur. Jamais moins de 165px par carte : en
+     demi-fenêtre, la grille passe à 5 ou 4 colonnes au lieu de couper le texte. */
   .pokemon-grid-6 .pokemon-card {
-    width: calc(16.66% - 20px);
-    max-width: calc(16.66% - 20px);
+    width: max(calc(16.66% - 20px), 165px);
+    max-width: max(calc(16.66% - 20px), 165px);
   }
 
   .pokemon-grid-6 {
@@ -1801,6 +1832,8 @@ body.dark-mode .proba-icon {
   .section-nav a { font-size: 13px; padding: 5px 14px; }
 
   /* Passe Go - tableau des rangs */
+  .defi-communaute { max-width: 834px; font-size: 15px; line-height: 1.6; padding: 12px 18px; margin: 15px auto 20px auto; }
+  .defi-communaute-icone { width: 38px; height: 38px; }
   .pg-entete { padding: 15px; margin-bottom: 30px; }
   .pg-entete-ligne { font-size: 15px; gap: 6px 14px; padding: 10px 0; }
   .pg-pastille-deluxe { font-size: 12px; padding: 2px 8px; }
