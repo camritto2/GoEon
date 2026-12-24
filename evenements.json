@@ -1835,7 +1835,8 @@
         {
           "nom": "Marathon Hivernal : On s'échauffe",
           "debut": "2027-01-05T10:00",
-          "fin": "2027-01-11T20:00"
+          "fin": "2027-01-11T20:00",
+          "page": "MarathonHivernal.html"
         },
         {
           "nom": "Choisis ton Parcours",
@@ -1846,7 +1847,8 @@
         {
           "nom": "À la pêche",
           "debut": "2027-01-19T10:00",
-          "fin": "2027-01-25T20:00"
+          "fin": "2027-01-25T20:00",
+          "page": "ALaPeche.html"
         },
         {
           "nom": "Choisis ton Parcours",
@@ -1973,6 +1975,22 @@
           ]
         },
         {
+          "debut": "2027-01-05",
+          "categorie": "saison",
+          "court": "Nouveau Passe Go",
+          "long": "Nouveau Passe Go",
+          "heures": "10h",
+          "details": [
+            "Fin du Passe Go de Décembre, début du Passe Go de Janvier.",
+            "Il se termine le mardi 2 février à 10h."
+          ],
+          "lignes": [
+            "Nouveau Passe Go",
+            "10h"
+          ],
+          "compact": "Passe Go"
+        },
+        {
           "debut": "2027-01-06",
           "categorie": "heure-raid",
           "court": "Raids Méga-Latios",
@@ -2004,9 +2022,13 @@
         {
           "debut": "2027-01-09",
           "categorie": "journee-raids",
-          "court": "Méga-Raids ???",
-          "long": "Journée de Super Méga-Raids - ???",
+          "court": "Méga-Raids Momartik",
+          "long": "Journée de Super Méga-Raids - Momartik",
           "heures": "14h - 17h",
+          "sprites": [
+            "MomartikM.png"
+          ],
+          "page": "MegaMomartik.html",
           "lignes": [
             "Méga-Raids",
             "14h-17h"

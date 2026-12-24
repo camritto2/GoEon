@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoEon - Journée de Super Méga-Raids Momartik</title>
+  <link rel="canonical" href="https://goeon.fr/MegaMomartik">
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="pokemon.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#29b6f6">
+  <link rel="apple-touch-icon" href="Images/icon-192.png">
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="pokemon-app">
+  <h1>Journée de Super Méga-Raids Momartik</h1>
+  <p class="raids-date">
+    Samedi 9 janvier, de 14h à 17h
+  </p>
+  <p class="astuce-shiny">
+    <span>💡 Astuce : Cliquez sur un Pokémon pour afficher sa version Shiny ! <img src="Images/Shiny.png" alt="Shiny" class="astuce-shiny-icon"></span>
+  </p>
+
+  <nav class="section-nav">
+    <a href="#honneur">Pokémon à l'honneur</a>
+    <a href="#specificites">Spécificités</a>
+    <a href="#bonus">Bonus</a>
+    <a href="#attaque">Attaque Spéciale</a>
+    <a href="#defi">Défi Global</a>
+    <a href="#ticket">Ticket Payant</a>
+    <a href="#reco">Recommandations du chef</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--           POKÉMON À L'HONNEUR           -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Pas de types sur la carte (décision du 28/11). PC du 100 % (n20), Boost
+       Météo (n25) et météos posés par script.js §20 via data-pk="momartik". -->
+  <h2 class="category-title tier-1" id="honneur">Pokémon à l'honneur</h2>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-momartik" data-pk="momartik">
+      <div class="image-container">
+        <div class="badges"><span class="shiny-boost-circle"><img src="Images/Shiny.png" alt="Shiny boosté" title="Shiny boosté" class="emoji-shiny"></span></div>
+        <img src="Images/MomartikM.png" data-shiny="Images/MomartikMS.png" alt="Méga-Momartik" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Méga-Momartik</h2>
+        <p class="pokemon-subtitle">Shiny boosté !</p>
+        <hr class="separator">
+        <div class="pokemon-stats">
+          <p>PC du 100% : <span class="boost-value" data-pc="n20"></span></p>
+          <p>Boost Météo : <span class="boost-value" data-pc="n25"></span></p>
+          <div class="weather-container"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--               SPÉCIFICITÉS              -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="specificites">Spécificités</h2>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>Momartik pourra <strong>Méga-Évoluer</strong> pour la première fois dans le jeu !</div>
+    <div class="intro-item"><span class="bullet">• </span>Il pourra atteindre le <strong>Super Niveau Max</strong></div>
+    <div class="intro-item"><span class="bullet">• </span>Les Raids ne seront <strong>pas sur toutes les Arènes</strong></div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--                  BONUS                  -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Limite à distance : vendredi 8, 16h PST / samedi 9, 20h PST, convertis en
+       heure de Paris (+9h en hiver). -->
+  <h2 class="category-title tier-1" id="bonus">Bonus</h2>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>Plus de chance d'obtenir un <span class="texte-vert">Momartik</span> Shiny</div>
+    <div class="intro-item"><span class="bullet">• </span>6 Passes de Raid gratuits</div>
+    <div class="intro-item"><span class="bullet">• </span>Limite de Raids à distance augmentée à 20 <em>(du samedi 9, 1h au dimanche 10, 5h)</em></div>
+    <div class="intro-item"><span class="bullet">• </span>Les <span class="texte-vert">Momartik</span> capturés seront au Méga-Niveau 1</div>
+  </div>
+
+  <p class="section-sous-titre">Étude Ponctuelle</p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card">
+      <div class="image-container">
+        <div class="badges"></div>
+        <img src="Images/PassePremium.webp" alt="Passe Premium" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Passe Premium</h2>
+      </div>
+    </div>
+
+    <div class="carte-plus">+</div>
+
+    <!-- PC du 100 % (n15) posé par script.js §20 via data-pk="demolosse". -->
+    <div class="pokemon-card pk-demolosse" data-pk="demolosse">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Demolosse.png" data-shiny="Images/DemolosseS.png" alt="Démolosse" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Démolosse</h2>
+        <hr class="separator">
+        <div class="pokemon-stats">
+          <p>PC du 100% : <span class="boost-value" data-pc="n15"></span></p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--             ATTAQUE SPÉCIALE            -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="attaque">Attaque Spéciale</h2>
+  <div class="intro-rules">
+    <p class="attaque-vedette"><strong>Ball'Météo+</strong> <img src="Images/Glace.webp" alt="Glace" class="attaque-vedette-icon"></p>
+    <div class="intro-item"><span class="bullet">• </span>Puissance en PvP : 50</div>
+    <div class="intro-item"><span class="bullet">• </span>Puissance en Raids : 125</div>
+    <p><em>La puissance de cette Attaque Chargée augmente avec le Méga-Niveau du Pokémon.</em></p>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--               DÉFI GLOBAL               -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="defi">Défi Global</h2>
+  <div class="intro-rules">
+    <p>Du samedi 9 janvier à 2h au dimanche 10 janvier à 5h, les dresseurs du monde entier devront participer à des Super Méga-Raids pour débloquer les bonus suivants, uniquement du lundi 11 janvier à 21h au dimanche 24 janvier à 21h :</p>
+    <div class="intro-item"><span class="bullet">• </span>La puissance de Ball'Météo+ sera augmentée</div>
+    <div class="intro-item"><span class="bullet">• </span><strong><span class="texte-vert">Méga-Momartik</span></strong> aura plus de PC au Super Niveau Max</div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--              TICKET PAYANT              -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="ticket">Ticket Payant</h2>
+  <p class="section-sous-titre"><em>5€49 / Disponible en ligne avec 1 Passe Premium supplémentaire</em></p>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>8 Passes de Raid supplémentaires <em>(14 au total)</em></div>
+    <div class="intro-item"><span class="bullet">• </span>Plus de chance d'obtenir des <strong>Super Bonbons L</strong> par Raid</div>
+    <div class="intro-item"><span class="bullet">• </span>5 000 PX et 5 000 Poussières Étoiles supplémentaires par Super Méga-Raid</div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--         RECOMMANDATIONS DU CHEF         -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="reco">Recommandations du chef</h2>
+  <div class="intro-rules">
+    <p>Dans les prévisions actuelles, Méga-Momartik sera le meilleur Méga de type Glace, dans un type sous-représenté en plus ! Selon moi, cet évènement est à ne pas manquer ! Avec 6 Passes gratuits, aucune excuse ne sera valable de toute façon !</p>
+  </div>
+
+  <p class="lien-source">
+    Source : <a href="https://pokemongo.com/fr/news/froslass-super-mega-raid-day-2027" target="_blank" rel="noopener">Blog Officiel Pokémon Go</a>
+  </p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

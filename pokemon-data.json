@@ -332,7 +332,7 @@
         "Combat"
       ],
       "pc": {
-        "n15": null,
+        "n15": 588,
         "n20": 784,
         "n25": 980
       }
@@ -1065,6 +1065,16 @@
         "n15": null,
         "n20": null,
         "n25": null
+      }
+    },
+    "crabagarre": {
+      "types": [
+        "Combat"
+      ],
+      "pc": {
+        "n15": 584,
+        "n20": 778,
+        "n25": 973
       }
     },
     "crabicoque": {
@@ -3488,9 +3498,9 @@
         "Spectre"
       ],
       "pc": {
-        "n15": null,
-        "n20": null,
-        "n25": null
+        "n15": 874,
+        "n20": 1166,
+        "n25": 1457
       }
     },
     "monorpale": {
@@ -4187,6 +4197,16 @@
         "n15": null,
         "n20": null,
         "n25": null
+      }
+    },
+    "poulpaf": {
+      "types": [
+        "Combat"
+      ],
+      "pc": {
+        "n15": 487,
+        "n20": 650,
+        "n25": 812
       }
     },
     "poussacha": {

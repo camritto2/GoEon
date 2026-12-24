@@ -159,6 +159,20 @@ h1 {
   padding: 6px 0;
   border-bottom: 1px solid var(--hr-separator);
 }
+/* Titre de l'encadré : bandeau collé aux bords, mêmes couleurs que l'en-tête
+   « Passe Go » du tableau. Les marges négatives annulent le padding de .pg-entete. */
+.pg-entete-bandeau {
+  margin: -10px -12px 4px -12px;
+  padding: 6px;
+  border-radius: 15px 15px 0 0;
+  background-color: var(--bg-bandeau-tache);
+  color: var(--text-principal);
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+}
+/* Un élément par ligne, les uns sous les autres. */
+.pg-entete-liste { flex-direction: column; }
 .pg-entete-ligne:first-child { padding-top: 0; }
 .pg-entete-ligne:last-child { border-bottom: none; padding-bottom: 0; }
 .pg-entete-titre {
@@ -246,48 +260,83 @@ h1 {
   font-size: 12px;
 }
 
+/* Récompense Pokémon : l'image dans une case côté rang (à droite pour le Passe
+   Go, à gauche pour le Deluxe), le nom et le PC du 100 % centrés de l'autre
+   côté. La cellule perd son padding pour que la case touche les bords. */
+.pg-cell:has(> .pg-item) {
+  padding: 0;
+  gap: 0;
+  align-items: stretch;
+  justify-content: stretch;
+  overflow: hidden;
+}
 .pg-item {
+  flex: 1;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: left;
-  gap: 5px;
+  align-items: stretch;
   font-size: 10px;
   font-weight: 400;
   color: var(--text-principal);
   line-height: 1.25;
 }
+.pg-item + .pg-item { border-top: 1px solid var(--hr-separator); }
+.pg-cell-basique .pg-item { flex-direction: row-reverse; }
+.pg-item > span {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 6px 4px;
+  text-align: center;
+}
 .pg-item.reward-good .pg-nom { color: var(--accent-vert-bon); }
 .pg-icone {
   position: relative;
-  width: 30px;
-  height: 30px;
+  width: 48px;
+  min-height: 46px;
   flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
+.pg-cell-basique .pg-icone { border-left: 1px solid var(--border-carte); background-color: var(--bg-bandeau-tache); }
+.pg-cell-deluxe  .pg-icone { border-right: 1px solid var(--border-carte); background-color: var(--bg-collection); }
 .pg-icone > .pokemon-img {
-  width: 100%;
-  height: 100%;
+  width: 36px;
+  height: 36px;
   object-fit: contain;
 }
 .pg-icone .emoji-shiny {
   position: absolute;
-  top: -3px;
-  left: -5px;
+  top: 3px;
+  left: 3px;
+  width: 11px;
+  height: 11px;
+}
+/* Costume : coin opposé au Shiny. */
+.pg-icone .emoji-costume {
+  position: absolute;
+  top: 3px;
+  right: 3px;
   width: 12px;
   height: 12px;
 }
 .pg-pc {
   display: block;
-  font-size: 8px;
+  font-size: 9px;
   font-weight: 400;
   color: var(--text-secondaire);
 }
 .pg-qte { white-space: nowrap; }
 
-/* Bonus de palier : texte seul, pas d'icône dans le jeu */
+/* Bonus de palier : texte seul, pas d'icône dans le jeu. En gras sur le fond
+   coloré de son Passe, pour ressortir parmi les récompenses. */
+.pg-cell-basique:has(> .pg-palier) { background-color: var(--bg-bandeau-tache); }
+.pg-cell-deluxe:has(> .pg-palier)  { background-color: var(--bg-collection); }
 .pg-palier {
   font-size: 10px;
-  font-weight: 400;
+  font-weight: 700;
   color: var(--text-principal);
   line-height: 1.3;
   margin: 0;
@@ -1036,7 +1085,7 @@ span.research-reward-name.nom-neutre { color: var(--text-principal); }
   box-shadow: 0 0 8px rgba(242, 194, 48, 0.45);
 }
 
-/* Défi du concours saisonnier du Discord 28-Nord, après les Pokémon Sauvages.
+/* Défi du concours saisonnier du Discord 28-Nord, en début de page.
    Même doré que .carte-clin-doeil, à poser aussi sur la carte du Pokémon-cible. */
 .defi-communaute {
   max-width: 800px;
@@ -1828,7 +1877,9 @@ body.dark-mode .proba-icon {
   .lien-source { font-size: 14px; margin-top: 40px; }
 
   /* Navbar de sections */
-  .section-nav { justify-content: center; padding: 8px 10px; }
+  /* safe : centré si tout tient, sinon calé à gauche. Sans lui, une barre trop
+     longue déborde aussi à gauche, où le défilement ne peut pas aller. */
+  .section-nav { justify-content: safe center; padding: 8px 10px; }
   .section-nav a { font-size: 13px; padding: 5px 14px; }
 
   /* Passe Go - tableau des rangs */
@@ -1836,6 +1887,7 @@ body.dark-mode .proba-icon {
   .defi-communaute-icone { width: 38px; height: 38px; }
   .pg-entete { padding: 15px; margin-bottom: 30px; }
   .pg-entete-ligne { font-size: 15px; gap: 6px 14px; padding: 10px 0; }
+  .pg-entete-bandeau { margin: -15px -15px 5px -15px; padding: 8px; font-size: 16px; }
   .pg-pastille-deluxe { font-size: 12px; padding: 2px 8px; }
   /* 834px = largeur réelle de .intro-rules (800 + padding 2x15 + bordure 4) */
   .pg-entete, .pg-table { max-width: 834px; }
@@ -1844,10 +1896,13 @@ body.dark-mode .proba-icon {
   .pg-num b { font-size: 24px; }
   .pg-num small { font-size: 11px; }
   .pg-cell { padding: 10px 12px; }
-  .pg-item { font-size: 15px; gap: 10px; line-height: 1.6; }
-  .pg-icone { width: 48px; height: 48px; }
-  .pg-icone .emoji-shiny { width: 18px; height: 18px; }
-  .pg-pc { font-size: 12px; }
+  .pg-item { font-size: 15px; line-height: 1.6; }
+  .pg-item > span { padding: 10px 12px; }
+  .pg-icone { width: 90px; min-height: 76px; }
+  .pg-icone > .pokemon-img { width: 60px; height: 60px; }
+  .pg-icone .emoji-shiny { top: 6px; left: 6px; width: 18px; height: 18px; }
+  .pg-icone .emoji-costume { top: 6px; right: 6px; width: 20px; height: 20px; }
+  .pg-pc { font-size: 14px; }
   .pg-palier { font-size: 15px; line-height: 1.6; }
   .pg-palier + .pg-palier { padding-top: 8px; }
   .pg-vide { font-size: 15px; }

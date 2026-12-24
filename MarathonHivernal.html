@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoEon - Marathon Hivernal : On s'échauffe</title>
+  <link rel="canonical" href="https://goeon.fr/MarathonHivernal">
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="pokemon.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#29b6f6">
+  <link rel="apple-touch-icon" href="Images/icon-192.png">
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="pokemon-app">
+  <h1>Marathon Hivernal : On s'échauffe</h1>
+  <p class="raids-date">
+    Du mardi 5 janvier, 10h au lundi 11 janvier, 20h
+  </p>
+  <p class="astuce-shiny">
+    <span>💡 Astuce : Cliquez sur un Pokémon pour afficher sa version Shiny ! <img src="Images/Shiny.png" alt="Shiny" class="astuce-shiny-icon"></span>
+  </p>
+
+  <nav class="section-nav">
+    <a href="#sauvages">Pokémon Sauvages</a>
+    <a href="#oeufs">Œufs</a>
+    <a href="#taches">Tâches d'Étude</a>
+    <a href="#etude">Étude Ponctuelle</a>
+    <a href="#passe">Passe Go</a>
+    <a href="#reco">Recommandations du chef</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--             POKÉMON SAUVAGES            -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="sauvages">Pokémon Sauvages</h2>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-ferosinge" data-pk="ferosinge">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Ferosinge.png" data-shiny="Images/FerosingeS.png" alt="Férosinge" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Férosinge</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-machoc" data-pk="machoc">
+      <div class="image-container">
+        <div class="badges"><span class="shiny-boost-circle"><img src="Images/Shiny.png" alt="Shiny boosté" title="Shiny boosté" class="emoji-shiny"></span></div>
+        <img src="Images/Machoc.png" data-shiny="Images/MachocS.png" alt="Machoc" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Machoc</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-makuhita" data-pk="makuhita">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Makuhita.png" data-shiny="Images/MakuhitaS.png" alt="Makuhita" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Makuhita</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-baggiguane" data-pk="baggiguane">
+      <div class="image-container">
+        <div class="badges"><span class="shiny-boost-circle"><img src="Images/Shiny.png" alt="Shiny boosté" title="Shiny boosté" class="emoji-shiny"></span></div>
+        <img src="Images/Baggiguane.png" data-shiny="Images/BaggiguaneS.png" alt="Baggiguane" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Baggiguane</h2>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--                   ŒUFS                  -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Noms seuls. Section recopiée sur oeufs.html pendant l'évènement par
+       script.js §24, qui ajoute le PC (n20) grâce au data-pk. data-km="5" :
+       ces Œufs remplacent les 5 km de la saison, masqués là-bas le temps de
+       l'évènement.
+       Poulpaf : nouveau shiny le 05/01. La classe nouveau-shiny le fait
+       scintiller et reste sur les cartes jusqu'à la fin de l'évènement (règle
+       du 04/09). Sa ligne emoji-shiny de pokemon.css est à décommenter ce
+       jour-là. -->
+  <h2 class="category-title tier-1" id="oeufs">Œufs</h2>
+  <p class="section-sous-titre" data-km="5"><em>Œufs 5 km</em></p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-canarticho-g" data-pk="canarticho-g">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/CanartichoG.png" data-shiny="Images/CanartichoGS.png" alt="Canarticho de Galar" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Canarticho de Galar</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-debugant" data-pk="debugant">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Debugant.png" data-shiny="Images/DebugantS.png" alt="Debugant" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Debugant</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-riolu" data-pk="riolu">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Riolu.png" data-shiny="Images/RioluS.png" alt="Riolu" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Riolu</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-poulpaf" data-pk="poulpaf">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Nouveau Shiny" title="Nouveau Shiny" class="emoji-shiny nouveau-shiny"></div>
+        <img src="Images/Poulpaf.png" data-shiny="Images/PoulpafS.png" alt="Poulpaf" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Poulpaf</h2>
+        <p class="pokemon-subtitle">Nouveau Shiny !</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--              TÂCHES D'ÉTUDE             -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Tâches non détaillées : récompenses seules, sous « ??? ».
+       Une carte par tâche quand Cam les aura relevées en jeu. -->
+  <h2 class="category-title tier-1" id="taches">Tâches d'Étude</h2>
+  <p class="research-helper">💡 Les valeurs indiquées correspondent aux PC du 100%.</p>
+  <p class="section-sous-titre"><em>Tout l'Évènement</em></p>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">???</span>
+        <div class="research-rewards">
+          <div class="research-reward-item pk-ferosinge" data-pk="ferosinge">
+            <div class="research-image-container">
+              <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+              <img src="Images/Ferosinge.png" data-shiny="Images/FerosingeS.png" alt="Férosinge" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Férosinge</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-machoc" data-pk="machoc">
+            <div class="research-image-container">
+              <div class="badges"><span class="shiny-boost-circle"><img src="Images/Shiny.png" alt="Shiny boosté" title="Shiny boosté" class="emoji-shiny"></span></div>
+              <img src="Images/Machoc.png" data-shiny="Images/MachocS.png" alt="Machoc" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Machoc</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-baggiguane" data-pk="baggiguane">
+            <div class="research-image-container">
+              <div class="badges"><span class="shiny-boost-circle"><img src="Images/Shiny.png" alt="Shiny boosté" title="Shiny boosté" class="emoji-shiny"></span></div>
+              <img src="Images/Baggiguane.png" data-shiny="Images/BaggiguaneS.png" alt="Baggiguane" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Baggiguane</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-crabagarre" data-pk="crabagarre">
+            <div class="research-image-container">
+              <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+              <img src="Images/Crabagarre.png" data-shiny="Images/CrabagarreS.png" alt="Crabagarre" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Crabagarre</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-poulpaf" data-pk="poulpaf">
+            <div class="research-image-container">
+              <div class="badges"><img src="Images/Shiny.png" alt="Nouveau Shiny" title="Nouveau Shiny" class="emoji-shiny nouveau-shiny"></div>
+              <img src="Images/Poulpaf.png" data-shiny="Images/PoulpafS.png" alt="Poulpaf" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Poulpaf</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+          <div class="research-reward-item pk-flamenroule" data-pk="flamenroule">
+            <div class="research-image-container">
+              <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+              <img src="Images/Flamenroule.png" data-shiny="Images/FlamenrouleS.png" alt="Flamenroule" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Flamenroule</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  <p class="section-sous-titre"><em>Du vendredi 8, 10h au lundi 11, 20h</em></p>
+    <div class="research-list">
+
+      <div class="research-card">
+        <span class="research-task">???</span>
+        <div class="research-rewards">
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/MegaEnergie.webp" alt="Méga-Énergie Charmina" class="pokemon-img objet-img">
+              <img src="Images/Charmina.png" alt="" class="objet-pastille">
+            </div>
+            <span class="research-reward-name">Méga-Énergie</span>
+          </div>
+          <div class="research-reward-item">
+            <div class="research-image-container">
+              <img src="Images/MegaEnergie.webp" alt="Méga-Énergie Lockpin" class="pokemon-img objet-img">
+              <img src="Images/Lockpin.png" alt="" class="objet-pastille">
+            </div>
+            <span class="research-reward-name">Méga-Énergie</span>
+          </div>
+          <div class="research-reward-item pk-poulpaf" data-pk="poulpaf">
+            <div class="research-image-container">
+              <div class="badges"><img src="Images/Shiny.png" alt="Nouveau Shiny" title="Nouveau Shiny" class="emoji-shiny nouveau-shiny"></div>
+              <img src="Images/Poulpaf.png" data-shiny="Images/PoulpafS.png" alt="Poulpaf" class="pokemon-img">
+            </div>
+            <span class="research-reward-name">Poulpaf</span>
+            <span class="research-cp" data-pc="n15"></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--             ÉTUDE PONCTUELLE            -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="etude">Étude Ponctuelle</h2>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>12&nbsp;600 PX</div>
+    <div class="intro-item"><span class="bullet">• </span>12&nbsp;600 Poussières Étoiles</div>
+    <div class="intro-item"><span class="bullet">• </span>20 Super Bonbons</div>
+    <div class="intro-item intro-item-fin"><span class="bullet">• </span>10 Super Bonbons L</div>
+  </div>
+
+  <p class="section-sous-titre">Rencontre</p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <!-- Pikachu costumé : nom-neutre annule le vert, comme pour le même
+         Pikachu du Marathon Automnal. -->
+    <div class="pokemon-card pk-pikachu" data-pk="pikachu">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"><img src="Images/Costume.webp" alt="Costume" title="Costume" class="emoji-costume"></div>
+        <img src="Images/Pikachu.png" data-shiny="Images/PikachuS.png" alt="Pikachu" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name nom-neutre">Pikachu</h2>
+        <p class="pokemon-subtitle">Portant une visière de marathon</p>
+        <hr class="separator">
+        <div class="pokemon-stats">
+          <p>PC du 100% : <span class="boost-value" data-pc="n15"></span></p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--                 PASSE GO                -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="passe">Passe Go</h2>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>Des rencontres</div>
+    <div class="intro-item"><span class="bullet">• </span>Des Baies Framby Dorées</div>
+    <div class="intro-item"><span class="bullet">• </span>Un Super Bonbon</div>
+    <div class="intro-item"><span class="bullet">• </span>Des Hyper Balls</div>
+    <div class="intro-item intro-item-fin"><span class="bullet">• </span>Et bien plus !</div>
+  </div>
+
+  <p class="section-sous-titre">Passe Go Deluxe</p>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>Davantage de rencontres</div>
+    <div class="intro-item"><span class="bullet">• </span>Des Incubateurs</div>
+    <div class="intro-item"><span class="bullet">• </span>Des Super-Incubateurs</div>
+    <div class="intro-item"><span class="bullet">• </span>Un Super Bonbon L</div>
+    <div class="intro-item intro-item-fin"><span class="bullet">• </span>Et bien plus !</div>
+  </div>
+
+  <!-- Barème des points non annoncé : seule la levée de la limite est donnée. -->
+  <div class="pg-entete">
+    <div class="pg-entete-ligne">
+      <span class="pg-entete-titre">Points illimités <em>du samedi 9, 10h au lundi 11, 20h</em></span>
+    </div>
+  </div>
+
+  <div class="pg-table">
+    <div class="pg-tete pg-tete-basique">Passe Go</div>
+    <span></span>
+    <div class="pg-tete pg-tete-deluxe">Passe Go Deluxe</div>
+    <div class="pg-rang">
+      <div class="pg-cell pg-cell-basique"><p class="pg-palier">Double PX par Pokéstop tourné</p></div>
+      <span class="pg-num"><small>Rang</small><b>10</b></span>
+      <div class="pg-cell pg-cell-deluxe"><p class="pg-palier">Triple PX par Pokéstop tourné</p></div>
+    </div>
+    <div class="pg-rang">
+      <div class="pg-cell pg-cell-basique"><p class="pg-palier">Distance d'Éclosion divisée par 2</p></div>
+      <span class="pg-num"><small>Rang</small><b>20</b></span>
+      <div class="pg-cell pg-cell-deluxe"><p class="pg-palier">Distance d'Éclosion divisée par 4</p></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--         RECOMMANDATIONS DU CHEF         -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="reco">Recommandations du chef</h2>
+  <div class="intro-rules">
+    <p>Notre nouveau rendez-vous de la saison ! Un nouveau shiny, plutôt joli, des Pokémon sauvages assez sympa. Globalement un bon Évènement ^^</p>
+  </div>
+
+  <p class="lien-source">
+    Source : <a href="https://pokemongo.com/fr/news/winter-marathon-warming-up-2027" target="_blank" rel="noopener">Blog Officiel Pokémon Go</a>
+  </p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

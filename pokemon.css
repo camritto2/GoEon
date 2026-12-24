@@ -711,6 +711,9 @@
 /* Coxyclaque — Normal / Shiny */
 .pk-coxyclaque .emoji-shiny { display: inline; }
 
+/* Crabagarre — Normal / Shiny */
+.pk-crabagarre .emoji-shiny { display: inline; }
+
 /* Crabaraque — Bon / Shiny */
 .pk-crabaraque .pokemon-name { color: var(--accent-vert-bon); }
 .pk-crabaraque .research-reward-name { color: var(--accent-vert-bon); }
@@ -993,6 +996,9 @@
 
 /* Écaïd — Normal / Shiny */
 .pk-ecaid .emoji-shiny { display: inline; }
+
+/* Écayon — Normal / Shiny */
+.pk-ecayon .emoji-shiny { display: inline; }
 
 /* Écrapince — Bon / Shiny */
 .pk-ecrapince .pokemon-name { color: var(--accent-vert-bon); }
@@ -1297,6 +1303,8 @@
 .pk-frissonille .pokemon-name { color: var(--accent-vert-bon); }
 .pk-frissonille .research-reward-name { color: var(--accent-vert-bon); }
 .pk-frissonille .emoji-shiny  { display: inline; }
+
+/* Froussardine — Normal / Pas de shiny */
 
 /* Fulgulairo — Bon */
 .pk-fulgulairo .pokemon-name { color: var(--accent-vert-bon); }
@@ -2266,8 +2274,10 @@
 .pk-mmime-g .research-reward-name { color: var(--accent-vert-bon); }
 .pk-mmime-g .emoji-shiny  { display: inline; }
 
-/* Momartik — Normal / Shiny */
-.pk-momartik .emoji-shiny { display: inline; }
+/* Momartik — Bon / Shiny (couvre Méga-Momartik) */
+.pk-momartik .pokemon-name { color: var(--accent-vert-bon); }
+.pk-momartik .research-reward-name { color: var(--accent-vert-bon); }
+.pk-momartik .emoji-shiny  { display: inline; }
 
 /* Monorpale — Bon / Shiny */
 .pk-monorpale .pokemon-name { color: var(--accent-vert-bon); }
@@ -2399,9 +2409,10 @@
 .pk-nidorino .research-reward-name { color: var(--accent-vert-bon); }
 .pk-nidorino .emoji-shiny { display: inline; }
 
-/* Nigirigon — Bon */
+/* Nigirigon — Bon / Shiny (nouveau shiny le 19/01, À la pêche) */
 .pk-nigirigon .pokemon-name { color: var(--accent-vert-bon); }
 .pk-nigirigon .research-reward-name { color: var(--accent-vert-bon); }
+/* .pk-nigirigon .emoji-shiny  { display: inline; } */
 
 /* Ningale — Bon / Shiny */
 .pk-ningale .pokemon-name { color: var(--accent-vert-bon); }
@@ -2774,6 +2785,9 @@
 
 /* Posipi — Normal / Shiny */
 .pk-posipi .emoji-shiny { display: inline; }
+
+/* Poulpaf — Normal / Shiny (nouveau shiny le 05/01, Marathon Hivernal) */
+/* .pk-poulpaf .emoji-shiny { display: inline; } */
 
 /* Poussacha — Bon / Shiny */
 .pk-poussacha .pokemon-name { color: var(--accent-vert-bon); }

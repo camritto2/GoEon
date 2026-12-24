@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoEon - À la pêche</title>
+  <link rel="canonical" href="https://goeon.fr/ALaPeche">
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="pokemon.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#29b6f6">
+  <link rel="apple-touch-icon" href="Images/icon-192.png">
+</head>
+<body>
+
+<div id="nav-placeholder"></div>
+
+<div class="pokemon-app">
+  <h1>À la pêche</h1>
+  <p class="raids-date">
+    Du mardi 19 janvier, 10h au lundi 25 janvier, 20h
+  </p>
+  <p class="astuce-shiny">
+    <span>💡 Astuce : Cliquez sur un Pokémon pour afficher sa version Shiny ! <img src="Images/Shiny.png" alt="Shiny" class="astuce-shiny-icon"></span>
+  </p>
+
+  <nav class="section-nav">
+    <a href="#nouveau">Nouveau Pokémon</a>
+    <a href="#sauvages">Pokémon Sauvages</a>
+    <a href="#leurres">Modules Leurre Pluvieux</a>
+    <a href="#raids">Raids</a>
+    <a href="#taches">Tâches d'Étude</a>
+    <a href="#passe">Passe Go</a>
+    <a href="#reco">Recommandations du chef</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--             NOUVEAU POKÉMON             -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Froussardine : pas de shiny annoncé, donc ni badge ni data-shiny. Images
+       nommées par Cam : FroussardineB.png = forme Banc, FroussardineS.png =
+       forme Solitaire (le S n'est PAS un shiny ici). -->
+  <h2 class="category-title tier-1" id="nouveau">Nouveau Pokémon</h2>
+  <p class="section-sous-titre"><em>En Jeu en Équipe</em></p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-froussardine" data-pk="froussardine">
+      <div class="image-container">
+        <div class="badges"></div>
+        <img src="Images/FroussardineS.png" alt="Froussardine" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Froussardine</h2>
+        <p class="pokemon-subtitle">Forme Solitaire</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-froussardine" data-pk="froussardine">
+      <div class="image-container">
+        <div class="badges"></div>
+        <img src="Images/FroussardineB.png" alt="Froussardine" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Froussardine</h2>
+        <p class="pokemon-subtitle">Forme Banc</p>
+      </div>
+    </div>
+
+  </div>
+  <div class="intro-rules">
+    <p>En PvP, Froussardine change de forme selon ses PV :</p>
+    <div class="intro-item"><span class="bullet">• </span><strong>Plus de 25% de ses PV</strong> : il apparait sous sa Forme Banc. Il a alors plus d'Attaque et de Défense.</div>
+    <div class="intro-item"><span class="bullet">• </span><strong>Moins de 25% de ses PV</strong> : il prend sa Forme Solitaire et perd ses boosts.</div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--             POKÉMON SAUVAGES            -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="sauvages">Pokémon Sauvages</h2>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-poissirene" data-pk="poissirene">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Poissirene.png" data-shiny="Images/PoissireneS.png" alt="Poissirène" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Poissirène</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-magicarpe" data-pk="magicarpe">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Magicarpe.png" data-shiny="Images/MagicarpeS.png" alt="Magicarpe" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Magicarpe</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-remoraid" data-pk="remoraid">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Remoraid.png" data-shiny="Images/RemoraidS.png" alt="Rémoraid" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Rémoraid</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-ecayon" data-pk="ecayon">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Ecayon.png" data-shiny="Images/EcayonS.png" alt="Écayon" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Écayon</h2>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--         MODULES LEURRE PLUVIEUX         -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Embrochet : pas de shiny. -->
+  <h2 class="category-title tier-1" id="leurres">Modules Leurre Pluvieux</h2>
+  <p class="section-sous-titre"><em>Tout l'Évènement</em></p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-ramoloss" data-pk="ramoloss">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Ramoloss.png" data-shiny="Images/RamolossS.png" alt="Ramoloss" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Ramoloss</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-kokiyas" data-pk="kokiyas">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Kokiyas.png" data-shiny="Images/KokiyasS.png" alt="Kokiyas" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Kokiyas</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-stari" data-pk="stari">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Stari.png" data-shiny="Images/StariS.png" alt="Stari" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Stari</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-magicarpe" data-pk="magicarpe">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Magicarpe.png" data-shiny="Images/MagicarpeS.png" alt="Magicarpe" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Magicarpe</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-leviator" data-pk="leviator">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Leviator.png" data-shiny="Images/LeviatorS.png" alt="Léviator" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Léviator</h2>
+        <p class="pokemon-subtitle">Rare</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-lokhlass" data-pk="lokhlass">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Lokhlass.png" data-shiny="Images/LokhlassS.png" alt="Lokhlass" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Lokhlass</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-aligatueur" data-pk="aligatueur">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Aligatueur.png" data-shiny="Images/AligatueurS.png" alt="Aligatueur" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Aligatueur</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-sharpedo" data-pk="sharpedo">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Sharpedo.png" data-shiny="Images/SharpedoS.png" alt="Sharpedo" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Sharpedo</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-wailmer" data-pk="wailmer">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Wailmer.png" data-shiny="Images/WailmerS.png" alt="Wailmer" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Wailmer</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-araqua" data-pk="araqua">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Araqua.png" data-shiny="Images/AraquaS.png" alt="Araqua" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Araqua</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-embrochet" data-pk="embrochet">
+      <div class="image-container">
+        <div class="badges"></div>
+        <img src="Images/Embrochet.png" alt="Embrochet" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Embrochet</h2>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="section-sous-titre"><em>À partir du vendredi 22, 10h</em></p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-staross" data-pk="staross">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Staross.png" data-shiny="Images/StarossS.png" alt="Staross" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Staross</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-demanta" data-pk="demanta">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Demanta.png" data-shiny="Images/DemantaS.png" alt="Démanta" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Démanta</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-wailord" data-pk="wailord">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Wailord.png" data-shiny="Images/WailordS.png" alt="Wailord" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Wailord</h2>
+        <p class="pokemon-subtitle">Rare</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-viskuse" data-pk="viskuse-m">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/ViskuseM.png" data-shiny="Images/ViskuseMS.png" alt="Viskuse" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Viskuse</h2>
+        <p class="pokemon-subtitle">Mâle</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-viskuse" data-pk="viskuse-f">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/ViskuseF.png" data-shiny="Images/ViskuseFS.png" alt="Viskuse" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Viskuse</h2>
+        <p class="pokemon-subtitle">Femelle</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-vorasterie" data-pk="vorasterie">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Vorasterie.png" data-shiny="Images/VorasterieS.png" alt="Vorastérie" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Vorastérie</h2>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--                  RAIDS                  -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Pas de détail ici (types, PC, difficulté) : il est sur raids.html,
+       seule source (décision du 25/11).
+       Nigirigon : nouveau shiny le 19/01. La classe nouveau-shiny affiche le
+       badge tant que la ligne emoji-shiny de pokemon.css est commentée, et
+       reste sur les cartes jusqu'à la fin de l'évènement (règle du 04/09). -->
+  <h2 class="category-title tier-1" id="raids">Raids</h2>
+  <p class="research-helper">Les détails sont sur la <a href="raids.html">page Raids</a> <em>(une fois l'évènement débuté)</em></p>
+  <p class="section-sous-titre"><em>Niveau 1</em></p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-nigirigon" data-pk="nigirigon">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Nouveau Shiny" title="Nouveau Shiny" class="emoji-shiny nouveau-shiny"></div>
+        <img src="Images/NigirigonC.png" data-shiny="Images/NigirigonCS.png" alt="Nigirigon" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Nigirigon</h2>
+        <p class="pokemon-subtitle">Forme Courbée<br>Nouveau Shiny !<br>Europe, Moyen-Orient et Afrique</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-nigirigon" data-pk="nigirigon">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Nouveau Shiny" title="Nouveau Shiny" class="emoji-shiny nouveau-shiny"></div>
+        <img src="Images/NigirigonA.png" data-shiny="Images/NigirigonAS.png" alt="Nigirigon" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Nigirigon</h2>
+        <p class="pokemon-subtitle">Forme Affalée<br>Nouveau Shiny !<br>Amérique</p>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-nigirigon" data-pk="nigirigon">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Nouveau Shiny" title="Nouveau Shiny" class="emoji-shiny nouveau-shiny"></div>
+        <img src="Images/NigirigonR.png" data-shiny="Images/NigirigonRS.png" alt="Nigirigon" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Nigirigon</h2>
+        <p class="pokemon-subtitle">Forme Raide<br>Nouveau Shiny !<br>Asie-Pacifique</p>
+      </div>
+    </div>
+
+  </div>
+
+  <p class="section-sous-titre"><em>Niveau 3</em></p>
+  <div class="pokemon-grid pokemon-grid-6">
+
+    <div class="pokemon-card pk-concombaffe" data-pk="concombaffe">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Concombaffe.png" data-shiny="Images/ConcombaffeS.png" alt="Concombaffe" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Concombaffe</h2>
+      </div>
+    </div>
+
+    <div class="pokemon-card pk-oyacata" data-pk="oyacata">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/Oyacata.png" data-shiny="Images/OyacataS.png" alt="Oyacata" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Oyacata</h2>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--              TÂCHES D'ÉTUDE             -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <!-- Tâches non détaillées : récompenses seules, sous « ??? ».
+       Une carte par tâche quand Cam les aura relevées en jeu. -->
+  <h2 class="category-title tier-1" id="taches">Tâches d'Étude</h2>
+  <div class="research-list">
+
+    <div class="research-card">
+      <span class="research-task">???</span>
+      <div class="research-rewards">
+        <div class="research-reward-item">
+          <div class="research-image-container">
+            <img src="Images/MegaEnergie.webp" alt="Méga-Énergie Flagadoss" class="pokemon-img objet-img">
+            <img src="Images/Flagadoss.png" alt="" class="objet-pastille">
+          </div>
+          <span class="research-reward-name">Méga-Énergie</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>Et des rencontres avec des Pokémon de l'Évènement</div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--                 PASSE GO                -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="passe">Passe Go</h2>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>Des rencontres</div>
+    <div class="intro-item"><span class="bullet">• </span>Un Module Leurre Pluvieux</div>
+    <div class="intro-item"><span class="bullet">• </span>Un Passe Premium</div>
+    <div class="intro-item"><span class="bullet">• </span>Des Baies Framby Dorées</div>
+    <div class="intro-item intro-item-fin"><span class="bullet">• </span>Et bien plus !</div>
+  </div>
+
+  <p class="section-sous-titre">Passe Go Deluxe</p>
+  <div class="intro-rules">
+    <div class="intro-item"><span class="bullet">• </span>Davantage de rencontres</div>
+    <div class="intro-item"><span class="bullet">• </span>Une Pose d'Évènement</div>
+    <div class="intro-item"><span class="bullet">• </span>Des Passes Premium</div>
+    <div class="intro-item intro-item-fin"><span class="bullet">• </span>Un Module Leurre Pluvieux</div>
+  </div>
+
+  <div class="pg-entete">
+    <div class="pg-entete-ligne">
+      <span class="pg-entete-titre">Points illimités <em>du samedi 23, 10h au lundi 25, 20h</em></span>
+    </div>
+  </div>
+
+  <div class="pg-table">
+    <div class="pg-tete pg-tete-basique">Passe Go</div>
+    <span></span>
+    <div class="pg-tete pg-tete-deluxe">Passe Go Deluxe</div>
+    <div class="pg-rang">
+      <div class="pg-cell pg-cell-basique"><p class="pg-palier">Durée des Modules Leurre Pluvieux doublée</p></div>
+      <span class="pg-num"><small>Rang</small><b>1</b></span>
+      <div class="pg-cell pg-cell-deluxe"><p class="pg-palier">Double PX par Raid</p></div>
+    </div>
+    <div class="pg-rang">
+      <div class="pg-cell pg-cell-basique"><p class="pg-palier">Double PX par Joli Lancer ou mieux</p></div>
+      <span class="pg-num"><small>Rang</small><b>20</b></span>
+      <div class="pg-cell pg-cell-deluxe"><span class="pg-vide">-</span></div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!--         RECOMMANDATIONS DU CHEF         -->
+  <!-- ═══════════════════════════════════════ -->
+
+  <h2 class="category-title tier-1" id="reco">Recommandations du chef</h2>
+  <div class="intro-rules">
+    <p>J'espère que vous avez des Passes à distance de côté ! Cela faisait longtemps qu'un Pokémon régional n'était pas sorti en shiny ! Pensez à inviter vos amis d'ailleurs ! Et l'arrivée de Froussardine, qui va bientôt compléter le Pokédex d'Alola ! Cet évènement est, encore une fois, plutôt intéressant !</p>
+  </div>
+
+  <p class="lien-source">
+    Source : <a href="https://pokemongo.com/fr/news/gone-fishing-2027" target="_blank" rel="noopener">Blog Officiel Pokémon Go</a>
+  </p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
