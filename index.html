@@ -216,6 +216,13 @@
 
   <section class="home-section">
     <h2 class="section-title">Meilleurs Pokémon</h2>
+
+    <!-- Recherche dans les 17 Tops (script.js §28) -->
+    <div class="recherche-tops" role="search">
+      <input type="search" class="recherche-tops-champ" placeholder="Ce Pokémon est-il dans un Top ?" aria-label="Rechercher un Pokémon dans les Tops" autocomplete="off" spellcheck="false">
+      <div class="recherche-tops-resultats" aria-live="polite" hidden></div>
+    </div>
+
     <div class="type-grid" id="types">
 
       <a href="#" class="type-card type-card-rules disabled" onclick="showComingSoon(event)">

@@ -97,6 +97,8 @@ Les données viennent de Cam — classements, rotations, infos d'évènement. Au
 
 Le vert de `pokemon.css` signifie **« ce Pokémon figure dans un Top »**, pas « il est bon dans l'absolu ».
 
+**Bon** : le Pokémon figure dans un Top complet (Hors-Types compris) sous sa forme normale ou Méga. **Bon en Obscur** : il n'y figure que sous sa forme Obscure ; son nom n'est vert que sur les cartes portant `badge-obscur-icon`. Les deux statuts remontent aux pré-évolutions.
+
 - Un Pokémon qui **sort** d'un classement : vérifier s'il figure encore dans un autre Top ; sinon le repasser en `/* Nom — Normal / Shiny */` et supprimer ses lignes de couleur, après l'avoir signalé et validé avec Cam.
 - **La règle remonte aux pré-évolutions** : elles sont vertes parce que leur évolution l'est, et perdent le vert avec elle.
 - Un Pokémon qui **entre** dans un Top en figurant déjà dans un autre n'a besoin de rien.

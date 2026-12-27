@@ -83,8 +83,8 @@
   background: linear-gradient(to bottom, #fff0f6, var(--bg-carte));
 }
 .fandom-card.mega-card .card-rank {
-  background-color: #fce7f3 !important;
-  color: #e53e3e !important;
+  background-color: #fce7f3;
+  color: #e53e3e;
 }
 
 /* Dark mode Méga */
@@ -93,8 +93,8 @@ body.dark-mode .fandom-card.mega-card {
   background: linear-gradient(to bottom, #2d1515, var(--bg-carte));
 }
 body.dark-mode .fandom-card.mega-card .card-rank {
-  background-color: #451a1a !important;
-  color: #ff8787 !important;
+  background-color: #451a1a;
+  color: #ff8787;
 }
 body.dark-mode .pokemon-name-mega {
   color: #ff8787;
@@ -121,6 +121,37 @@ body.dark-mode .grid-item[data-hors-type] .fandom-card {
   background: linear-gradient(to bottom, #10302d, var(--bg-carte));
 }
 body.dark-mode .grid-item[data-hors-type] .card-rank { background-color: #134540; color: #5eead4; }
+
+/* Méga ou Obscur Hors-Type : sa couleur à gauche, qui se fond dans le
+   turquoise à droite (bandeau, fond et bordure). */
+.grid-item[data-hors-type]:is([data-mega], [data-obscur]) {
+  --d-bord: #5eead4;
+  --d-fond: #ecfdf8;
+  --d-rang: #ccfbf1;
+}
+.grid-item[data-hors-type][data-mega] { --g-bord: #f9a8d4; --g-fond: #fff0f6; --g-rang: #fce7f3; --g-texte: #e53e3e; }
+.grid-item[data-hors-type][data-obscur] { --g-bord: #c4b5fd; --g-fond: #f3efff; --g-rang: #e9e2ff; --g-texte: #6d28d9; }
+body.dark-mode .grid-item[data-hors-type]:is([data-mega], [data-obscur]) {
+  --d-bord: #1f6f66;
+  --d-fond: #10302d;
+  --d-rang: #134540;
+}
+body.dark-mode .grid-item[data-hors-type][data-mega] { --g-bord: #742a2a; --g-fond: #2d1515; --g-rang: #451a1a; --g-texte: #ff8787; }
+body.dark-mode .grid-item[data-hors-type][data-obscur] { --g-bord: #5b4694; --g-fond: #251c3d; --g-rang: #33265a; --g-texte: #c4b5fd; }
+body .grid-item[data-hors-type]:is([data-mega], [data-obscur]) .fandom-card {
+  border-color: transparent;
+  background:
+    linear-gradient(to bottom, transparent, var(--bg-carte)) padding-box,
+    linear-gradient(to right, var(--g-fond) 25%, var(--d-fond) 75%) padding-box,
+    linear-gradient(to right, var(--g-bord) 25%, var(--d-bord) 75%) border-box;
+}
+body .grid-item[data-hors-type]:is([data-mega], [data-obscur]) .card-rank {
+  background: linear-gradient(to right, var(--g-rang) 25%, var(--d-rang) 75%);
+  color: var(--g-texte);
+}
+
+/* Carte ouverte depuis la recherche de l'accueil (script.js §28) */
+.carte-visee .fandom-card { box-shadow: 0 0 0 3px var(--accent-navbar); }
 
 /* Cartes masquées par les boutons Méga / Obscurs / Hors-Types */
 .grid-item[hidden] { display: none; }

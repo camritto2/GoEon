@@ -2223,6 +2223,15 @@ if (document.querySelector('.raids-date[data-debut]')) {
       '<div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div>');
   });
 
+  // La 2e Attaque d'un Obscur coute 20 % de plus. Le HTML garde toujours le
+  // cout normal, même sur une carte écrite en entier pour un Obscur.
+  cartes.filter(c => c.hasAttribute('data-obscur')).forEach(c => {
+    c.querySelectorAll('.attack-cost-value').forEach(v => {
+      v.innerHTML = v.innerHTML.replace(/\d+(?: \d{3})*/g, n =>
+        String(Math.round(n.replace(/ /g, '') * 1.2)).replace(/\B(?=(\d{3})+$)/g, ' '));
+    });
+  });
+
   function appliquer() {
     const actifs = {};
     boutons.forEach(b => { actifs[b.dataset.filtre] = b.getAttribute('aria-pressed') === 'true'; });
@@ -2258,4 +2267,155 @@ if (document.querySelector('.raids-date[data-debut]')) {
     appliquer();
   }));
   appliquer();
+})();
+
+// 28. RECHERCHE DANS LES TOPS (index.html)
+// On tape un Pokémon, on obtient tous les Tops où il se trouve.
+//  - Rien à tenir à jour : les 17 pages Top sont lues au premier clic dans le
+//    champ, à partir des cartes de types de l'accueil (page, nom, icône).
+//  - Une ligne par forme : Méga, normale, Obscur.
+//  - La place est toujours celle du Top COMPLET, Obscurs et Hors-Types
+//    compris (choix de Cam). Un seul classement pour tous : un Obscur a donc
+//    toujours un meilleur numéro que sa forme normale, s'il est meilleur.
+//    À l'arrivée sur le Top, tout est affiché : la carte porte ce numéro.
+//  - Les Hors-Types sont à part, sinon on ne verrait plus le vrai type.
+//  - Le lien porte le nom de la carte (#carte=Lugulabre&obscur) : c'est la
+//    fin de cette section qui l'ouvre une fois sur la page Top.
+(function () {
+  const zone = document.querySelector('.recherche-tops');
+  if (!zone) return;
+  const champ = zone.querySelector('.recherche-tops-champ');
+  const sortie = zone.querySelector('.recherche-tops-resultats');
+  const MAX = 10;
+  const normaliser = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase().replace(/[-'’\s]+/g, ' ').trim();
+
+  let fiches = null;     // Map « nom|obscur » -> { nom, obscur, mega, img, places, hors }
+  let chargement = null;
+
+  function lirePage(doc, type) {
+    let rang = 0, rangMega = 0;
+    doc.querySelectorAll('.pokemon-grid .grid-item').forEach(c => {
+      const source = c.dataset.copieDe
+        ? doc.querySelector('.grid-item[data-pokemon="' + c.dataset.copieDe + '"]') : c;
+      const img = source && source.querySelector('.card-img');
+      if (!img) return;
+      const nom = img.getAttribute('alt');
+      const obscur = c.hasAttribute('data-obscur');
+      const mega = !!source.querySelector('.mega-card');
+      const cle = nom + '|' + obscur;
+      if (!fiches.has(cle)) {
+        fiches.set(cle, { nom, obscur, mega, img: img.getAttribute('src'), places: [], hors: [],
+          base: normaliser(nom.replace(/^(Méga|Primo)-/, '').replace(/ [XY]$/, '')) });
+      }
+      const n = mega ? ++rangMega : ++rang;
+      const place = { type, rang: n, texte: mega ? 'M' + n : n === 1 ? '1er' : n + 'e' };
+      fiches.get(cle)[c.hasAttribute('data-hors-type') ? 'hors' : 'places'].push(place);
+    });
+  }
+
+  function charger() {
+    if (chargement) return chargement;
+    const types = [...document.querySelectorAll('.type-card[href^="Top"]')].map(a => ({
+      page: a.getAttribute('href'),
+      nom: a.textContent.trim(),
+      icone: a.querySelector('img').getAttribute('src')
+    }));
+    chargement = Promise.all(types.map(t =>
+      fetch(t.page).then(r => { if (!r.ok) throw new Error(t.page); return r.text(); })
+    )).then(textes => {
+      fiches = new Map();
+      textes.forEach((texte, i) => lirePage(new DOMParser().parseFromString(texte, 'text/html'), types[i]));
+      fiches.forEach(f => { f.places.sort((a, b) => a.rang - b.rang); f.hors.sort((a, b) => a.rang - b.rang); });
+    }).catch(err => { chargement = null; fiches = null; throw err; });
+    return chargement;
+  }
+
+  function etiquette(f, p) {
+    const a = document.createElement('a');
+    a.className = 'top-place';
+    a.href = p.type.page + '#carte=' + encodeURIComponent(f.nom) + (f.obscur ? '&obscur' : '');
+    const img = document.createElement('img');
+    img.src = p.type.icone;
+    img.alt = p.type.nom;
+    a.title = 'Top ' + p.type.nom;
+    a.append(img, p.texte);
+    return a;
+  }
+
+  function ligne(f) {
+    const div = document.createElement('div');
+    div.className = 'recherche-tops-ligne';
+    const img = document.createElement('img');
+    img.className = 'recherche-tops-img';
+    img.src = f.img;
+    img.alt = '';
+    const nom = document.createElement('span');
+    nom.className = 'recherche-tops-nom';
+    nom.textContent = f.nom + (f.obscur ? ' Obscur' : '');
+    const places = document.createElement('span');
+    places.className = 'recherche-tops-places';
+    places.append(...f.places.map(p => etiquette(f, p)));
+    if (f.hors.length) {
+      const hors = document.createElement('span');
+      hors.className = 'recherche-tops-hors';
+      hors.append('Hors-Type : ', ...f.hors.map(p => etiquette(f, p)));
+      places.append(hors);
+    }
+    div.append(img, nom, places);
+    return div;
+  }
+
+  function message(texte) {
+    const p = document.createElement('p');
+    p.className = 'recherche-tops-message';
+    p.textContent = texte;
+    return p;
+  }
+
+  function afficher() {
+    const q = normaliser(champ.value);
+    if (q.length < 2) { sortie.hidden = true; sortie.replaceChildren(); return; }
+    sortie.hidden = false;
+    if (!fiches) {
+      sortie.replaceChildren(message('Recherche en cours…'));
+      charger().then(afficher).catch(() =>
+        sortie.replaceChildren(message('La recherche a besoin d\'une connexion Internet.')));
+      return;
+    }
+    // Le nom, ou l'un de ses mots, commence par la saisie (comme en §26).
+    const trouves = [...fiches.values()].filter(f => (' ' + normaliser(f.nom + (f.obscur ? ' Obscur' : ''))).includes(' ' + q));
+    const poids = f => f.mega ? 0 : f.obscur ? 2 : 1;
+    trouves.sort((a, b) => (b.base.startsWith(q) - a.base.startsWith(q))
+      || a.base.localeCompare(b.base) || poids(a) - poids(b));
+    if (!trouves.length) { sortie.replaceChildren(message('Ce Pokémon n\'est dans aucun Top.')); return; }
+    sortie.replaceChildren(...trouves.slice(0, MAX).map(ligne));
+    if (trouves.length > MAX) sortie.append(message('Et ' + (trouves.length - MAX) + ' autres : précisez le nom.'));
+  }
+
+  champ.addEventListener('focus', () => { charger().catch(() => {}); });
+  champ.addEventListener('input', afficher);
+  champ.addEventListener('keydown', e => {
+    if (e.key === 'Escape') { champ.value = ''; afficher(); }
+  });
+  if (champ.value) afficher(); // retour arrière depuis un Top
+})();
+
+// Arrivée sur une page Top depuis la recherche : on affiche tout, pour que la
+// carte porte la place annoncée, puis on l'amène au milieu de l'écran.
+(function () {
+  const m = window.location.hash.match(/^#carte=([^&]+)(&obscur)?$/);
+  if (!m || !document.querySelector('.ranking-container')) return;
+  let nom;
+  try { nom = decodeURIComponent(m[1]); } catch (e) { return; }
+  const carte = [...document.querySelectorAll('.pokemon-grid .grid-item')].find(c => {
+    const img = c.querySelector('.card-img');
+    return img && img.alt === nom && c.hasAttribute('data-obscur') === !!m[2];
+  });
+  if (!carte) return;
+  document.querySelectorAll('.top-filtre[aria-pressed="false"]').forEach(b => b.click());
+  carte.classList.add('carte-visee');
+  const viser = () => carte.scrollIntoView({ block: 'center' });
+  viser();
+  window.addEventListener('load', viser); // les images au-dessus ont pu décaler la page
 })();

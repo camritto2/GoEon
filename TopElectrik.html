@@ -21,6 +21,11 @@
       Les meilleurs attaquants de<br><span class="top-title-type"><img src="Images/Electrik.webp" alt="Électrik" class="top-title-icon">Type Électrik<img src="Images/Electrik.webp" alt="Électrik" class="top-title-icon"></span>
     </h1>
 
+    <div class="top-infos">
+        <p class="top-efficace"><span>Efficace contre</span> <img src="Images/Eau.webp" alt="Eau" title="Eau"><img src="Images/Vol.webp" alt="Vol" title="Vol"></p>
+        <p class="top-maj">Mis à jour le 27 décembre 2026</p>
+    </div>
+
     <div class="intro-rules">
         <button class="intro-toggle" aria-expanded="false" onclick="toggleBanner(this, 'intro-content', 'intro-arrow')">
             Comprendre le classement
@@ -31,6 +36,8 @@
         <div class="intro-item"><span class="bullet legend-cyan">•</span>Les Pokémon en <span class="legend-cyan">cyan</span> sont les Pokémon que l'on a pu obtenir qu'une ou deux fois dans le jeu (souvent des fabuleux).</div>
         <div class="intro-item"><span class="bullet legend-red">•</span>Les Méga sont en <span class="legend-red">rouge</span>. Ils peuvent également être dans le classement dans leur forme de base.</div>
         <div class="intro-item"><span class="bullet">•</span><span class="legacy-indicator">L</span> signifie que l'Attaque est "Legacy". Elle ne peut s'obtenir que lors d'évènements spéciaux ou avec une CT d'Élite.</div>
+        <div class="intro-item"><span class="bullet">•</span>Un "Hors-Type" est un Pokémon qui n'est pas du type de la page, mais qui y fait quand même de gros dégâts.</div>
+        <div class="intro-item"><span class="bullet">•</span>Le classement est calculé avec des Pokémon au niveau 50 et des Méga-Évolutions au niveau 4, contre les Boss de Raids sensibles au type Électrik.</div>
         <br>
         Plus de détails sur ce classement : <a href="#" class="lien-a-venir">Règles Générales</a><br><br>
         💡 Astuce : Cliquez sur le badge coloré avec une flèche ▼ pour découvrir les meilleures Attaques en cas de double type.
@@ -38,10 +45,19 @@
     </div>
 
     <h2 class="top-title">Top 25</h2>
+    <p class="top-ajouts" aria-live="polite"><span class="ajout-mega">+ 4 Méga</span></p>
 
+    <div class="top-filtres">
+        <button type="button" class="top-filtre filtre-mega" data-filtre="mega" aria-pressed="true"><span class="top-filtre-action">Cacher</span> les Méga</button>
+        <button type="button" class="top-filtre filtre-obscur" data-filtre="obscur" aria-pressed="false"><span class="top-filtre-action">Afficher</span> les Obscurs</button>
+        <button type="button" class="top-filtre filtre-hors-type" data-filtre="hors-type" aria-pressed="false"><span class="top-filtre-action">Afficher</span> les Hors-Types</button>
+    </div>
+
+    <section class="top-section">
+    <h3 class="top-palier palier-excellents">Excellents</h3>
     <div class="pokemon-grid">
 
-        <div class="grid-item">
+        <div class="grid-item" data-mega>
             <div class="fandom-card mega-card">
                 <div class="card-rank">Méga 1</div>
                 <div class="card-image"><img src="Images/RaichuMY.png" alt="Méga-Raichu Y" class="card-img"></div>
@@ -59,20 +75,61 @@
         </div>
 
 
-        <div class="grid-item">
+        <div class="grid-item" data-mega>
             <div class="fandom-card mega-card">
                 <div class="card-rank">Méga 2</div>
+                <div class="card-image"><img src="Images/ElecsprintM.png" alt="Méga-Élecsprint" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-mega">Méga-Élecsprint</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Crocs Éclair</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong><em>Peu importe</em></strong><span class="footnote-ref">2</span><br>
+                    <span class="attack-label">Attaque Bonus-Méga</span> :<br><strong>Coup d'Jus++++</strong><span class="footnote-ref">2</span>
+                </div>
+                <div class="card-button"></div>
+                <div class="card-build"></div>
+                <div class="card-note"><span class="footnote-ref">2</span> : Coup d'Jus++++ fera toujours plus de dégâts que l'Attaque Chargée de base, qui ne servira pas : n'importe laquelle convient.</div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-mega>
+            <div class="fandom-card mega-card">
+                <div class="card-rank">Méga 3</div>
                 <div class="card-image"><img src="Images/RaichuMX.png" alt="Méga-Raichu X" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-mega">Méga-Raichu X</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
                     <span class="attack-label">Attaque Immédiate</span> :<br><strong>Éclair</strong><br>
-                    <span class="attack-label">Attaque Chargée</span> :<br><strong><em>Peu importe</em></strong><span class="footnote-ref">2</span><br>
-                    <span class="attack-label">Attaque Bonus-Méga</span> :<br><strong>Électacle++++</strong><span class="footnote-ref">2</span>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong><em>Peu importe</em></strong><span class="footnote-ref">3</span><br>
+                    <span class="attack-label">Attaque Bonus-Méga</span> :<br><strong>Électacle++++</strong><span class="footnote-ref">3</span>
                 </div>
                 <div class="card-button"></div>
                 <div class="card-build"></div>
-                <div class="card-note"><span class="footnote-ref">2</span> : Électacle++++ fera toujours plus de dégâts que l'Attaque Chargée de base, qui ne servira pas : n'importe laquelle convient.</div>
+                <div class="card-note"><span class="footnote-ref">3</span> : Électacle++++ fera toujours plus de dégâts que l'Attaque Chargée de base, qui ne servira pas : n'importe laquelle convient.</div>
+            </div>
+        </div>
+
+
+        <!-- Zekrom Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="zekrom" hidden></div>
+
+
+        <div class="grid-item" data-mega data-hors-type hidden>
+            <div class="fandom-card mega-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/MewtwoMY.png" alt="Méga-Mewtwo Y" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-mega">Méga-Mewtwo Y</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Coupe Psycho</strong> <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Tonnerre</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopPsy.html" class="btn-psy lien-hors-type">Meilleur en Psy <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
             </div>
         </div>
 
@@ -84,12 +141,12 @@
                 <div class="card-name"><strong><span class="pokemon-name-legendary">Regieleki</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
-                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Verrouillage</strong><span class="footnote-ref">3</span> <img src="Images/Normal.webp" alt="Type Normal" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Verrouillage</strong><span class="footnote-ref">4</span> <img src="Images/Normal.webp" alt="Type Normal" class="type-icon-btn"><br>
                     <span class="attack-label">Attaque Chargée</span> :<br><strong>Voltageôle</strong><span class="legacy-indicator">L</span>
                 </div>
                 <div class="card-button"></div>
                 <div class="card-build"></div>
-                <div class="card-note"><span class="footnote-ref">3</span> : Verrouillage permet de charger l'Attaque Chargée plus vite, et donc de la lancer plus souvent qu'avec une Attaque de type Électrik.</div>
+                <div class="card-note"><span class="footnote-ref">4</span> : Verrouillage permet de charger l'Attaque Chargée plus vite, et donc de la lancer plus souvent qu'avec une Attaque de type Électrik.</div>
             </div>
         </div>
 
@@ -105,6 +162,30 @@
                     <span class="attack-label">Attaque Chargée</span> :<br><strong>Plasma Punch</strong>
                 </div>
                 <div class="card-button"></div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <!-- Raikou Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="raikou" hidden></div>
+
+
+        <div class="grid-item" data-mega data-hors-type hidden>
+            <div class="fandom-card mega-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/MewtwoMX.png" alt="Méga-Mewtwo X" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-mega">Méga-Mewtwo X</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Coupe Psycho</strong> <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Tonnerre</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopCombat.html" class="btn-combat lien-hors-type">Meilleur en Combat <img src="Images/Combat.webp" alt="Type Combat" class="type-icon-btn"></a>
+                    <a href="TopPsy.html" class="btn-psy lien-hors-type">Meilleur en Psy <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn"></a>
+                </div>
                 <div class="card-build"></div>
                 <div class="card-note hidden-note"></div>
             </div>
@@ -128,27 +209,14 @@
         </div>
 
 
-        <div class="grid-item">
-            <div class="fandom-card mega-card">
-                <div class="card-rank">Méga 3</div>
-                <div class="card-image"><img src="Images/ElecsprintM.png" alt="Méga-Élecsprint" class="card-img"></div>
-                <div class="card-name"><strong><span class="pokemon-name-mega">Méga-Élecsprint</span></strong></div>
-                <div class="card-badges"></div>
-                <div class="card-attacks">
-                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Crocs Éclair</strong><br>
-                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclair Fou</strong>
-                </div>
-                <div class="card-button"></div>
-                <div class="card-build"></div>
-                <div class="card-note hidden-note"></div>
-            </div>
-        </div>
+        <!-- Élekable Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="elekable" hidden></div>
 
 
         <div class="grid-item">
             <div class="fandom-card">
                 <div class="card-rank">4</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/FulgurisT.png" alt="Fulguris Forme Totémique" class="card-img"></div>
+                <div class="card-image"><img src="Images/FulgurisT.png" alt="Fulguris Forme Totémique" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-legendary">Fulguris</span></strong><span class="pokemon-form"><em>Forme Totémique</em></span></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
@@ -162,7 +230,11 @@
         </div>
 
 
-        <div class="grid-item">
+        <!-- Électhor Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="electhor" hidden></div>
+
+
+        <div class="grid-item" data-pokemon="zekrom">
             <div class="fandom-card">
                 <div class="card-rank">5</div>
                 <div class="card-image"><img src="Images/Zekrom.png" alt="Zekrom" class="card-img"></div>
@@ -190,7 +262,11 @@
         </div>
 
 
-        <div class="grid-item">
+        <!-- Magnézone Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="magnezone" hidden></div>
+
+
+        <div class="grid-item" data-mega>
             <div class="fandom-card mega-card">
                 <div class="card-rank">Méga 4</div>
                 <div class="card-image"><img src="Images/PharampM.png" alt="Méga-Pharamp" class="card-img"></div>
@@ -207,10 +283,41 @@
         </div>
 
 
-        <div class="grid-item">
+        <!-- Luxray Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="luxray" hidden></div>
+
+
+        <div class="grid-item" data-obscur data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/Mewtwo.png" alt="Mewtwo" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-legendary">Mewtwo</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Coupe Psycho</strong> <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Tonnerre</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopPsy.html" class="btn-psy lien-hors-type">Meilleur en Psy <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <!-- Fulguris Forme Avatar Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="fulguris-forme-avatar" hidden></div>
+
+
+        <!-- Lucanon Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="lucanon" hidden></div>
+
+
+        <div class="grid-item" data-pokemon="raikou">
             <div class="fandom-card">
                 <div class="card-rank">6</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/Raikou.png" alt="Raikou" class="card-img"></div>
+                <div class="card-image"><img src="Images/Raikou.png" alt="Raikou" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-legendary">Raikou</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
@@ -224,10 +331,10 @@
         </div>
 
 
-        <div class="grid-item">
+        <div class="grid-item" data-pokemon="elekable">
             <div class="fandom-card">
                 <div class="card-rank">7</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/Elekable.png" alt="Élekable" class="card-img"></div>
+                <div class="card-image"><img src="Images/Elekable.png" alt="Élekable" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-normal">Élekable</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
@@ -241,10 +348,20 @@
         </div>
 
 
-        <div class="grid-item">
+        <!-- Grolem d'Alola Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="grolem-d-alola" hidden></div>
+
+    </div>
+    </section>
+
+    <section class="top-section">
+    <h3 class="top-palier palier-tres-bons">Très bons</h3>
+    <div class="pokemon-grid">
+
+        <div class="grid-item" data-pokemon="electhor">
             <div class="fandom-card">
                 <div class="card-rank">8</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/Electhor.png" alt="Électhor" class="card-img"></div>
+                <div class="card-image"><img src="Images/Electhor.png" alt="Électhor" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-legendary">Électhor</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
@@ -269,11 +386,11 @@
         </div>
 
 
-        <div class="grid-item">
+        <div class="grid-item" data-pokemon="magnezone">
             <div class="fandom-card">
                 <div class="card-rank">9</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/Magnezone.png" alt="Magnézone" class="card-img"></div>
-                <div class="card-name"><strong><span class="pokemon-name-normal">Magnézone</span><span class="footnote-ref">4</span></strong></div>
+                <div class="card-image"><img src="Images/Magnezone.png" alt="Magnézone" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Magnézone</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
                     <span class="attack-label">Attaque Immédiate</span> :<br><strong>Change Éclair</strong><br>
@@ -285,16 +402,83 @@
                     </button>
                 </div>
                 <div class="card-build" id="magn-details">
-                    <span class="attack-label">2e Attaque Chargée</span> :<br><strong>Luminocanon</strong>
+                    <span class="attack-label">2e Attaque Chargée</span> :<br><strong>Bombe Aimant</strong><span class="legacy-indicator">L</span>
                     <hr>
                     <div class="attack-cost-container">
                     <span class="attack-cost-title">Cout de la 2e Attaque :</span>
                     <span class="attack-cost-value">50 Bonbons<br>+ 50 000 Poussières Étoiles</span>
                     </div>
                 </div>
-                <div class="card-note"><span class="footnote-ref">4</span> : Magnéton est également utilisable, avec Éclair et Coup d'Jus. Il se place alors entre Fulgulairo et Iguolta.</div>
+                <div class="card-note hidden-note"></div>
             </div>
         </div>
+
+
+        <!-- Élecsprint Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="elecsprint" hidden></div>
+
+
+        <div class="grid-item" data-mega data-hors-type hidden>
+            <div class="fandom-card mega-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/MelodelfeM.png" alt="Méga-Mélodelfe" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-mega">Méga-Mélodelfe</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Rayon Chargé</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong><em>Peu importe</em></strong><span class="footnote-ref">5</span><br>
+                    <span class="attack-label">Attaque Bonus-Méga</span> :<br><strong>Pouvoir Lunaire++++</strong><span class="footnote-ref">5</span> <img src="Images/Fee.webp" alt="Type Fée" class="type-icon-btn">
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopFee.html" class="btn-fee lien-hors-type">Meilleur en Fée <img src="Images/Fee.webp" alt="Type Fée" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note"><span class="footnote-ref">5</span> : Pouvoir Lunaire++++ fera toujours plus de dégâts que l'Attaque Chargée de base, qui ne servira pas : n'importe laquelle convient.</div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/KyuremN.png" alt="Kyurem Noir" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-legendary">Kyurem Noir</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Draco-Queue</strong> <img src="Images/Dragon.webp" alt="Type Dragon" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclair Croix</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopGlace.html" class="btn-glace lien-hors-type">Meilleur en Glace <img src="Images/Glace.webp" alt="Type Glace" class="type-icon-btn"></a>
+                    <a href="TopDragon.html" class="btn-dragon lien-hors-type">Meilleur en Dragon <img src="Images/Dragon.webp" alt="Type Dragon" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-obscur data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/Arcanin.png" alt="Arcanin" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Arcanin</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Crocs Éclair</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclair Fou</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopFeu.html" class="btn-feu lien-hors-type">Meilleur en Feu <img src="Images/Feu.webp" alt="Type Feu" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <!-- Zéblitz Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="zeblitz" hidden></div>
 
 
         <div class="grid-item">
@@ -325,10 +509,14 @@
         </div>
 
 
-        <div class="grid-item">
+        <!-- Élektek Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="elektek" hidden></div>
+
+
+        <div class="grid-item" data-pokemon="luxray">
             <div class="fandom-card">
                 <div class="card-rank">11</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/Luxray.png" alt="Luxray" class="card-img"></div>
+                <div class="card-image"><img src="Images/Luxray.png" alt="Luxray" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-normal">Luxray</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
@@ -337,6 +525,34 @@
                 </div>
                 <div class="card-button"></div>
                 <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-obscur hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/Magneton.png" alt="Magnéton" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Magnéton</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Éclair</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Coup d'Jus</strong>
+                </div>
+                <div class="card-button">
+                    <button id="toggle-magt-btn" class="btn-acier" aria-expanded="false" onclick="toggleBuild('magt-details', 'toggle-magt-btn')">
+                    Également Top Acier <img src="Images/Acier.webp" alt="Type Acier" class="type-icon-btn"> <span class="arrow-indicator">▼</span>
+                    </button>
+                </div>
+                <div class="card-build" id="magt-details">
+                    <span class="attack-label">2e Attaque Chargée</span> :<br><strong>Bombe Aimant</strong>
+                    <hr>
+                    <div class="attack-cost-container">
+                    <span class="attack-cost-title">Cout de la 2e Attaque :</span>
+                    <span class="attack-cost-value">50 Bonbons<br>+ 50 000 Poussières Étoiles</span>
+                    </div>
+                </div>
                 <div class="card-note hidden-note"></div>
             </div>
         </div>
@@ -359,10 +575,10 @@
         </div>
 
 
-        <div class="grid-item">
+        <div class="grid-item" data-pokemon="lucanon">
             <div class="fandom-card">
                 <div class="card-rank">13</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/Lucanon.png" alt="Lucanon" class="card-img"></div>
+                <div class="card-image"><img src="Images/Lucanon.png" alt="Lucanon" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-normal">Lucanon</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
@@ -387,7 +603,28 @@
         </div>
 
 
-        <div class="grid-item">
+        <div class="grid-item" data-obscur hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/Pharamp.png" alt="Pharamp" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Pharamp</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Change Éclair</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Élecanon</strong>
+                </div>
+                <div class="card-button"></div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <!-- Iguolta Obscur : copie de la carte normale, faite par script.js §27 -->
+        <div class="grid-item" data-obscur data-copie-de="iguolta" hidden></div>
+
+
+        <div class="grid-item" data-pokemon="fulguris-forme-avatar">
             <div class="fandom-card">
                 <div class="card-rank">14</div>
                 <div class="card-image"><img src="Images/FulgurisA.png" alt="Fulguris Forme Avatar" class="card-img"></div>
@@ -404,10 +641,29 @@
         </div>
 
 
-        <div class="grid-item">
+        <div class="grid-item" data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/Mewtwo.png" alt="Mewtwo" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-legendary">Mewtwo</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Coupe Psycho</strong> <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Tonnerre</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopPsy.html" class="btn-psy lien-hors-type">Meilleur en Psy <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-pokemon="grolem-d-alola">
             <div class="fandom-card">
                 <div class="card-rank">15</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/GrolemA.png" alt="Grolem d'Alola" class="card-img"></div>
+                <div class="card-image"><img src="Images/GrolemA.png" alt="Grolem d'Alola" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-normal">Grolem d'Alola</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
@@ -420,7 +676,7 @@
                     </button>
                 </div>
                 <div class="card-build" id="grol-details">
-                    <span class="attack-label">2e Attaque Chargée</span> :<br><strong>Lame de Roc</strong>
+                    <span class="attack-label">2e Attaque Chargée</span> :<br><strong>Éboulement</strong>
                     <hr>
                     <div class="attack-cost-container">
                     <span class="attack-cost-title">Cout de la 2e Attaque :</span>
@@ -449,25 +705,18 @@
         </div>
 
 
-        <div class="grid-item">
+        <div class="grid-item" data-obscur data-hors-type hidden>
             <div class="fandom-card">
-                <div class="card-rank">17</div>
-                <div class="card-image"><img src="Images/SalarsenA.png" alt="Salarsen" class="card-img"></div>
-                <div class="card-name"><strong><span class="pokemon-name-normal">Salarsen</span></strong><span class="pokemon-form"><em>2 Formes</em></span></div>
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/PorygonZ.webp" alt="Porygon-Z" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Porygon-Z</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
-                    <span class="attack-label">Attaque Immédiate</span> :<br><strong id="sala-imm">Étincelle</strong><span id="sala-imm-alt" style="display:none"> → <strong>Direct Toxik</strong></span><br>
-                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclair Fou</strong>
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Verrouillage</strong> <img src="Images/Normal.webp" alt="Type Normal" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Élecanon</strong>
                 </div>
-                <div class="card-button">
-                    <button id="toggle-sala-btn" class="btn-poison" aria-expanded="false" onclick="toggleBuild('sala-details', 'toggle-sala-btn'); toggleAltImm('sala-imm', 'sala-imm-alt')">
-                    Également Top Poison <img src="Images/Poison.webp" alt="Type Poison" class="type-icon-btn"> <span class="arrow-indicator">▼</span>
-                    </button>
-                </div>
-                <div class="card-build" id="sala-details">
-                    <span class="attack-label">2e Attaque Chargée</span> :<br><strong>-</strong><span class="footnote-ref">5</span>
-                    <div class="build-note"><span class="footnote-ref">5</span> : Éclair Fou fera toujours plus de dégâts qu'une Attaque de type Poison.</div>
-                </div>
+                <div class="card-button"></div>
+                <div class="card-build"></div>
                 <div class="card-note hidden-note"></div>
             </div>
         </div>
@@ -475,8 +724,64 @@
 
         <div class="grid-item">
             <div class="fandom-card">
+                <div class="card-rank">17</div>
+                <div class="card-image"><img src="Images/SalarsenA.png" alt="Salarsen" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Salarsen</span></strong><span class="pokemon-form"><em>2 Formes</em></span></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Étincelle</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclair Fou</strong>
+                </div>
+                <div class="card-button"></div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-obscur data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/ArcaninH.png" alt="Arcanin de Hisui" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Arcanin de Hisui</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Aboiement</strong> <img src="Images/Tenebres.webp" alt="Type Ténèbres" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclair Fou</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopRoche.html" class="btn-roche lien-hors-type">Meilleur en Roche <img src="Images/Roche.webp" alt="Type Roche" class="type-icon-btn"></a>
+                    <a href="TopFeu.html" class="btn-feu lien-hors-type">Meilleur en Feu <img src="Images/Feu.webp" alt="Type Feu" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-mega data-hors-type hidden>
+            <div class="fandom-card mega-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/KyogreP.png" alt="Primo-Kyogre" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-mega">Primo-Kyogre</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Cascade</strong> <img src="Images/Eau.webp" alt="Type Eau" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Fatal-Foudre</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopEau.html" class="btn-eau lien-hors-type">Meilleur en Eau <img src="Images/Eau.webp" alt="Type Eau" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-pokemon="elecsprint">
+            <div class="fandom-card">
                 <div class="card-rank">18</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/Elecsprint.png" alt="Élecsprint" class="card-img"></div>
+                <div class="card-image"><img src="Images/Elecsprint.png" alt="Élecsprint" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-normal">Élecsprint</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
@@ -489,11 +794,171 @@
             </div>
         </div>
 
+    </div>
+    </section>
 
-        <div class="grid-item">
+    <section class="top-section">
+    <h3 class="top-palier palier-corrects">Corrects</h3>
+    <div class="pokemon-grid">
+
+        <div class="grid-item" data-obscur data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/Dialga.png" alt="Dialga" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-legendary">Dialga</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Griffe Acier</strong> <img src="Images/Acier.webp" alt="Type Acier" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Fatal-Foudre</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopAcier.html" class="btn-acier lien-hors-type">Meilleur en Acier <img src="Images/Acier.webp" alt="Type Acier" class="type-icon-btn"></a>
+                    <a href="TopDragon.html" class="btn-dragon lien-hors-type">Meilleur en Dragon <img src="Images/Dragon.webp" alt="Type Dragon" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-obscur data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/Ursaking.png" alt="Ursaking" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Ursaking</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Anti-Air</strong> <img src="Images/Roche.webp" alt="Type Roche" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Poing Éclair</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopSol.html" class="btn-sol lien-hors-type">Meilleur en Sol <img src="Images/Sol.webp" alt="Type Sol" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/ZacianHA.png" alt="Zacian Héros Aguerri" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-legendary">Zacian</span></strong><span class="pokemon-form"><em>Héros Aguerri</em></span></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Aboiement</strong> <img src="Images/Tenebres.webp" alt="Type Ténèbres" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclair Fou</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopFee.html" class="btn-fee lien-hors-type">Meilleur en Fée <img src="Images/Fee.webp" alt="Type Fée" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-mega data-hors-type hidden>
+            <div class="fandom-card mega-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/GardevoirM.png" alt="Méga-Gardevoir" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-mega">Méga-Gardevoir</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Rayon Chargé</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclat Magique</strong> <img src="Images/Fee.webp" alt="Type Fée" class="type-icon-btn">
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopFee.html" class="btn-fee lien-hors-type">Meilleur en Fée <img src="Images/Fee.webp" alt="Type Fée" class="type-icon-btn"></a>
+                    <a href="TopPsy.html" class="btn-psy lien-hors-type">Meilleur en Psy <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-obscur data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/Dracolosse.png" alt="Dracolosse" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Dracolosse</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Draco-Queue</strong> <img src="Images/Dragon.webp" alt="Type Dragon" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Poing Éclair</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopDragon.html" class="btn-dragon lien-hors-type">Meilleur en Dragon <img src="Images/Dragon.webp" alt="Type Dragon" class="type-icon-btn"></a>
+                    <a href="TopVol.html" class="btn-vol lien-hors-type">Meilleur en Vol <img src="Images/Vol.webp" alt="Type Vol" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-obscur data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/Hippodocus.png" alt="Hippodocus" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Hippodocus</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Crocs Éclair</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Ball'Météo</strong> <img src="Images/Roche.webp" alt="Type Roche" class="type-icon-btn">
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopSol.html" class="btn-sol lien-hors-type">Meilleur en Sol <img src="Images/Sol.webp" alt="Type Sol" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-mega data-hors-type hidden>
+            <div class="fandom-card mega-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/LucarioM.png" alt="Méga-Lucario" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-mega">Méga-Lucario</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Forte-Paume</strong><span class="legacy-indicator">L</span> <img src="Images/Combat.webp" alt="Type Combat" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Poing Éclair</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopCombat.html" class="btn-combat lien-hors-type">Meilleur en Combat <img src="Images/Combat.webp" alt="Type Combat" class="type-icon-btn"></a>
+                    <a href="TopAcier.html" class="btn-acier lien-hors-type">Meilleur en Acier <img src="Images/Acier.webp" alt="Type Acier" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-obscur hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/ElectrodeH.png" alt="Électrode de Hisui" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Électrode de Hisui</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Éclair</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclair Fou</strong>
+                </div>
+                <div class="card-button"></div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-pokemon="zeblitz">
             <div class="fandom-card">
                 <div class="card-rank">19</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/Zeblitz.png" alt="Zéblitz" class="card-img"></div>
+                <div class="card-image"><img src="Images/Zeblitz.png" alt="Zéblitz" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-normal">Zéblitz</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
@@ -501,6 +966,26 @@
                     <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclair Fou</strong>
                 </div>
                 <div class="card-button"></div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-mega data-hors-type hidden>
+            <div class="fandom-card mega-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/DracolosseM.png" alt="Méga-Dracolosse" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-mega">Méga-Dracolosse</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Draco-Queue</strong> <img src="Images/Dragon.webp" alt="Type Dragon" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Poing Éclair</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopDragon.html" class="btn-dragon lien-hors-type">Meilleur en Dragon <img src="Images/Dragon.webp" alt="Type Dragon" class="type-icon-btn"></a>
+                    <a href="TopVol.html" class="btn-vol lien-hors-type">Meilleur en Vol <img src="Images/Vol.webp" alt="Type Vol" class="type-icon-btn"></a>
+                </div>
                 <div class="card-build"></div>
                 <div class="card-note hidden-note"></div>
             </div>
@@ -524,9 +1009,62 @@
         </div>
 
 
-        <div class="grid-item">
+        <div class="grid-item" data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/Arcanin.png" alt="Arcanin" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Arcanin</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Crocs Éclair</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclair Fou</strong>
+                </div>
+                <div class="card-button"></div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-pokemon="elektek">
             <div class="fandom-card">
                 <div class="card-rank">21</div>
+                <div class="card-image"><img src="Images/Elektek.png" alt="Élektek" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Élektek</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Éclair</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Éclair Fou</strong>
+                </div>
+                <div class="card-button"></div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/DeoxysN.png" alt="Deoxys Forme Normale" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-legendary">Deoxys</span></strong><span class="pokemon-form"><em>Forme Normale</em></span></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Rayon Chargé</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Psycho-Boost</strong> <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn">
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopPsy.html" class="btn-psy lien-hors-type">Meilleur en Psy <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item">
+            <div class="fandom-card">
+                <div class="card-rank">22</div>
                 <div class="card-image"><img src="Images/RaichuA.png" alt="Raichu d'Alola" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-normal">Raichu d'Alola</span></strong></div>
                 <div class="card-badges"></div>
@@ -543,7 +1081,7 @@
 
         <div class="grid-item">
             <div class="fandom-card">
-                <div class="card-rank">22</div>
+                <div class="card-rank">23</div>
                 <div class="card-image"><img src="Images/Fulgulairo.png" alt="Fulgulairo" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-normal">Fulgulairo</span></strong></div>
                 <div class="card-badges"></div>
@@ -560,8 +1098,63 @@
 
         <div class="grid-item">
             <div class="fandom-card">
-                <div class="card-rank">23</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/Iguolta.png" alt="Iguolta" class="card-img"></div>
+                <div class="card-rank">24</div>
+                <div class="card-image"><img src="Images/Magneton.png" alt="Magnéton" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Magnéton</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Éclair</strong><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Coup d'Jus</strong>
+                </div>
+                <div class="card-button"></div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-obscur data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div><img src="Images/Maganon.png" alt="Maganon" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-normal">Maganon</span></strong></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Danse Flammes</strong> <img src="Images/Feu.webp" alt="Type Feu" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Tonnerre</strong><span class="legacy-indicator">L</span>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopFeu.html" class="btn-feu lien-hors-type">Meilleur en Feu <img src="Images/Feu.webp" alt="Type Feu" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-hors-type hidden>
+            <div class="fandom-card">
+                <div class="card-rank">-</div>
+                <div class="card-image"><img src="Images/MeloettaC.png" alt="Meloetta Forme Chant" class="card-img"></div>
+                <div class="card-name"><strong><span class="pokemon-name-rare">Meloetta</span></strong><span class="pokemon-form"><em>Forme Chant</em></span></div>
+                <div class="card-badges"></div>
+                <div class="card-attacks">
+                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Vive-Attaque</strong> <img src="Images/Normal.webp" alt="Type Normal" class="type-icon-btn"><br>
+                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Tonnerre</strong>
+                </div>
+                <div class="card-button hors-type-liens">
+                    <a href="TopPsy.html" class="btn-psy lien-hors-type">Meilleur en Psy <img src="Images/Psy.webp" alt="Type Psy" class="type-icon-btn"></a>
+                </div>
+                <div class="card-build"></div>
+                <div class="card-note hidden-note"></div>
+            </div>
+        </div>
+
+
+        <div class="grid-item" data-pokemon="iguolta">
+            <div class="fandom-card">
+                <div class="card-rank">25</div>
+                <div class="card-image"><img src="Images/Iguolta.png" alt="Iguolta" class="card-img"></div>
                 <div class="card-name"><strong><span class="pokemon-name-normal">Iguolta</span></strong></div>
                 <div class="card-badges"></div>
                 <div class="card-attacks">
@@ -574,41 +1167,8 @@
             </div>
         </div>
 
-
-        <div class="grid-item">
-            <div class="fandom-card">
-                <div class="card-rank">24</div>
-                <div class="card-image"><img src="Images/MotismaL.png" alt="Motisma Lavage" class="card-img"></div>
-                <div class="card-name"><strong><span class="pokemon-name-normal">Motisma</span></strong><span class="pokemon-form"><em>Lavage</em></span></div>
-                <div class="card-badges"></div>
-                <div class="card-attacks">
-                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Éclair</strong><br>
-                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Tonnerre</strong>
-                </div>
-                <div class="card-button"></div>
-                <div class="card-build"></div>
-                <div class="card-note hidden-note"></div>
-            </div>
-        </div>
-
-
-        <div class="grid-item">
-            <div class="fandom-card">
-                <div class="card-rank">25</div>
-                <div class="card-image"><div class="card-badges"><img src="Images/Obscur.png" alt="Obscur Disponible" title="Obscur Disponible"></div><img src="Images/Pharamp.png" alt="Pharamp" class="card-img"></div>
-                <div class="card-name"><strong><span class="pokemon-name-normal">Pharamp</span></strong></div>
-                <div class="card-badges"></div>
-                <div class="card-attacks">
-                    <span class="attack-label">Attaque Immédiate</span> :<br><strong>Change Éclair</strong><br>
-                    <span class="attack-label">Attaque Chargée</span> :<br><strong>Élecanon</strong>
-                </div>
-                <div class="card-button"></div>
-                <div class="card-build"></div>
-                <div class="card-note hidden-note"></div>
-            </div>
-        </div>
-
     </div>
+    </section>
 
     <hr class="section-divider">
 
