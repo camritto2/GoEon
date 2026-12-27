@@ -2081,7 +2081,7 @@ if (document.querySelector('.raids-date[data-debut]')) {
 })();
 
 
-// 26. RECHERCHE DANS LA PAGE (TachesEtude.html)
+// 26. RECHERCHE DANS LA PAGE (TachesEtude.html, dynamax.html)
 // ------------------------------------------
 // Idée de Johann : taper un nom de Pokémon (ou son début) mène à sa carte,
 // comme Ctrl+F. On cherche aussi dans les tâches.
@@ -2097,6 +2097,9 @@ if (document.querySelector('.raids-date[data-debut]')) {
 //    frappe, donc les tâches d'évènement ajoutées par la §24 sont prises.
 //  - Les noms se lisent avec innerText : « Caninos<br>de Hisui » donne
 //    « Caninos de Hisui » (textContent collerait les deux mots).
+//  - Dynamax : le sous-titre compte dans le nom (« Salarsen Forme Aiguë »),
+//    pas l'appel de note. Les évolutions listées dans data-evolutions mènent
+//    à la carte à combattre : « Dracaufeu → Salamèche » dans les suggestions.
 (function () {
   const zone = document.querySelector('.recherche');
   if (!zone) return;
@@ -2120,16 +2123,18 @@ if (document.querySelector('.raids-date[data-debut]')) {
     resultats.forEach(el => el.classList.remove('recherche-trouve', 'recherche-actuel'));
   }
 
-  function proposer(q, noms) {
+  // versCarte : évolution → nom du Pokémon à combattre (Dynamax)
+  function proposer(q, noms, versCarte) {
     liste.innerHTML = '';
     const uniques = [...new Set(noms)];
-    if (q.length < 3 || !uniques.length || (uniques.length === 1 && normaliser(uniques[0]) === q)) {
+    if (q.length < 3 || !uniques.length ||
+        (uniques.length === 1 && normaliser(uniques[0]) === q && !versCarte.has(uniques[0]))) {
       liste.hidden = true;
       return;
     }
     uniques.slice(0, 8).forEach(nom => {
       const li = document.createElement('li');
-      li.textContent = nom;
+      li.textContent = versCarte.has(nom) ? nom + ' → ' + versCarte.get(nom) : nom;
       // mousedown plutôt que click : passe avant la perte de focus du champ
       li.addEventListener('mousedown', e => {
         e.preventDefault();
@@ -2149,6 +2154,7 @@ if (document.querySelector('.raids-date[data-debut]')) {
     actuel = -1;
     const q = normaliser(champ.value);
     const noms = [];
+    const versCarte = new Map();
     if (q.length < 2) {
       compteur.textContent = '';
       boutons.forEach(b => { b.hidden = true; });
@@ -2167,9 +2173,26 @@ if (document.querySelector('.raids-date[data-debut]')) {
         if (carte.querySelector('.research-image-container .pokemon-img')) noms.push(brut);
       }
     });
+    // Cartes Dynamax
+    document.querySelectorAll('.pokemon-card').forEach(carte => {
+      if (!carte.offsetParent) return;
+      const titre = carte.querySelector('.pokemon-name').cloneNode(true);
+      titre.querySelectorAll('.footnote-ref').forEach(n => n.remove());
+      titre.querySelectorAll('br').forEach(n => n.replaceWith(' '));
+      const sousTitre = carte.querySelector('.pokemon-subtitle');
+      const nom = lire(titre);
+      const complet = (nom + ' ' + (sousTitre ? lire(sousTitre) : '')).trim();
+      const evolutions = (carte.dataset.evolutions || '').split(',').map(e => e.trim())
+        .filter(e => e && commencePar(normaliser(e), q));
+      const direct = commencePar(normaliser(complet), q);
+      if (!direct && !evolutions.length) return;
+      resultats.push(carte);
+      if (direct) noms.push(complet);
+      evolutions.forEach(e => { noms.push(e); versCarte.set(e, nom); });
+    });
     resultats.forEach(el => el.classList.add('recherche-trouve'));
     boutons.forEach(b => { b.hidden = resultats.length < 2; });
-    proposer(q, noms);
+    proposer(q, noms, versCarte);
     if (!resultats.length) { compteur.textContent = 'Aucun résultat'; return; }
     aller(0);
   }

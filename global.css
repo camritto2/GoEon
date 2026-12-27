@@ -1520,7 +1520,7 @@ body:has(.section-nav) .category-title {
 }
 
 /* ==========================================
-   RECHERCHE DANS LA PAGE (TachesEtude.html, script.js §26)
+   RECHERCHE DANS LA PAGE (TachesEtude.html, dynamax.html, script.js §26)
    La barre de sections et le champ de recherche partagent un seul
    conteneur collant : la barre de sections y perd son propre sticky.
    Champ en 16px : en dessous, iOS zoome la page au focus.
@@ -1628,6 +1628,8 @@ body:has(.section-nav) .category-title {
 }
 
 body:has(.recherche) .category-title { scroll-margin-top: 130px; }
+
+.barre-sections + .intro-rules { margin-top: 10px; }
 
 /* Astuce sous la barre collante : un peu d'air (sa marge haute est négative). */
 .barre-sections + .research-helper { margin-top: 12px; }
@@ -1917,5 +1919,6 @@ body.dark-mode .proba-icon {
   .recherche-suggestions { left: 50%; right: auto; width: 420px; transform: translateX(-50%); }
   .recherche-compteur { font-size: 13px; }
   .barre-sections + .research-helper { margin-top: 18px; }
+  .barre-sections + .intro-rules { margin-top: 18px; }
 
 }

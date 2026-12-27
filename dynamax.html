@@ -20,14 +20,24 @@
 
   <h1>Dynamax Disponibles</h1>
 
-  <nav class="section-nav">
-    <a href="#niveau1">Niveau 1</a>
-    <a href="#niveau2">Niveau 2</a>
-    <a href="#niveau3">Niveau 3</a>
-    <a href="#niveau4">Niveau 4</a>
-    <a href="#niveau5">Niveau 5</a>
-    <a href="#offerts">Offerts</a>
-  </nav>
+  <!-- Barre collante : sections + recherche (script.js §26).
+       data-evolutions sur une carte : noms qui mènent aussi à cette carte. -->
+  <div class="barre-sections">
+    <nav class="section-nav">
+      <a href="#niveau1">Niveau 1</a>
+      <a href="#niveau2">Niveau 2</a>
+      <a href="#niveau3">Niveau 3</a>
+      <a href="#niveau4">Niveau 4</a>
+      <a href="#niveau5">Niveau 5</a>
+      <a href="#offerts">Offerts</a>
+    </nav>
+    <div class="recherche" role="search">
+      <input type="search" class="recherche-champ" placeholder="Rechercher un Pokémon" aria-label="Rechercher un Pokémon" autocomplete="off" enterkeyhint="search">
+      <span class="recherche-compteur" aria-live="polite"></span>
+      <button type="button" class="recherche-btn" data-sens="-1" aria-label="Résultat précédent" hidden>▲</button>
+      <button type="button" class="recherche-btn" data-sens="1" aria-label="Résultat suivant" hidden>▼</button>
+    </div>
+  </div>
 
   <div class="intro-rules">
     <button class="intro-toggle" aria-expanded="false" onclick="toggleBanner(this, 'intro-content', 'intro-arrow')">
@@ -55,7 +65,7 @@
   <h2 class="category-title tier-1" id="niveau1">Niveau 1 - 250 Particules Max</h2>
   <div class="pokemon-grid pokemon-grid-6">
 
-    <div class="pokemon-card gigamax pk-bulbizarre" data-pk="bulbizarre">
+    <div class="pokemon-card gigamax pk-bulbizarre" data-pk="bulbizarre" data-evolutions="Herbizarre, Florizarre">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Bulbizarre.png" data-shiny="Images/BulbizarreS.png" alt="Bulbizarre" class="pokemon-img">
@@ -69,7 +79,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax pk-salameche" data-pk="salameche">
+    <div class="pokemon-card gigamax pk-salameche" data-pk="salameche" data-evolutions="Reptincel, Dracaufeu">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Salameche.png" data-shiny="Images/SalamecheS.png" alt="Salamèche" class="pokemon-img">
@@ -83,7 +93,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax pk-carapuce" data-pk="carapuce">
+    <div class="pokemon-card gigamax pk-carapuce" data-pk="carapuce" data-evolutions="Carabaffe, Tortank">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Carapuce.png" data-shiny="Images/CarapuceS.png" alt="Carapuce" class="pokemon-img">
@@ -97,7 +107,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-rongourmand" data-pk="rongourmand">
+    <div class="pokemon-card pk-rongourmand" data-pk="rongourmand" data-evolutions="Rongrigou">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Rongourmand.png" data-shiny="Images/RongourmandS.png" alt="Rongourmand" class="pokemon-img">
@@ -111,7 +121,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-moumouton" data-pk="moumouton">
+    <div class="pokemon-card pk-moumouton" data-pk="moumouton" data-evolutions="Moumouflon">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Moumouton.png" data-shiny="Images/MoumoutonS.png" alt="Moumouton" class="pokemon-img">
@@ -125,7 +135,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax pk-ouistempo" data-pk="ouistempo">
+    <div class="pokemon-card gigamax pk-ouistempo" data-pk="ouistempo" data-evolutions="Badabouin, Gorythmic">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Ouistempo.png" data-shiny="Images/OuistempoS.png" alt="Ouistempo" class="pokemon-img">
@@ -139,7 +149,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax pk-flambino" data-pk="flambino">
+    <div class="pokemon-card gigamax pk-flambino" data-pk="flambino" data-evolutions="Lapyro, Pyrobut">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Flambino.png" data-shiny="Images/FlambinoS.png" alt="Flambino" class="pokemon-img">
@@ -153,7 +163,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax pk-larmeleon" data-pk="larmeleon">
+    <div class="pokemon-card gigamax pk-larmeleon" data-pk="larmeleon" data-evolutions="Arrozard, Lézargus">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Larmeleon.png" data-shiny="Images/LarmeleonS.png" alt="Larméléon" class="pokemon-img">
@@ -167,7 +177,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax pk-fantominus" data-pk="fantominus">
+    <div class="pokemon-card gigamax pk-fantominus" data-pk="fantominus" data-evolutions="Spectrum, Ectoplasma">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Fantominus.png" data-shiny="Images/FantominusS.png" alt="Fantominus" class="pokemon-img">
@@ -181,7 +191,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-rototaupe" data-pk="rototaupe">
+    <div class="pokemon-card pk-rototaupe" data-pk="rototaupe" data-evolutions="Minotaupe">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Rototaupe.png" data-shiny="Images/RototaupeS.png" alt="Rototaupe" class="pokemon-img">
@@ -195,7 +205,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax pk-krabby" data-pk="krabby">
+    <div class="pokemon-card gigamax pk-krabby" data-pk="krabby" data-evolutions="Krabboss">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Krabby.png" data-shiny="Images/KrabbyS.png" alt="Krabby" class="pokemon-img">
@@ -209,7 +219,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-poichigeon" data-pk="poichigeon">
+    <div class="pokemon-card pk-poichigeon" data-pk="poichigeon" data-evolutions="Colombeau, Déflaisan">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Poichigeon.png" data-shiny="Images/PoichigeonS.png" alt="Poichigeon" class="pokemon-img">
@@ -223,7 +233,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax pk-chenipan" data-pk="chenipan">
+    <div class="pokemon-card gigamax pk-chenipan" data-pk="chenipan" data-evolutions="Chrysacier, Papilusion">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Chenipan.png" data-shiny="Images/ChenipanS.png" alt="Chenipan" class="pokemon-img">
@@ -237,7 +247,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax-a-venir pk-minisange" data-pk="minisange">
+    <div class="pokemon-card gigamax-a-venir pk-minisange" data-pk="minisange" data-evolutions="Bleuseille, Corvaillus">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Minisange.png" data-shiny="Images/MinisangeS.png" alt="Minisange" class="pokemon-img">
@@ -251,7 +261,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax-a-venir pk-bibichut" data-pk="bibichut">
+    <div class="pokemon-card gigamax-a-venir pk-bibichut" data-pk="bibichut" data-evolutions="Chapotus, Sorcilence">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Bibichut.png" data-shiny="Images/BibichutS.png" alt="Bibichut" class="pokemon-img">
@@ -265,7 +275,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-kabuto" data-pk="kabuto">
+    <div class="pokemon-card pk-kabuto" data-pk="kabuto" data-evolutions="Kabutops">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Kabuto.png" data-shiny="Images/KabutoS.png" alt="Kabuto" class="pokemon-img">
@@ -279,7 +289,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-amonita" data-pk="amonita">
+    <div class="pokemon-card pk-amonita" data-pk="amonita" data-evolutions="Amonistar">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Amonita.png" data-shiny="Images/AmonitaS.png" alt="Amonita" class="pokemon-img">
@@ -293,7 +303,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax pk-miamiasme" data-pk="miamiasme">
+    <div class="pokemon-card gigamax pk-miamiasme" data-pk="miamiasme" data-evolutions="Miasmax">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Miamiasme.png" data-shiny="Images/MiamiasmeS.png" alt="Miamiasme" class="pokemon-img">
@@ -307,7 +317,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-abra" data-pk="abra">
+    <div class="pokemon-card pk-abra" data-pk="abra" data-evolutions="Kadabra, Alakazam">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Abra.png" data-shiny="Images/AbraS.png" alt="Abra" class="pokemon-img">
@@ -321,7 +331,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-croquine" data-pk="croquine">
+    <div class="pokemon-card pk-croquine" data-pk="croquine" data-evolutions="Candine, Sucreine">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Croquine.png" data-shiny="Images/CroquineS.png" alt="Croquine" class="pokemon-img">
@@ -335,7 +345,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-chovsourir" data-pk="chovsourir">
+    <div class="pokemon-card pk-chovsourir" data-pk="chovsourir" data-evolutions="Rhinolove">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Chovsourir.png" data-shiny="Images/ChovsourirS.png" alt="Chovsourir" class="pokemon-img">
@@ -349,7 +359,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-sepiatop" data-pk="sepiatop">
+    <div class="pokemon-card pk-sepiatop" data-pk="sepiatop" data-evolutions="Sepiatroce">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Sepiatop.png" data-shiny="Images/SepiatopS.png" alt="Sepiatop" class="pokemon-img">
@@ -363,7 +373,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-tarsal" data-pk="tarsal">
+    <div class="pokemon-card pk-tarsal" data-pk="tarsal" data-evolutions="Kirlia, Gardevoir, Gallame">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Tarsal.png" data-shiny="Images/TarsalS.png" alt="Tarsal" class="pokemon-img">
@@ -377,7 +387,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-obalie" data-pk="obalie">
+    <div class="pokemon-card pk-obalie" data-pk="obalie" data-evolutions="Phogleur, Kaimorse">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Obalie.png" data-shiny="Images/ObalieS.png" alt="Obalie" class="pokemon-img">
@@ -391,7 +401,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-nodulithe" data-pk="nodulithe">
+    <div class="pokemon-card pk-nodulithe" data-pk="nodulithe" data-evolutions="Géolithe, Gigalithe">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Nodulithe.png" data-shiny="Images/NodulitheS.png" alt="Nodulithe" class="pokemon-img">
@@ -405,7 +415,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-caninos" data-pk="caninos">
+    <div class="pokemon-card pk-caninos" data-pk="caninos" data-evolutions="Arcanin">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Caninos.png" data-shiny="Images/CaninosS.png" alt="Caninos" class="pokemon-img">
@@ -419,7 +429,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax pk-pikachu" data-pk="pikachu">
+    <div class="pokemon-card gigamax pk-pikachu" data-pk="pikachu" data-evolutions="Raichu">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Pikachu.png" data-shiny="Images/PikachuS.png" alt="Pikachu" class="pokemon-img">
@@ -433,7 +443,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-kraknoix" data-pk="kraknoix">
+    <div class="pokemon-card pk-kraknoix" data-pk="kraknoix" data-evolutions="Vibraninf, Libégon">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Kraknoix.png" data-shiny="Images/KraknoixS.png" alt="Kraknoix" class="pokemon-img">
@@ -447,7 +457,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-doudouvet" data-pk="doudouvet">
+    <div class="pokemon-card pk-doudouvet" data-pk="doudouvet" data-evolutions="Farfaduvet">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Doudouvet.png" data-shiny="Images/DoudouvetS.png" alt="Doudouvet" class="pokemon-img">
@@ -461,7 +471,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-apitrini" data-pk="apitrini">
+    <div class="pokemon-card pk-apitrini" data-pk="apitrini" data-evolutions="Apireine">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Apitrini.png" data-shiny="Images/ApitriniS.png" alt="Apitrini" class="pokemon-img">
@@ -476,7 +486,7 @@
     </div>
 
 
-    <div class="pokemon-card pk-hoothoot" data-pk="hoothoot">
+    <div class="pokemon-card pk-hoothoot" data-pk="hoothoot" data-evolutions="Noarfang">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Hoothoot.png" data-shiny="Images/HoothootS.png" alt="Hoothoot" class="pokemon-img">
@@ -490,7 +500,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-magicarpe" data-pk="magicarpe">
+    <div class="pokemon-card pk-magicarpe" data-pk="magicarpe" data-evolutions="Léviator">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Magicarpe.png" data-shiny="Images/MagicarpeS.png" alt="Magicarpe" class="pokemon-img">
@@ -504,7 +514,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-rhinocorne" data-pk="rhinocorne">
+    <div class="pokemon-card pk-rhinocorne" data-pk="rhinocorne" data-evolutions="Rhinoféros, Rhinastoc">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Rhinocorne.png" data-shiny="Images/RhinocorneS.png" alt="Rhinocorne" class="pokemon-img">
@@ -518,7 +528,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax-a-venir pk-grillepattes" data-pk="grillepattes">
+    <div class="pokemon-card gigamax-a-venir pk-grillepattes" data-pk="grillepattes" data-evolutions="Scolocendre">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Grillepattes.png" data-shiny="Images/GrillepattesS.png" alt="Grillepattes" class="pokemon-img">
@@ -537,7 +547,7 @@
   <h2 class="category-title tier-1" id="niveau2">Niveau 2 - 400 Particules Max</h2>
   <div class="pokemon-grid pokemon-grid-6">
 
-    <div class="pokemon-card gigamax pk-machoc" data-pk="machoc">
+    <div class="pokemon-card gigamax pk-machoc" data-pk="machoc" data-evolutions="Machopeur, Mackogneur">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Machoc.png" data-shiny="Images/MachocS.png" alt="Machoc" class="pokemon-img">
@@ -551,7 +561,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-darumarond" data-pk="darumarond">
+    <div class="pokemon-card pk-darumarond" data-pk="darumarond" data-evolutions="Darumacho">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Darumarond.png" data-shiny="Images/DarumarondS.png" alt="Darumarond" class="pokemon-img">
@@ -579,7 +589,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-wailmer" data-pk="wailmer">
+    <div class="pokemon-card pk-wailmer" data-pk="wailmer" data-evolutions="Wailord">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Wailmer.png" data-shiny="Images/WailmerS.png" alt="Wailmer" class="pokemon-img">
@@ -593,7 +603,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax-a-venir pk-evoli" data-pk="evoli">
+    <div class="pokemon-card gigamax-a-venir pk-evoli" data-pk="evoli" data-evolutions="Aquali, Voltali, Pyroli, Mentali, Noctali, Phyllali, Givrali, Nymphali">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Evoli.png" data-shiny="Images/EvoliS.png" alt="Évoli" class="pokemon-img">
@@ -607,7 +617,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-barpau" data-pk="barpau">
+    <div class="pokemon-card pk-barpau" data-pk="barpau" data-evolutions="Milobellus">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Barpau.png" data-shiny="Images/BarpauS.png" alt="Barpau" class="pokemon-img">
@@ -621,7 +631,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-farfuret" data-pk="farfuret">
+    <div class="pokemon-card pk-farfuret" data-pk="farfuret" data-evolutions="Dimoret">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Farfuret.png" data-shiny="Images/FarfuretS.png" alt="Farfuret" class="pokemon-img">
@@ -635,7 +645,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-psystigri" data-pk="psystigri">
+    <div class="pokemon-card pk-psystigri" data-pk="psystigri" data-evolutions="Mistigrix">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Psystigri.png" data-shiny="Images/PsystigriS.png" alt="Psystigri" class="pokemon-img">
@@ -649,13 +659,27 @@
       </div>
     </div>
 
+    <div class="pokemon-card pk-sabelette-a" data-pk="sabelette-a" data-evolutions="Sablaireau d'Alola">
+      <div class="image-container">
+        <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
+        <img src="Images/SabeletteA.png" data-shiny="Images/SabeletteAS.png" alt="Sabelette d'Alola" class="pokemon-img">
+      </div>
+      <div class="card-content">
+        <h2 class="pokemon-name">Sabelette<br>d'Alola</h2>
+        <hr class="separator">
+        <div class="pokemon-types-container"></div>
+        <hr class="separator">
+        <div class="pokemon-stats"><p>PC du 100% : <span class="boost-value" data-pc="n20"></span></p></div>
+      </div>
+    </div>
+
   </div>
 
   <!-- NIVEAU 3 -->
   <h2 class="category-title tier-1" id="niveau3">Niveau 3 - 400 Particules Max</h2>
   <div class="pokemon-grid pokemon-grid-6">
 
-    <div class="pokemon-card pk-terhal" data-pk="terhal">
+    <div class="pokemon-card pk-terhal" data-pk="terhal" data-evolutions="Métang, Métalosse">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Terhal.png" data-shiny="Images/TerhalS.png" alt="Terhal" class="pokemon-img">
@@ -725,7 +749,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-leveinard-dynamax" data-pk="leveinard">
+    <div class="pokemon-card pk-leveinard-dynamax" data-pk="leveinard" data-evolutions="Leuphorie">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Leveinard.png" data-shiny="Images/LeveinardS.png" alt="Leveinard" class="pokemon-img">
@@ -781,7 +805,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-elektek" data-pk="elektek">
+    <div class="pokemon-card pk-elektek" data-pk="elektek" data-evolutions="Élekable">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Elektek.png" data-shiny="Images/ElektekS.png" alt="Élektek" class="pokemon-img">
@@ -795,7 +819,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-solochi" data-pk="solochi">
+    <div class="pokemon-card pk-solochi" data-pk="solochi" data-evolutions="Diamat, Trioxhydre">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Solochi.png" data-shiny="Images/SolochiS.png" alt="Solochi" class="pokemon-img">
@@ -809,7 +833,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card pk-magmar" data-pk="magmar">
+    <div class="pokemon-card pk-magmar" data-pk="magmar" data-evolutions="Maganon">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Magmar.png" data-shiny="Images/MagmarS.png" alt="Magmar" class="pokemon-img">
@@ -1168,7 +1192,7 @@
   <h2 class="category-title tier-1" id="offerts">Offerts en Étude Spéciale/Passe Go</h2>
   <div class="pokemon-grid pokemon-grid-6">
 
-    <div class="pokemon-card gigamax-a-venir pk-wushours" data-pk="wushours">
+    <div class="pokemon-card gigamax-a-venir pk-wushours" data-pk="wushours" data-evolutions="Shifours">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Wushours.png" data-shiny="Images/WushoursS.png" alt="Wushours" class="pokemon-img">
@@ -1182,7 +1206,7 @@
       </div>
     </div>
 
-    <div class="pokemon-card gigamax-a-venir pk-meltan" data-pk="meltan">
+    <div class="pokemon-card gigamax-a-venir pk-meltan" data-pk="meltan" data-evolutions="Melmetal">
       <div class="image-container">
         <div class="badges"><img src="Images/Shiny.png" alt="Shiny disponible" title="Shiny disponible" class="emoji-shiny"></div>
         <img src="Images/Meltan.png" data-shiny="Images/MeltanS.png" alt="Meltan" class="pokemon-img">
