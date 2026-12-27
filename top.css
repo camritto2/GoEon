@@ -21,6 +21,7 @@
 
 /* Chaque cellule de grille */
 .grid-item {
+  min-width: 0; /* colonnes toujours égales, même avec une ligne insécable */
   display: flex;
   flex-direction: column;
 }
@@ -98,6 +99,149 @@ body.dark-mode .fandom-card.mega-card .card-rank {
 body.dark-mode .pokemon-name-mega {
   color: #ff8787;
 }
+
+/* Obscur : fond violet. Hors-Type : fond turquoise. */
+.grid-item[data-obscur] .fandom-card {
+  border-color: #c4b5fd;
+  background: linear-gradient(to bottom, #f3efff, var(--bg-carte));
+}
+.grid-item[data-obscur] .card-rank { background-color: #e9e2ff; color: #6d28d9; }
+.grid-item[data-hors-type] .fandom-card {
+  border-color: #5eead4;
+  background: linear-gradient(to bottom, #ecfdf8, var(--bg-carte));
+}
+.grid-item[data-hors-type] .card-rank { background-color: #ccfbf1; color: #0f766e; }
+body.dark-mode .grid-item[data-obscur] .fandom-card {
+  border-color: #5b4694;
+  background: linear-gradient(to bottom, #251c3d, var(--bg-carte));
+}
+body.dark-mode .grid-item[data-obscur] .card-rank { background-color: #33265a; color: #c4b5fd; }
+body.dark-mode .grid-item[data-hors-type] .fandom-card {
+  border-color: #1f6f66;
+  background: linear-gradient(to bottom, #10302d, var(--bg-carte));
+}
+body.dark-mode .grid-item[data-hors-type] .card-rank { background-color: #134540; color: #5eead4; }
+
+/* Cartes masquées par les boutons Méga / Obscurs / Hors-Types */
+.grid-item[hidden] { display: none; }
+
+/* Hors-Type : « Meilleur en X », mêmes boutons que « Également Top X », un par
+   Top où il est le mieux classé (deux au plus, l'un sous l'autre). */
+.lien-hors-type { text-decoration: none; }
+.card-button.hors-type-liens { flex-direction: column; }
+
+/* Sous « Top 25 » : ce que les boutons ajoutent (« + 8 Méga + 18 Obscurs »).
+   Hauteur réservée : rien ne saute quand la ligne se vide. */
+.top-title:has(+ .top-ajouts) { margin-bottom: 0; }
+.top-ajouts {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  min-height: 20px;
+  margin: 0 0 14px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 20px;
+  white-space: nowrap;
+}
+.ajout-mega { color: #c53030; }
+.ajout-obscur { color: #6d28d9; }
+.ajout-hors-type { color: #0f766e; }
+body.dark-mode .ajout-mega { color: #ff8787; }
+body.dark-mode .ajout-obscur { color: #c4b5fd; }
+body.dark-mode .ajout-hors-type { color: #5eead4; }
+
+/* Boutons Cacher / Afficher au-dessus du classement (script.js §27) */
+.top-filtres {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  max-width: 560px;
+  margin: 0 auto 20px;
+}
+.top-filtre {
+  padding: 7px 2px;
+  border: 2px solid var(--border-carte);
+  border-radius: 14px;
+  background: var(--bg-carte);
+  color: var(--text-secondaire);
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  white-space: nowrap;
+  font-weight: 700;
+  line-height: 1.3;
+  cursor: pointer;
+}
+.top-filtre-action { display: block; font-size: 10px; font-weight: 500; }
+.filtre-mega[aria-pressed="true"] { background: #fce7f3; border-color: #f9a8d4; color: #c53030; }
+.filtre-obscur[aria-pressed="true"] { background: #e9e2ff; border-color: #c4b5fd; color: #6d28d9; }
+.filtre-hors-type[aria-pressed="true"] { background: #ccfbf1; border-color: #5eead4; color: #0f766e; }
+body.dark-mode .filtre-mega[aria-pressed="true"] { background: #451a1a; border-color: #742a2a; color: #ff8787; }
+body.dark-mode .filtre-obscur[aria-pressed="true"] { background: #33265a; border-color: #5b4694; color: #c4b5fd; }
+body.dark-mode .filtre-hors-type[aria-pressed="true"] { background: #134540; border-color: #1f6f66; color: #5eead4; }
+
+/* « Efficace contre » et date de mise à jour, sous le titre */
+.top-infos {
+  max-width: 850px;
+  margin: 0 auto 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--hr-separator); /* sépare de la barre des types */
+  text-align: center;
+}
+.top-efficace, .top-maj { margin: 0; }
+.top-efficace {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: var(--text-principal);
+  font-size: 14px;
+  font-weight: 600;
+}
+.top-efficace img { height: 22px; width: auto; }
+.top-maj { margin-top: 4px; color: var(--text-muet); font-size: 11px; }
+
+/* Dans un palier, les cartes sont en flex et non en grid : c'est ce qui permet
+   de centrer la dernière rangée quand elle n'est pas complète. --colonnes et
+   --ecart changent sur desktop, en bas du fichier. */
+.ranking-container .top-section .pokemon-grid {
+  --colonnes: 2;
+  --ecart: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--ecart);
+}
+.top-section .grid-item {
+  /* -0.1px : évite qu'un arrondi fasse passer une carte à la ligne */
+  flex: 0 0 calc((100% - (var(--colonnes) - 1) * var(--ecart)) / var(--colonnes) - 0.1px);
+}
+
+/* Paliers Excellents / Très bons / Corrects. Une <section> par palier : le
+   bandeau reste collé sous la navbar (60px) tant que sa section défile, puis
+   le suivant le pousse. Il faut donc une grille par section, pas une seule. */
+.top-section[hidden] { display: none; }
+.top-palier {
+  position: sticky;
+  top: 66px; /* navbar (60px) + 6px : la barre flotte */
+  z-index: 50;
+  margin: 0 0 10px;
+  padding: 3px 12px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 700;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+/* Or / argent / bronze, comme les médailles */
+.palier-excellents { background: linear-gradient(90deg, #fff3c4, #ffe08a, #fff3c4); border-color: #f5c842; color: #7a5200; }
+.palier-tres-bons { background: linear-gradient(90deg, #f3f5f8, #d5dbe3, #f3f5f8); border-color: #d3dae2; color: #465160; }
+.palier-corrects { background: linear-gradient(90deg, #fbe8d8, #eebf97, #fbe8d8); border-color: #efc7a4; color: #74390c; }
+body.dark-mode .palier-excellents { background: linear-gradient(90deg, #3a2e0c, #594410, #3a2e0c); border-color: #a37c1c; color: #ffdf85; }
+body.dark-mode .palier-tres-bons { background: linear-gradient(90deg, #2b2f35, #474e57, #2b2f35); border-color: #4f5761; color: #e3e8ee; }
+body.dark-mode .palier-corrects { background: linear-gradient(90deg, #331e10, #573318, #331e10); border-color: #65401f; color: #f4c199; }
 
 /* Zone rang */
 .card-rank {
@@ -665,4 +809,12 @@ body.dark-mode .legend-red { color: #ff8787; }
     font-size: 13px;
     gap: 6px;
   }
+}
+
+@media (min-width: 769px) {
+  .ranking-container .top-section .pokemon-grid { --ecart: 25px; }
+  .top-palier { top: 68px; margin-bottom: 14px; padding: 7px 16px; border-width: 2px; border-radius: 12px; font-size: 15px; }
+}
+@media (min-width: 1000px) {
+  .ranking-container .top-section .pokemon-grid { --colonnes: 3; }
 }

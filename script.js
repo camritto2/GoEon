@@ -2192,3 +2192,70 @@ if (document.querySelector('.raids-date[data-debut]')) {
   champ.addEventListener('blur', () => { liste.hidden = true; });
   boutons.forEach(b => b.addEventListener('click', () => aller(actuel + Number(b.dataset.sens))));
 })();
+
+// 27. MÉGA / OBSCURS / HORS-TYPES (pages Top)
+// Les cartes sont écrites dans l'ordre complet du classement, tout affiché.
+// data-mega, data-obscur, data-hors-type disent à quel bouton elles
+// répondent ; une carte n'est visible que si tous ses boutons sont actifs.
+// Les rangs se recalculent, le classement des Méga restant à part.
+// data-copie-de="x" : Obscur aux mêmes Attaques que sa forme normale. La
+// carte est copiée depuis data-pokemon="x", rien n'est écrit deux fois.
+(function () {
+  const filtres = document.querySelector('.top-filtres');
+  if (!filtres) return;
+  const cartes = [...document.querySelectorAll('.pokemon-grid .grid-item')];
+  const boutons = [...filtres.querySelectorAll('button[data-filtre]')];
+  const ligneAjouts = document.querySelector('.top-ajouts');
+
+  cartes.filter(c => c.dataset.copieDe).forEach(c => {
+    const modele = document.querySelector('.grid-item[data-pokemon="' + c.dataset.copieDe + '"]');
+    if (!modele) { console.warn('Top : carte normale introuvable pour', c.dataset.copieDe); return; }
+    c.innerHTML = modele.innerHTML;
+    // Les ids de la copie prennent un suffixe, pour que ses boutons ouvrent
+    // la copie et non la carte d'origine.
+    const ids = new Set([...c.querySelectorAll('[id]')].map(el => el.id));
+    c.querySelectorAll('[id]').forEach(el => { el.id += '-ob'; });
+    c.querySelectorAll('[onclick]').forEach(el => {
+      el.setAttribute('onclick', el.getAttribute('onclick')
+        .replace(/[\w-]+/g, mot => ids.has(mot) ? mot + '-ob' : mot));
+    });
+    c.querySelector('.card-image').insertAdjacentHTML('afterbegin',
+      '<div class="card-badges"><img src="Images/Obscur.png" alt="Obscur" title="Obscur"></div>');
+  });
+
+  function appliquer() {
+    const actifs = {};
+    boutons.forEach(b => { actifs[b.dataset.filtre] = b.getAttribute('aria-pressed') === 'true'; });
+    let rang = 0, rangMega = 0;
+    const ajouts = { mega: 0, obscur: 0, 'hors-type': 0 };
+    cartes.forEach(c => {
+      const visible = Object.keys(actifs).every(f => actifs[f] || !c.hasAttribute('data-' + f));
+      c.hidden = !visible;
+      const zone = c.querySelector('.card-rank');
+      if (!visible || !zone) return;
+      // Chaque carte compte une fois : un Méga ou un Obscur Hors-Type est un Hors-Type.
+      const genre = ['hors-type', 'mega', 'obscur'].find(f => c.hasAttribute('data-' + f));
+      if (genre) ajouts[genre]++;
+      zone.textContent = c.hasAttribute('data-mega') ? 'Méga ' + (++rangMega) : ++rang;
+    });
+    // Le titre reste « Top 25 » : ces 25-là sont toujours affichés, les boutons
+    // ne font qu'ajouter des cartes, comptées juste en dessous.
+    if (ligneAjouts) {
+      const noms = { mega: 'Méga', obscur: 'Obscurs', 'hors-type': 'Hors-Types' };
+      ligneAjouts.innerHTML = Object.keys(noms).filter(f => ajouts[f])
+        .map(f => '<span class="ajout-' + f + '">+ ' + ajouts[f] + ' ' + noms[f] + '</span>').join('');
+    }
+    // Un palier disparait, bandeau compris, s'il n'a plus aucune carte visible.
+    document.querySelectorAll('.top-section').forEach(s => {
+      s.hidden = !s.querySelector('.grid-item:not([hidden])');
+    });
+  }
+
+  boutons.forEach(b => b.addEventListener('click', () => {
+    const actif = b.getAttribute('aria-pressed') !== 'true';
+    b.setAttribute('aria-pressed', actif);
+    b.querySelector('.top-filtre-action').textContent = actif ? 'Cacher' : 'Afficher';
+    appliquer();
+  }));
+  appliquer();
+})();
