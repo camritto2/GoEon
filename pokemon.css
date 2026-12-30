@@ -1613,8 +1613,10 @@
 .pk-hericendre .research-reward-name { color: var(--accent-vert-bon); }
 .pk-hericendre .emoji-shiny  { display: inline; }
 
-/* Hexadron — Normal / Shiny */
-.pk-hexadron .emoji-shiny { display: inline; }
+/* Hexadron — Bon / Shiny (couvre Méga-Hexadron) */
+.pk-hexadron .pokemon-name { color: var(--accent-vert-bon); }
+.pk-hexadron .research-reward-name { color: var(--accent-vert-bon); }
+.pk-hexadron .emoji-shiny  { display: inline; }
 
 /* Hexagel — Bon / Shiny */
 .pk-hexagel .pokemon-name { color: var(--accent-vert-bon); }
